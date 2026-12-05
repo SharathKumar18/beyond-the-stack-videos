@@ -9,14 +9,15 @@ Other Lemo styles allowed for short inserts if they help a beat (keep the Night 
 
 Sharath approved this look (reference_16x9.png, reference_motion.gif). scene.html is a WORKING canvas engine with a deterministic render(t) (open scene.html?t=1.5) — start from it and extend it; don't rebuild the train from scratch. Original scenes only; never copy another creator's frames or wording.
 
-## COLOUR THEMES — ROTATE (Sharath, 5 Dec 2026, 9:34 PM: "don't keep the same look, use 3-4 colour combinations and keep rotating")
+## COLOUR THEMES — ROTATE (Sharath, 5 Dec 2026: "don't keep the same look" → 9:44 PM: "2 light and 2 dark colour combinations")
 scenes.html has 4 palettes (PALETTES in the code; pick with ?pal=<key> or set PAL in the project). Preview: reference_color_themes.png.
-1. night  — Night Blue + Mint      (bg #060E22→#10275A, accents #4C8DFF / #34D399)
-2. plum   — Plum + Coral           (bg #12081F→#2B1247, accents #A78BFA / #FF7A6B)
-3. forest — Forest + Lime          (bg #03140F→#0B3B2E, accents #60A5FA / #A3E635)
-4. slate  — Charcoal + Orange + Sky (bg #0E1014→#262B33, accents #38BDF8 / #FB923C)
-ROTATION (across ALL videos, long-form and Shorts together): read the PALETTE line of the most recent ledger entry (LONG-NNN or SHORT-NNN, whichever is newer) and use the NEXT one in the order night → plum → forest → slate → night… (no ledger PALETTE yet → night). One palette per video, used in every scene of that video. A TOPIC REQUEST that names colours wins for that video (the Vande Bharat Monday video and its Tuesday Short both use night), and the rotation continues after it. Write "PALETTE: <key>" in every ledger.
-Never: gold, cyan, red + yellow combos, cream backgrounds. Text stays white; the Vande Bharat train keeps its real orange/grey livery in every palette.
+1. night     — DARK  · Night Blue + Mint            (bg #060E22→#10275A, accents #4C8DFF / #34D399, white text)
+2. sky       — LIGHT · Sky White + Royal Blue + Emerald (bg #F7FAFF→#D6E3F7, accents #2563EB / #059669, navy text #0F1B33)
+3. plum      — DARK  · Plum + Coral                 (bg #12081F→#2B1247, accents #A78BFA / #FF7A6B, white text)
+4. mintlight — LIGHT · Mint White + Teal + Violet   (bg #F6FCF9→#D3EDE1, accents #0F766E / #7C3AED, deep-green text #0E231B)
+ROTATION (across ALL videos, long-form and Shorts together): read the PALETTE line of the most recent ledger entry (LONG-NNN or SHORT-NNN, whichever is newer) and use the NEXT one in the order night → sky → plum → mintlight → night… (dark and light alternate; no ledger PALETTE yet → night). One palette per video, used in every scene of that video. A TOPIC REQUEST that names colours wins for that video (the Vande Bharat Monday video and its Tuesday Short both use night), and the rotation continues after it. Write "PALETTE: <key>" in every ledger.
+Light themes: text/labels come from PAL.text / PAL.text2 (dark), never hard-code white; keep contrast ≥ 4.5:1; no stars on light themes.
+Never: gold, cyan, red + yellow combos, cream/beige backgrounds. The Vande Bharat train keeps its real orange/grey livery in every palette.
 
 ## SCENE LIBRARY — APPROVED (Sharath, 5 Dec 2026, 9:22 PM: "create multiple animations like this, don't repeat animations")
 scenes.html = 9 ready, distinct, approved animations (open scenes.html?scene=<name>&t=<sec>; window.render(t), window.DUR, window.READY): 
