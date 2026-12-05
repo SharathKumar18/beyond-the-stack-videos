@@ -17,3 +17,8 @@ MOTION (every 2-4 s something changes)
 
 CAPTIONS: word-synced, bold white with the spoken word highlighted yellow, lower-middle, never covering the illustration.
 LONG-FORM (16:9): same look laid out for 1920x1080 — headline top-left/centre, illustration across the middle, pills around it.
+
+LONG-FORM 16:9 + PRESENTER BUBBLE (Sharath, 5 Dec 2026)
+- 16:9 reference: frame169.html / frame169.png; with Sharath's bubble: monday_preview.png.
+- Every long-form gets Sharath's round face bubble bottom-right (face/add_face.sh + face/face_loop.mp4: 340 px circle, white ring, 48 px margin).
+- So keep the BOTTOM-RIGHT 420x420 px of every 16:9 scene EMPTY (no train, labels or captions there): end trains/illustrations before x≈1450 when they sit low, and keep captions centred/left of x≈1400.
