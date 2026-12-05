@@ -28,4 +28,13 @@ rep("    say = lambda text: trim(np.asarray(k.create(text, voice=voice, speed=sp
     "    say = lambda text: trim(_gen(text))")
 rep("            lens = np.array([len(say(S['lines'][i]['text'])) for i in g], dtype=float)",
     "            lens = np.array([len(S['lines'][i]['text']) + 4 for i in g], dtype=float)")
+# exact finishing used for the approved chat samples (1 Dec 2026): highpass 70 Hz + loudness -16 LUFS, true peak -1.5 dB
+FINISH = """
+    import subprocess as _sp
+    _n = P / 'data/narration.wav'; _t = P / 'data/narration_finish.wav'
+    _sp.run(['ffmpeg', '-v', 'error', '-y', '-i', str(_n), '-af', 'highpass=f=70,loudnorm=I=-16:TP=-1.5', '-ar', '24000', '-ac', '1', '-c:a', 'pcm_s16le', str(_t)], check=True)
+    _t.replace(_n); print('voice finished like the approved sample (highpass 70, -16 LUFS)')
+"""
+rep("    print(f'data/narration.wav ({dur:.2f} s, {voice} x{speed}) + data/lines.json. Next: words.py')",
+    FINISH.strip('\n') + "\n    print(f'data/narration.wav ({dur:.2f} s, {voice} x{speed}) + data/lines.json. Next: words.py')")
 open(sys.argv[2], 'w').write(s); print('voice_clone ready (sharath_clone)')
