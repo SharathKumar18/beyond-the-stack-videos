@@ -1,4 +1,12 @@
-# NIGHT RAIL style (Sharath, 5 Dec 2026) — used for the Vande Bharat long-form + Short
+# NIGHT RAIL × CAPTION NEWS (Sharath, 5 Dec 2026, 8:27 PM) — used for the Vande Bharat long-form + Short
+PRIMARY GRAMMAR = Lemo-Opuscar "Caption News" (read $LIB/styles/caption-news/STYLE.md in full: sound-off-first huge captions slammed in 2-3 chunks with ONE keyword on a coloured block, rolling numbers, a SOURCE tag that slides in whenever a figure appears, hard cuts on a 120 BPM half-beat grid, ledger-style data cards, split screen, lit 3-panel grid, freeze + question, one turn). Adapt it:
+- ENGLISH ONLY: one huge English caption line (Montserrat 900, ~88 px, chunks separated by |, keyword in {}), plus a smaller English context line under it (Montserrat 500, 33 px). One line each, never wrapped; caption ≤ x≈1450 on 16:9 (face bubble).
+- Keyword block = BLUE #4C8DFF with white text (never honey yellow). Gains/highlights = MINT #34D399. No red/yellow palette.
+- No real footage is reachable from the cloud runs (Wikimedia/Archive are blocked), so the "footage" layer is our own animated Night Rail train scenes (below) + simple vector scenes. Never fake footage; no channel logos of real broadcasters.
+- Channel bug top-left: blue block "BEYOND THE STACK · <TOPIC>"; source tag under it ("SOURCE" + e.g. "Indian Railways · ICF Chennai") on every number.
+- news.html = WORKING reference: Night Rail train engine + caption-news overlay (bug, source tag, rolling 160 km/h card, chunk-slam caption with blue keyword block, context line). Start from it. Look at reference_caption_news.png / .gif.
+Other Lemo styles allowed for short inserts if they help a beat (keep the Night Rail colours): blueprint (how motors sit under the floor), dataviz (speed / acceleration comparison), iso-infographic (inside a coach).
+
 Sharath approved this look (reference_16x9.png, reference_motion.gif). scene.html is a WORKING canvas engine with a deterministic render(t) (open scene.html?t=1.5) — start from it and extend it; don't rebuild the train from scratch. Original scenes only; never copy another creator's frames or wording.
 
 COLOURS (Sharath: NO gold, NO cyan, NO red/yellow "reference" palette)
