@@ -9,10 +9,10 @@ Sharath, 5 Dec 2026: "If you can write code and run animations, generate unique 
 ## COLOUR THEMES — ROTATE (Sharath, 5 Dec 2026: "don't keep the same look" → 9:44 PM: "2 light and 2 dark colour combinations")
 ../style/dark-explainer/scenes.html has 4 palettes (PALETTES in the code; pick with ?pal=<key> or set PAL in the project). Preview: reference_color_themes.png.
 1. night     — DARK  · Night Blue + Mint            (bg #060E22→#10275A, accents #4C8DFF / #34D399, white text)
-2. sky       — LIGHT · Sky White + Royal Blue + Emerald (bg #F7FAFF→#D6E3F7, accents #2563EB / #059669, navy text #0F1B33)
-3. plum      — DARK  · Plum + Coral                 (bg #12081F→#2B1247, accents #A78BFA / #FF7A6B, white text)
+2. plum      — DARK  · Plum + Coral                 (bg #12081F→#2B1247, accents #A78BFA / #FF7A6B, white text)
+3. sky       — LIGHT · Sky White + Royal Blue + Emerald (bg #F7FAFF→#D6E3F7, accents #2563EB / #059669, navy text #0F1B33)
 4. mintlight — LIGHT · Mint White + Teal + Violet   (bg #F6FCF9→#D3EDE1, accents #0F766E / #7C3AED, deep-green text #0E231B)
-ROTATION (across ALL videos, long-form and Shorts together): read the PALETTE line of the most recent ledger entry (LONG-NNN or SHORT-NNN, whichever is newer) and use the NEXT one in the order night → sky → plum → mintlight → night… (dark and light alternate; no ledger PALETTE yet → night). One palette per video, used in every scene of that video. A TOPIC REQUEST that names colours wins for that video (the Vande Bharat Monday video and its Tuesday Short both use night), and the rotation continues after it. Write "PALETTE: <key>" in every ledger.
+ROTATION (Sharath, 5 Dec 2026, 9:45 PM — "one video, one colour combination, so uniformity is maintained; Vande Bharat = night blue + mint, the next long-form = plum, and so on"): ONE palette per video, used in every scene. LONG-FORM videos rotate: read the PALETTE line of the most recent LONG-NNN ledger and use the NEXT one in the order night → plum → sky → mintlight → night… (no LONG PALETTE yet → night). SHORTS/REELS do not rotate on their own: a Short uses the SAME palette as the long-form it is based on (the LONG ledger it links back to); a standalone Short uses the palette of the most recent long-form. A TOPIC REQUEST that names colours wins for that video (Vande Bharat Monday video + its Tuesday Short = night; the next long-form = plum). Write "PALETTE: <key>" in every ledger.
 Light themes: text/labels come from PAL.text / PAL.text2 (dark), never hard-code white; keep contrast ≥ 4.5:1; no stars on light themes.
 Never: gold, cyan, red + yellow combos, cream/beige backgrounds. The Vande Bharat train keeps its real orange/grey livery in every palette.
 
