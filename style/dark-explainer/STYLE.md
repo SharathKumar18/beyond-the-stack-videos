@@ -9,6 +9,14 @@ Other Lemo styles allowed for short inserts if they help a beat (keep the Night 
 
 Sharath approved this look (reference_16x9.png, reference_motion.gif). scene.html is a WORKING canvas engine with a deterministic render(t) (open scene.html?t=1.5) — start from it and extend it; don't rebuild the train from scratch. Original scenes only; never copy another creator's frames or wording.
 
+## ANIMATION LEVEL — Sharath's reference (5 Dec 2026, 9:16 PM): "this kind of animation"
+Sharath sent a reference clip (AI-made, messy text) showing the animation he wants: DETAILED illustrated trains (not flat boxes), normal-train vs Vande Bharat comparisons, check/cross icons, labels popping in, one train turning into the other, his bubble bottom-right. compare.html is the clean, approved version of that — USE ITS DRAWING FUNCTIONS for every train in the video:
+- vbCoach(X,Y,w,h,wheelAngle,motorGlow,isNose): detailed Vande Bharat coach/nose (gradient orange body, grey roof + AC units, glossy window band with reflection, doors, grey band, skirt, bogies with spoked wheels, mint motor block, headlight).
+- loco(...) + icf(...): the normal train (boxy electric loco with pantograph + "NO MOTOR" coaches) in muted blue-grey.
+- bogie()/wheel(): rotating spoked wheels on bogie frames. pill(), tick(), cross() for labels and verdicts.
+- Beats to build with them (6-min video ≈ 40-60 scenes; something moves every 2-3 s): the RACE (two lanes, eased differently, progress bars, cross/tick — compare.html), "one engine drags all" (chain/tension arrows stretching from the loco), "every coach pushes" (motor blocks pulsing front-to-back, mint push arrows under each coach), braking race (stopping distance bars, regenerative energy arrows flowing up the pantograph), morph (normal train's coaches swap to Vande Bharat coaches one by one), comfort beats (door slides open, coach interior cutaway), aero nose (airflow lines over the nose vs the boxy loco).
+- Cleanliness rules (the reference was messy — never do this): every word spelled right and checked in screenshots, no overlapping labels, max 2 labels on screen at once, consistent sizes, nothing behind the face bubble, nothing touching frame edges except trains entering/leaving.
+
 COLOURS (Sharath: NO gold, NO cyan, NO red/yellow "reference" palette)
 - Background: deep night blue gradient #060E22 → #10275A → #060D1E, faint twinkling stars, far city skyline #0B1B3D, hills #091634, ground #050B19.
 - Accent 1 = BLUE #4C8DFF (sub-headlines, "speed/tech" pills, speed lines, pantograph spark). Accent 2 = MINT GREEN #34D399 (key-point pills, arrows, motor glow). Text white #F4F6F8. Nothing else bright.
