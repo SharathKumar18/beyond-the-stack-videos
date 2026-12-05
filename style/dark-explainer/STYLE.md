@@ -1,24 +1,22 @@
-# Dark Explainer style (Sharath, 5 Dec 2026) — used for the Vande Bharat videos
-Target look: bold, dark, flat-vector explainer (like popular Indian "how does X actually work" Shorts). Build ORIGINAL scenes in this look — never copy another creator's frames, wording or layouts. Reference frame: frame.png (rendered from frame.html — reuse its CSS).
+# NIGHT RAIL style (Sharath, 5 Dec 2026) — used for the Vande Bharat long-form + Short
+Sharath approved this look (reference_16x9.png, reference_motion.gif). scene.html is a WORKING canvas engine with a deterministic render(t) (open scene.html?t=1.5) — start from it and extend it; don't rebuild the train from scratch. Original scenes only; never copy another creator's frames or wording.
 
-LOOK
-- Background: near-black navy #0d1117 with a soft radial lift (#1c2230 centre), fine film grain/dot texture (~18% opacity) and a few drifting dust specks. Never cream/white backgrounds.
-- Headline: top third, centred, Montserrat Black (900) UPPERCASE, white #f2f2f2, huge (100-130 px on 1080 wide), slight drop shadow. 2-4 words.
-- Sub-headline right under it: Montserrat Black, red #ff3b3b with red glow (text-shadow 0 0 22px). 2-5 words.
-- Labels: rounded "pill" tags, 5 px outline, Montserrat ExtraBold 40-48 px, dark translucent fill. Grey #cfd3dc for neutral facts, red #ff4646 (+glow) for the problem/key number, yellow #ffd23f (+glow) for the analogy/punchline.
-- Arrows: thick yellow #ffd23f bars with a triangle head; they slide/grow in to show force/direction.
-- Illustrations: clean flat 2D vectors, no outlines, simple shapes, bright solid colours (white/blue Vande Bharat train sets, red locomotive + blue coaches for a normal train, yellow motor blocks on bogies), side view on a grey rail with dashed sleepers. One clear subject per scene, middle of the frame.
-- Text sizes stay readable on a phone; nothing in the bottom 15% of Shorts (UI) except captions; keep the right edge clear of the like/comment buttons.
+COLOURS (Sharath: NO gold, NO cyan, NO red/yellow "reference" palette)
+- Background: deep night blue gradient #060E22 → #10275A → #060D1E, faint twinkling stars, far city skyline #0B1B3D, hills #091634, ground #050B19.
+- Accent 1 = BLUE #4C8DFF (sub-headlines, "speed/tech" pills, speed lines, pantograph spark). Accent 2 = MINT GREEN #34D399 (key-point pills, arrows, motor glow). Text white #F4F6F8. Nothing else bright.
+- Vande Bharat train in its real livery: saffron/orange #F26B1D body, grey #A9B2BC band, dark windows #14212C, aero nose with headlight. A normal train for comparisons: plain blue-grey coaches #5B6B86 pulled by one boxy locomotive #2F4A7A (never the reference video's red loco + blue coaches).
 
-MOTION (every 2-4 s something changes)
-- Headline/sub punch in (scale 1.15→1, 0.25 s), pills pop in one by one (scale + fade), arrows grow from tail to head, trains slide in/out horizontally with wheels rotating, dust drifts slowly, a soft camera push-in on reveals.
-- Comparison beats: left/right or before/after (normal train vs Vande Bharat), with the same layout so the change is obvious.
-- Cuts on the beat of the narration; no slow fades except the very end.
+TYPE: Montserrat Black 900 headline (white, ~128 px on 1920), sub-headline Montserrat Black in blue with glow, pills = Montserrat ExtraBold 40 px, rounded, 5 px outline + soft glow, dark translucent fill. Small "BEYOND THE STACK" wordmark top-left.
 
-CAPTIONS: word-synced, bold white with the spoken word highlighted yellow, lower-middle, never covering the illustration.
-LONG-FORM (16:9): same look laid out for 1920x1080 — headline top-left/centre, illustration across the middle, pills around it.
+TRAIN ANIMATION (the hero — must look good every time)
+- Train eases in from the left (cubic ease-out), then cruises with a tiny 1-2 px bob.
+- Wheels rotate continuously; mint motor blocks under each coach pulse in a wave front-to-back (shows "every coach pushes").
+- Pantograph touches the overhead wire; a blue spark flickers occasionally.
+- PARALLAX: stars static, skyline slow, hills medium, catenary poles + sleepers fast, blue speed lines streak past → real sense of speed.
+- Comparison scene: normal train (one loco dragging, coaches with no motors, slower ease-in) vs Vande Bharat (motors everywhere, faster ease-in) — same layout, side by side or one after the other.
+- Other beats: acceleration race (two trains, progress bars), braking (regenerative: mint energy arrows flowing back up the pantograph), doors sliding, aero nose airflow lines. Something moves every 2-3 s.
 
-LONG-FORM 16:9 + PRESENTER BUBBLE (Sharath, 5 Dec 2026)
-- 16:9 reference: frame169.html / frame169.png; with Sharath's bubble: monday_preview.png.
-- Every long-form gets Sharath's round face bubble bottom-right (face/add_face.sh + face/face_loop.mp4: 340 px circle, white ring, 48 px margin).
-- So keep the BOTTOM-RIGHT 420x420 px of every 16:9 scene EMPTY (no train, labels or captions there): end trains/illustrations before x≈1450 when they sit low, and keep captions centred/left of x≈1400.
+LAYOUT
+- 16:9 long-form (1920x1080): headline top centre, pills mid, train on the rail at y≈850. KEEP THE BOTTOM-RIGHT 420x420 px EMPTY for Sharath's face bubble (train ends before x≈1450, as scene.html does with scale 0.78). Captions centred/left of x≈1400.
+- 9:16 Short (1080x1920): same colours/engine; headline at y≈300-450, train larger and centred around y≈1250 (crop to 2-3 coaches + nose), pills between; keep bottom 15% and right edge clear for app buttons. No face bubble on Shorts.
+- Captions: bold white, current word highlighted MINT #34D399, never over the train.

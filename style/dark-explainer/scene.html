@@ -1,0 +1,54 @@
+<!doctype html><html><head><style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style></head><body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),W=1920,H=1080;
+const GOLD='#34D399',CYAN='#4C8DFF',SAF='#F26B1D',GREY='#A9B2BC';
+function rr(X,Y,w,h,r){x.beginPath();x.moveTo(X+r,Y);x.arcTo(X+w,Y,X+w,Y+h,r);x.arcTo(X+w,Y+h,X,Y+h,r);x.arcTo(X,Y+h,X,Y,r);x.arcTo(X,Y,X+w,Y,r);x.closePath()}
+function ease(p){p=Math.max(0,Math.min(1,p));return 1-Math.pow(1-p,3)}
+function pill(t0,t,X,Y,txt,col){const p=ease((t-t0)/0.35);if(p<=0)return;x.save();x.globalAlpha=p;x.translate(X,Y);x.scale(0.8+0.2*p,0.8+0.2*p);x.font='800 40px Montserrat';const w=x.measureText(txt).width+64;rr(-w/2,-38,w,76,38);x.fillStyle='rgba(5,12,30,.75)';x.fill();x.lineWidth=5;x.strokeStyle=col;x.shadowColor=col;x.shadowBlur=16;x.stroke();x.shadowBlur=0;x.fillStyle=col;x.textAlign='center';x.textBaseline='middle';x.fillText(txt,0,2);x.restore()}
+function render(t){
+ // sky
+ let g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'#060E22');g.addColorStop(.65,'#10275A');g.addColorStop(1,'#060D1E');x.fillStyle=g;x.fillRect(0,0,W,H);
+ // stars
+ for(let i=0;i<70;i++){let sx=(i*397)%W,sy=(i*151)%420;x.fillStyle='rgba(255,255,255,'+(0.15+0.25*Math.abs(Math.sin(t*1.5+i)))+')';x.fillRect(sx,sy,2,2)}
+ // far skyline (slow)
+ x.fillStyle='#0B1B3D';let o=(t*60)%320;for(let k=-1;k<8;k++){let bx=k*320-o;[[0,120],[60,190],[120,90],[170,230],[240,140]].forEach(([dx,h])=>x.fillRect(bx+dx,690-h,50,h))}
+ // hills (mid)
+ x.fillStyle='#091634';x.beginPath();x.moveTo(0,H);let o2=(t*160)%600;for(let X=-600;X<=W+600;X+=20){x.lineTo(X-o2,700-40*Math.sin((X)/600*Math.PI*2)-20)}x.lineTo(W,H);x.fill();
+ // catenary wire + poles (fast)
+ x.strokeStyle='rgba(200,215,230,.55)';x.lineWidth=3;x.beginPath();x.moveTo(0,575);x.lineTo(W,575);x.stroke();
+ let o3=(t*900)%480;for(let X=-480;X<W+480;X+=480){let px=X-o3+200;x.fillStyle='#1B2E5C';x.fillRect(px,560,12,300);x.fillRect(px-40,560,52,10)}
+ // ground + rail
+ x.fillStyle='#050B19';x.fillRect(0,860,W,220);x.fillStyle='#C8D0D8';x.fillRect(0,850,W,8);
+ let o4=(t*900)%70;x.fillStyle='#25355C';for(let X=-70;X<W+70;X+=70)x.fillRect(X-o4,864,44,9);
+ // speed lines
+ x.strokeStyle='rgba(76,141,255,.4)';x.lineWidth=4;for(let i=0;i<9;i++){let yy=640+i*22,len=120+((i*53)%140),sx=((i*331)-(t*1400))%(W+400);if(sx<-400)sx+=W+400;x.beginPath();x.moveTo(sx,yy);x.lineTo(sx+len,yy);x.stroke()}
+ // train (enters then cruises with slight bob)
+ let tx=-1700+ease(t/1.2)*1700, bob=Math.sin(t*18)*1.5;x.save();x.translate(tx,bob);x.translate(0,886*(1-0.78));x.scale(0.78,0.78);
+ const coachW=420,top=640,ht=190;
+ for(let k=0;k<3;k++){let X=60+k*(coachW+14);rr(X,top,coachW,ht,16);x.fillStyle=SAF;x.fill();x.fillStyle=GREY;x.fillRect(X,top+118,coachW,22);
+  for(let w=0;w<5;w++){rr(X+34+w*76,top+38,56,46,8);x.fillStyle='#14212C';x.fill()}
+  // motor glow pulsing in sequence
+  let pulse=0.5+0.5*Math.sin(t*6-k*1.2);x.fillStyle=GOLD;x.shadowColor=GOLD;x.shadowBlur=20*pulse;rr(X+coachW/2-30,top+ht+2,60,16,5);x.fill();x.shadowBlur=0;
+  [X+60,X+130,X+coachW-130,X+coachW-60].forEach(wx=>{x.save();x.translate(wx,top+ht+28);x.rotate(t*12);x.fillStyle='#1B2630';x.beginPath();x.arc(0,0,26,0,7);x.fill();x.strokeStyle='#D9DEE4';x.lineWidth=5;x.stroke();x.beginPath();x.moveTo(-20,0);x.lineTo(20,0);x.moveTo(0,-20);x.lineTo(0,20);x.stroke();x.restore()})}
+ // aero nose
+ let NX=60+3*(coachW+14);x.beginPath();x.moveTo(NX,top);x.lineTo(NX+200,top);x.quadraticCurveTo(NX+430,top+30,NX+450,top+ht);x.lineTo(NX,top+ht);x.closePath();x.fillStyle=SAF;x.fill();x.fillStyle=GREY;x.fillRect(NX,top+118,330,22);
+ x.beginPath();x.moveTo(NX+230,top+30);x.quadraticCurveTo(NX+360,top+50,NX+390,top+100);x.lineTo(NX+230,top+100);x.closePath();x.fillStyle='#14212C';x.fill();
+ x.fillStyle='#FFE9A8';x.shadowColor='#FFE9A8';x.shadowBlur=25;x.beginPath();x.arc(NX+430,top+150,8,0,7);x.fill();x.shadowBlur=0;
+ [NX+70,NX+140,NX+250,NX+320].forEach(wx=>{x.save();x.translate(wx,top+ht+28);x.rotate(t*12);x.fillStyle='#1B2630';x.beginPath();x.arc(0,0,26,0,7);x.fill();x.strokeStyle='#D9DEE4';x.lineWidth=5;x.stroke();x.beginPath();x.moveTo(-20,0);x.lineTo(20,0);x.moveTo(0,-20);x.lineTo(0,20);x.stroke();x.restore()});
+ // pantograph + spark
+ let PX=60+coachW+14+200;x.strokeStyle='#C8D0D8';x.lineWidth=5;x.beginPath();x.moveTo(PX-30,top);x.lineTo(PX,(575-886*0.22)/0.78+3);x.lineTo(PX+30,top);x.stroke();
+ if(Math.sin(t*23)>0.7){x.fillStyle=CYAN;x.shadowColor=CYAN;x.shadowBlur=30;x.beginPath();x.arc(PX,(575-886*0.22)/0.78,7,0,7);x.fill();x.shadowBlur=0}
+ x.restore();
+ // headline
+ let hp=ease((t-0.2)/0.3);x.save();x.globalAlpha=hp;x.textAlign='center';x.font='900 128px Montserrat';x.fillStyle='#F4F6F8';x.fillText('VANDE BHARAT',W/2,190+(1-hp)*30);
+ x.font='900 64px Montserrat';x.fillStyle=CYAN;x.shadowColor=CYAN;x.shadowBlur=24;x.fillText('NO SEPARATE ENGINE',W/2,285);x.restore();
+ pill(1.3,t,520,440,'MOTORS UNDER EVERY COACH',GOLD);
+ pill(1.7,t,1300,440,'PICKS UP SPEED FASTER',CYAN);
+ // arrow growing
+ let ap=ease((t-2.1)/0.4);if(ap>0){x.fillStyle=GOLD;x.fillRect(820,495,380*ap,12);x.beginPath();x.moveTo(820+380*ap+30,501);x.lineTo(820+380*ap,480);x.lineTo(820+380*ap,522);x.fill()}
+ // wordmark
+ x.font='800 26px Montserrat';x.fillStyle='rgba(255,255,255,.75)';x.textAlign='left';x.fillText('BEYOND THE STACK',48,64);
+}
+const t=parseFloat(new URLSearchParams(location.search).get('t')||'0');document.fonts.ready.then(()=>{render(t);document.title='done'});
+</script></body></html>
