@@ -9,6 +9,14 @@ Other Lemo styles allowed for short inserts if they help a beat (keep the Night 
 
 Sharath approved this look (reference_16x9.png, reference_motion.gif). scene.html is a WORKING canvas engine with a deterministic render(t) (open scene.html?t=1.5) — start from it and extend it; don't rebuild the train from scratch. Original scenes only; never copy another creator's frames or wording.
 
+## SCENE LIBRARY — APPROVED (Sharath, 5 Dec 2026, 9:22 PM: "create multiple animations like this, don't repeat animations")
+scenes.html = 9 ready, distinct, approved animations (open scenes.html?scene=<name>&t=<sec>; window.render(t), window.DUR, window.READY): 
+hook (train arrives, "HOW DOES VANDE BHARAT ACTUALLY WORK?") · drag (normal train: one engine drags all, couplers stretch) · push (every coach pushes, mint arrows) · race (who pulls away faster, cross/tick) · brake (braking + energy back up the pantograph) · morph (old coaches flip into Vande Bharat coaches) · doors (automatic doors slide open, sealed gangways) · aero (boxy front vs aero nose airflow) · outro ("ONE TRAIN. MANY ENGINES." + subscribe).
+Overview: reference_scenes.png. RULES for the Monday video:
+- Use EVERY library scene AT MOST ONCE, in story order, re-timed to the narration (stretch holds/slow parallax, keep motion every 2-3 s). Change the on-screen words to match the script (keep them short, spelled right).
+- A 6-min video needs ~25-35 more beats: build NEW scenes with the same drawing functions (vbCoach/loco/icf/bogie/wheel/pill/tick/cross/arrow/rail/wire/sky) — never reuse the same animation twice. Ideas: Made-in-India factory (train set rolling out of a shed), map route line with the train dot, speed counter rolling up, acceleration graph drawing, seat/interior cutaway, Kavach-style signal boxes (only if verified), number cards with the caption-news SOURCE tag, timeline of versions, passenger-time-saved bar chart.
+- Mix with caption-news captions (news.html) on the bottom-left; keep the bubble corner clear.
+
 ## ANIMATION LEVEL — Sharath's reference (5 Dec 2026, 9:16 PM): "this kind of animation"
 Sharath sent a reference clip (AI-made, messy text) showing the animation he wants: DETAILED illustrated trains (not flat boxes), normal-train vs Vande Bharat comparisons, check/cross icons, labels popping in, one train turning into the other, his bubble bottom-right. compare.html is the clean, approved version of that — USE ITS DRAWING FUNCTIONS for every train in the video:
 - vbCoach(X,Y,w,h,wheelAngle,motorGlow,isNose): detailed Vande Bharat coach/nose (gradient orange body, grey roof + AC units, glossy window band with reflection, doors, grey band, skirt, bogies with spoked wheels, mint motor block, headlight).
