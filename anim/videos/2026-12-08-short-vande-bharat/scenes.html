@@ -1,0 +1,301 @@
+<!doctype html><html><head><style>html,body{margin:0;background:#000;overflow:hidden}</style>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+</head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),W=1080,H=1920;
+
+const PALETTES={
+ night:{name:'Night Blue + Mint (dark)',dark:1,bg:['#060E22','#10275A','#060D1E'],sky2:'#0B1B3D',ground:'#050B19',sleeper:'#25355C',pole:'#1B2E5C',rail:'#C8D0D8',A:'#4C8DFF',B:'#34D399',muted:'#8A97AD',pillBg:'rgba(5,12,30,.8)',text:'#F4F6F8',text2:'#E9EEF7',mark:'rgba(255,255,255,.6)'},
+ plum:{name:'Plum + Coral (dark)',dark:1,bg:['#12081F','#2B1247','#0D0618'],sky2:'#22113A',ground:'#0A0512',sleeper:'#3B2459',pole:'#33204F',rail:'#C8C0D8',A:'#A78BFA',B:'#FF7A6B',muted:'#A397B5',pillBg:'rgba(18,8,31,.8)',text:'#F6F2FB',text2:'#ECE6F5',mark:'rgba(255,255,255,.6)'},
+ sky:{name:'Sky White + Royal Blue + Emerald (light)',dark:0,bg:['#F7FAFF','#E4EDFB','#D6E3F7'],sky2:'#CBDAF2',ground:'#C3D1E8',sleeper:'#9DB0CF',pole:'#A9BADA',rail:'#5E6E89',A:'#2563EB',B:'#059669',muted:'#5B6B85',pillBg:'rgba(255,255,255,.92)',text:'#0F1B33',text2:'#24324D',mark:'rgba(15,27,51,.55)'},
+ mintlight:{name:'Mint White + Teal + Violet (light)',dark:0,bg:['#F6FCF9','#E2F5EC','#D3EDE1'],sky2:'#C6E6D7',ground:'#BBDCCB',sleeper:'#93BFA9',pole:'#A3CBB7',rail:'#5A7468',A:'#0F766E',B:'#7C3AED',muted:'#587266',pillBg:'rgba(255,255,255,.92)',text:'#0E231B',text2:'#1F3A2F',mark:'rgba(14,35,27,.55)'},
+};
+const PAL=PALETTES[new URLSearchParams(location.search).get('pal')||'night'];
+const BLUE=PAL.A,MINT=PAL.B,MUTED=PAL.muted;
+const ease=p=>{p=Math.max(0,Math.min(1,p));return 1-Math.pow(1-p,3)};
+const eio=p=>{p=Math.max(0,Math.min(1,p));return p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2};
+function rr(X,Y,w,h,r){x.beginPath();x.moveTo(X+r,Y);x.arcTo(X+w,Y,X+w,Y+h,r);x.arcTo(X+w,Y+h,X,Y+h,r);x.arcTo(X,Y+h,X,Y,r);x.arcTo(X,Y,X+w,Y,r);x.closePath()}
+function wheel(cx,cy,r,a){x.save();x.translate(cx,cy);x.fillStyle='#11161D';x.beginPath();x.arc(0,0,r,0,7);x.fill();
+ x.fillStyle='#8E99A6';x.beginPath();x.arc(0,0,r*.78,0,7);x.fill();x.fillStyle='#3A4552';x.beginPath();x.arc(0,0,r*.62,0,7);x.fill();
+ x.rotate(a);x.strokeStyle='#B9C3CE';x.lineWidth=r*.12;for(let i=0;i<6;i++){x.rotate(Math.PI/3);x.beginPath();x.moveTo(0,0);x.lineTo(r*.6,0);x.stroke()}
+ x.fillStyle='#DDE3EA';x.beginPath();x.arc(0,0,r*.18,0,7);x.fill();x.restore()}
+function bogie(cx,y,r,a){x.fillStyle='#2A323C';rr(cx-r*3.1,y-r*1.15,r*6.2,r*.9,6);x.fill();x.fillStyle='#454F5B';x.fillRect(cx-r*2.6,y-r*.55,r*5.2,r*.25);wheel(cx-r*1.55,y,r,a);wheel(cx+r*1.55,y,r,a)}
+function vbCoach(X,Y,w,h,a,motorGlow,nose){
+ const g=x.createLinearGradient(0,Y,0,Y+h);g.addColorStop(0,'#FF8A3D');g.addColorStop(.55,'#F26B1D');g.addColorStop(1,'#C9520F');
+ x.save();
+ if(nose){x.beginPath();x.moveTo(X,Y+10);x.lineTo(X+w*.42,Y);x.bezierCurveTo(X+w*.8,Y+4,X+w*1.02,Y+h*.45,X+w*1.05,Y+h);x.lineTo(X,Y+h);x.closePath()}else rr(X,Y,w,h,14);
+ x.fillStyle=g;x.fill();x.clip();
+ x.fillStyle='#5D6672';x.fillRect(X,Y,w*1.1,h*.13);
+ x.fillStyle='#A9B2BC';x.fillRect(X,Y+h*.66,w*1.1,h*.1);
+ x.fillStyle='#4B535E';x.fillRect(X,Y+h*.86,w*1.1,h*.14);
+ x.restore();
+ if(!nose){
+  x.fillStyle='#121A24';rr(X+w*.11,Y+h*.24,w*.78,h*.28,8);x.fill();
+  x.fillStyle='rgba(255,255,255,.10)';x.beginPath();x.moveTo(X+w*.15,Y+h*.26);x.lineTo(X+w*.32,Y+h*.26);x.lineTo(X+w*.26,Y+h*.5);x.lineTo(X+w*.09+20,Y+h*.5);x.fill();
+  x.strokeStyle='rgba(255,255,255,.18)';x.lineWidth=2;for(let i=1;i<6;i++){let wx=X+w*.11+i*w*.13;x.beginPath();x.moveTo(wx,Y+h*.24);x.lineTo(wx,Y+h*.52);x.stroke()}
+  [X+w*.03,X+w*.91].forEach(dx=>{x.strokeStyle='#8E3E0E';x.lineWidth=3;rr(dx,Y+h*.2,w*.06,h*.62,5);x.stroke();x.fillStyle='#121A24';rr(dx+w*.012,Y+h*.26,w*.036,h*.18,3);x.fill()});
+  x.fillStyle='#7B848F';x.fillRect(X+w*.3,Y-8,w*.14,10);x.fillRect(X+w*.58,Y-8,w*.14,10);
+ } else {
+  x.fillStyle='#121A24';x.beginPath();x.moveTo(X+w*.5,Y+h*.12);x.bezierCurveTo(X+w*.78,Y+h*.14,X+w*.92,Y+h*.3,X+w*.97,Y+h*.5);x.lineTo(X+w*.5,Y+h*.5);x.closePath();x.fill();
+  x.fillStyle='rgba(255,255,255,.14)';x.beginPath();x.moveTo(X+w*.56,Y+h*.16);x.lineTo(X+w*.66,Y+h*.16);x.lineTo(X+w*.6,Y+h*.46);x.lineTo(X+w*.52,Y+h*.46);x.fill();
+  x.fillStyle='#121A24';rr(X+w*.08,Y+h*.24,w*.3,h*.28,8);x.fill();
+  x.fillStyle='#FFF4D6';x.shadowColor='#FFF4D6';x.shadowBlur=22;x.beginPath();x.ellipse(X+w*.98,Y+h*.74,10,6,0,0,7);x.fill();x.shadowBlur=0;
+ }
+ if(motorGlow>0){x.fillStyle=MINT;x.shadowColor=MINT;x.shadowBlur=24*motorGlow;rr(X+w*.43,Y+h+4,w*.14,14,4);x.fill();x.shadowBlur=0}
+ const r=h*.13;bogie(X+w*.2,Y+h+r*1.3,r,a);bogie(X+w*(nose?.62:.8),Y+h+r*1.3,r,a);
+}
+function loco(X,Y,w,h,a){const g=x.createLinearGradient(0,Y,0,Y+h);g.addColorStop(0,'#5A6E93');g.addColorStop(1,'#33425F');
+ rr(X,Y,w,h,10);x.fillStyle=g;x.fill();x.fillStyle='#D8DEE8';x.fillRect(X,Y+h*.58,w,h*.07);
+ x.fillStyle='#121A24';rr(X+w*.84,Y+h*.14,w*.13,h*.3,5);x.fill();rr(X+w*.05,Y+h*.18,w*.1,h*.2,4);x.fill();
+ for(let i=0;i<5;i++){x.fillStyle='#2A3550';x.fillRect(X+w*(.25+i*.1),Y+h*.2,w*.06,h*.26)}
+ x.fillStyle='#FFF4D6';x.shadowColor='#FFF4D6';x.shadowBlur=18;x.beginPath();x.arc(X+w*.985,Y+h*.75,7,0,7);x.fill();x.shadowBlur=0;
+ x.strokeStyle=PAL.dark?'#C8D0D8':'#5E6E89';x.lineWidth=4;x.beginPath();x.moveTo(X+w*.35,Y);x.lineTo(X+w*.45,Y-38);x.lineTo(X+w*.55,Y);x.stroke();
+ const r=h*.13;bogie(X+w*.22,Y+h+r*1.3,r,a);bogie(X+w*.78,Y+h+r*1.3,r,a);}
+function icf(X,Y,w,h,a){rr(X,Y,w,h,10);x.fillStyle='#6B7A93';x.fill();x.fillStyle='#4E5B72';x.fillRect(X,Y,w,h*.12);
+ for(let i=0;i<9;i++){x.fillStyle='#1A2230';rr(X+w*.07+i*w*.095,Y+h*.26,w*.06,h*.24,3);x.fill()}
+ x.fillStyle='#C9D1DC';x.fillRect(X,Y+h*.62,w,h*.05);
+ x.fillStyle='rgba(138,151,173,.9)';x.font='700 16px Montserrat';x.textAlign='center';x.fillText('NO MOTOR',X+w/2,Y+h*.86);
+ const r=h*.13;bogie(X+w*.2,Y+h+r*1.3,r,a);bogie(X+w*.8,Y+h+r*1.3,r,a);}
+function pill(t0,t,X,Y,txt,col,size){size=size||30;const p=ease((t-t0)/.3);if(p<=0)return;x.save();x.globalAlpha=p;x.translate(X,Y);x.scale(.85+.15*p,.85+.15*p);x.font='800 '+size+'px Montserrat';const w=x.measureText(txt).width+44;rr(-w/2,-size*.95,w,size*1.9,size*.95);x.fillStyle=PAL.pillBg;x.fill();x.lineWidth=3;x.strokeStyle=col;x.shadowColor=col;x.shadowBlur=14;x.stroke();x.shadowBlur=0;x.fillStyle=col;x.textAlign='center';x.textBaseline='middle';x.fillText(txt,0,2);x.restore()}
+function tick(cx,cy,p,col){if(p<=0)return;p=Math.min(1,p);x.save();x.strokeStyle=col;x.lineWidth=10;x.lineCap='round';x.shadowColor=col;x.shadowBlur=18;x.beginPath();x.moveTo(cx-22,cy);let a=Math.min(1,p*2);x.lineTo(cx-22+16*a,cy+18*a);if(p>.5){let b=(p-.5)*2;x.lineTo(cx-6+36*b,cy+18-48*b)}x.stroke();x.restore()}
+function cross(cx2,cy,p,col){if(p<=0)return;p=Math.min(1,p);x.save();x.strokeStyle=col;x.lineWidth=10;x.lineCap='round';let a=Math.min(1,p*2),b=Math.max(0,(p-.5)*2);x.beginPath();x.moveTo(cx2-20,cy-20);x.lineTo(cx2-20+40*a,cy-20+40*a);if(b>0){x.moveTo(cx2+20,cy-20);x.lineTo(cx2+20-40*b,cy-20+40*b)}x.stroke();x.restore()}
+function arrow(x1,y1,x2,y2,col,w){w=w||8;let a=Math.atan2(y2-y1,x2-x1);x.strokeStyle=col;x.fillStyle=col;x.lineWidth=w;x.lineCap='round';x.beginPath();x.moveTo(x1,y1);x.lineTo(x2-Math.cos(a)*14,y2-Math.sin(a)*14);x.stroke();x.beginPath();x.moveTo(x2,y2);x.lineTo(x2-Math.cos(a-0.5)*26,y2-Math.sin(a-0.5)*26);x.lineTo(x2-Math.cos(a+0.5)*26,y2-Math.sin(a+0.5)*26);x.fill()}
+
+// --- 9:16 layout helpers ---
+const Q=new URLSearchParams(location.search), SCENE=Q.get('scene')||'hook';
+function sky9(t,par){par=par||0;let g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,PAL.bg[0]);g.addColorStop(.5,PAL.bg[1]);g.addColorStop(1,PAL.bg[2]);x.fillStyle=g;x.fillRect(0,0,W,H);
+ if(PAL.dark)for(let i=0;i<80;i++){x.fillStyle='rgba(255,255,255,'+(0.1+0.2*Math.abs(Math.sin(t*.7+i)))+')';x.fillRect((i*137)%W,(i*211)%600,2,2)}
+ if(par>0){x.fillStyle=PAL.sky2;let o=(t*40*par)%300;for(let k=-1;k<6;k++){let bx=k*260-o;[[0,160],[50,220],[110,130],[170,260],[210,180]].forEach(([dx,h])=>x.fillRect(bx+dx,780-h,45,h))}}}
+function rail9(y,t,sp){sp=sp||0;x.fillStyle=PAL.ground;x.fillRect(0,y+6,W,H-y);x.fillStyle=PAL.rail;x.fillRect(0,y,W,6);let o=(t*sp)%64;x.fillStyle=PAL.sleeper;for(let X=-64;X<W+64;X+=64)x.fillRect(X-o,y+10,40,7)}
+function wire9(y,t,sp){sp=sp||0;x.strokeStyle=PAL.dark?'rgba(200,215,230,.5)':'rgba(60,80,110,.5)';x.lineWidth=3;x.beginPath();x.moveTo(0,y);x.lineTo(W,y);x.stroke();let o=(t*sp)%420;for(let X=-420;X<W+420;X+=420){x.fillStyle=PAL.pole;x.fillRect(X-o+180,y-15,10,350)}}
+function mark9(){x.font='800 18px Montserrat';x.textAlign='left';x.fillStyle=PAL.mark;x.fillText('BEYOND THE STACK',36,50)}
+function head9(t,txt,sub,col){col=col||BLUE;let p=ease(t/.3);x.save();x.globalAlpha=p;x.textAlign='center';
+ x.font='900 68px Montserrat';x.fillStyle=PAL.text;
+ // Word-wrap headline
+ let words=txt.split(' '),lines=[],cur='';
+ for(let w of words){let test=cur?cur+' '+w:w;if(x.measureText(test).width>W-120){lines.push(cur);cur=w}else cur=test}
+ if(cur)lines.push(cur);
+ let ly=340;for(let l of lines){x.fillText(l,W/2,ly);ly+=78}
+ if(sub){x.font='900 42px Montserrat';x.fillStyle=col;x.shadowColor=col;x.shadowBlur=20;x.fillText(sub,W/2,ly+20);x.shadowBlur=0}
+ x.restore()}
+// Short VB train: 2 coaches + nose, larger scale
+function vbShort(X,Y,s,a,t,glow){glow=glow||1;x.save();x.translate(X,Y);x.scale(s,s);
+ vbCoach(0,0,340,112,a,glow*(.5+.5*Math.sin(t*7)),false);
+ vbCoach(352,0,340,112,a,glow*(.5+.5*Math.sin(t*7-1.1)),false);
+ vbCoach(704,0,330,112,a,glow*(.5+.5*Math.sin(t*7-2.2)),true);
+ x.restore()}
+// Short normal train: loco + 2 coaches
+function oldShort(X,Y,s,a){x.save();x.translate(X,Y);x.scale(s,s);icf(0,10,330,100,a);icf(345,10,330,100,a);loco(690,0,300,110,a);x.restore()}
+
+// ===== SCENES (9:16 Shorts, night palette) =====
+const S={
+// 1. HOOK: train arrives, no engine, quiet hum
+hook:{d:7.73,f(t){
+ sky9(t,1);wire9(960,t,600);rail9(1280,t,900);
+ let p=ease(t/2.0);
+ vbShort(-900+p*1050,1140,0.85,t*28,t);
+ // "PICTURE THIS" flash
+ let fp=ease(t/.25)-ease((t-.8)/.3);
+ if(fp>0){x.save();x.globalAlpha=fp;x.font='900 80px Montserrat';x.textAlign='center';x.fillStyle=PAL.text;x.fillText('PICTURE THIS',W/2,420);x.restore()}
+ // Main title appears
+ let tp=ease((t-1.8)/.4);
+ x.save();x.globalAlpha=tp;x.textAlign='center';
+ x.font='900 56px Montserrat';x.fillStyle=PAL.text;x.fillText('NO ENGINE',W/2,360);x.fillText('AT THE FRONT',W/2,430);
+ x.font='900 38px Montserrat';x.fillStyle=BLUE;x.shadowColor=BLUE;x.shadowBlur=16;x.fillText('HOW IS THIS POSSIBLE?',W/2,500);x.shadowBlur=0;
+ x.restore();
+ // Quiet hum visualization (subtle sound waves)
+ if(t>4.5){let wp=ease((t-4.5)/.5);x.save();x.globalAlpha=wp*.5;x.strokeStyle=MINT;x.lineWidth=2;
+  for(let i=0;i<3;i++){let r2=40+i*25+((t-4.5)*30);x.beginPath();x.arc(W/2,1200,r2,0,Math.PI*2);x.stroke()}
+  x.restore();
+  pill(5.0,t,W/2,650,'QUIET ELECTRIC HUM',MINT,28)}
+ mark9()}},
+
+// 2. REVEAL: "VANDE BHARAT EXPRESS"
+reveal:{d:7.04,f(t){
+ sky9(t,.5);wire9(960,t,300);rail9(1280,t,400);
+ vbShort(60,1140,0.85,t*22,t);
+ // Big title slam
+ let tp=ease(t/.35);
+ x.save();x.globalAlpha=tp;x.textAlign='center';
+ x.font='900 72px Montserrat';x.fillStyle=BLUE;x.shadowColor=BLUE;x.shadowBlur=24;
+ x.fillText('VANDE BHARAT',W/2,340);
+ x.fillText('EXPRESS',W/2,420);x.shadowBlur=0;
+ x.font='900 36px Montserrat';x.fillStyle=PAL.text;
+ x.fillText("INDIA'S FASTEST TRAIN",W/2,500);
+ x.restore();
+ // "Unlike any train" pill
+ pill(3.5,t,W/2,620,'UNLIKE ANY TRAIN',BLUE,28);
+ // Speed counter rolls up
+ if(t>2){let sp=ease((t-2)/2)*160;
+  x.save();x.textAlign='center';x.font='900 100px Montserrat';x.fillStyle=MINT;x.shadowColor=MINT;x.shadowBlur=20;
+  x.fillText(Math.round(sp)+' km/h',W/2,800);x.shadowBlur=0;
+  x.font='700 24px Montserrat';x.fillStyle=PAL.text2;x.fillText('TOP SPEED',W/2,840);x.restore()}
+ mark9()}},
+
+// 3. DRAG: normal train, one loco dragging
+drag:{d:7.16,f(t){
+ sky9(t,.2);rail9(1280,t,150);
+ head9(t,'A NORMAL TRAIN','ONE ENGINE DRAGS EVERYTHING',MUTED);
+ // Normal train in center with tension/lag
+ let base=-100+ease((t-.3)/3)*150,a=t*10;
+ let lag=[0,1,2].map(i=>Math.max(0,Math.sin(Math.min(1,t/1.5)*Math.PI))*i*18);
+ x.save();x.translate(0,1120);x.scale(.8,.8);
+ loco(base+690-lag[0],0,300,110,a);
+ icf(base+345-lag[1],10,330,100,a);
+ icf(base-lag[2],10,330,100,a);
+ x.restore();
+ // Tension arrows on couplers
+ for(let i=0;i<2;i++){let pp=ease((t-1.0-i*.3)/.3);
+  if(pp>0){x.save();x.globalAlpha=pp;let cx=base*0.8+690*.8-i*345*.8-lag[i]*.8;
+   arrow(cx-50,1180,cx+30,1180,MUTED,6);x.restore()}}
+ pill(2.0,t,W/2,700,'ALL THE PULLING',MUTED,30);
+ pill(2.8,t,W/2,780,'FROM ONE PLACE',MUTED,28);
+ // "Flipped that" text
+ if(t>5){let fp=ease((t-5)/.3);x.save();x.globalAlpha=fp;x.textAlign='center';x.font='900 48px Montserrat';x.fillStyle=MINT;x.shadowColor=MINT;x.shadowBlur=18;x.fillText('FLIPPED COMPLETELY',W/2,900);x.shadowBlur=0;x.restore()}
+ mark9()}},
+
+// 4. PUSH: motors under every coach, push arrows
+push:{d:6.90,f(t){
+ sky9(t,.6);wire9(960,t,400);rail9(1280,t,500);
+ head9(t,'VANDE BHARAT','EVERY COACH PUSHES',MINT);
+ vbShort(40,1140,0.85,t*25,t,1.5);
+ // Push arrows under each coach, staggered
+ for(let k=0;k<3;k++){let pp=ease((t-.8-k*.4)/.3);
+  if(pp>0){let cx=40+(k*352+170)*0.85;x.save();x.globalAlpha=pp;
+   arrow(cx-70,1360,cx+70,1360,MINT,8);x.restore()}}
+ pill(1.5,t,W/2,700,'MOTORS UNDER THE FLOOR',MINT,26);
+ pill(2.5,t,W/2,780,'THE WHOLE TRAIN PUSHES',BLUE,26);
+ mark9()}},
+
+// 5. RACE: speed comparison, two lanes
+race:{d:9.65,f(t){
+ sky9(t,0);
+ // Title
+ let hp=ease(t/.3);x.save();x.globalAlpha=hp;x.textAlign='center';x.font='900 54px Montserrat';x.fillStyle=PAL.text;x.fillText('WHO PULLS AWAY',W/2,300);x.fillText('FASTER?',W/2,370);x.restore();
+ // Divider
+ x.fillStyle=PAL.dark?'rgba(255,255,255,.12)':'rgba(15,27,51,.12)';x.fillRect(0,980,W,3);
+ // Lane 1: Normal train (slow, eio over 8s)
+ x.fillStyle=PAL.rail;x.fillRect(0,880,W,5);x.fillStyle=PAL.sleeper;for(let X=0;X<W;X+=64)x.fillRect(X,880+8,40,6);
+ x.font='900 36px Montserrat';x.textAlign='left';x.fillStyle=MUTED;x.fillText('NORMAL TRAIN',60,520);
+ let p1=eio(Math.max(0,t-.5)/8.5),X1=-850+p1*900,a1=p1*35;
+ x.save();x.translate(X1,0);x.scale(.65,.65);
+ icf(0,540,330,100,a1);icf(345,540,330,100,a1);loco(690,530,300,110,a1);
+ x.restore();
+ pill(1.5,t,780,560,'1 ENGINE',MUTED,24);
+ // Lane 2: Vande Bharat (fast ease over 3s)
+ x.fillStyle=PAL.rail;x.fillRect(0,1380,W,5);x.fillStyle=PAL.sleeper;for(let X=0;X<W;X+=64)x.fillRect(X,1380+8,40,6);
+ x.font='900 36px Montserrat';x.textAlign='left';x.fillStyle=BLUE;x.fillText('VANDE BHARAT',60,1030);
+ let p2=ease(Math.max(0,t-.5)/2.5),X2=-800+p2*950,a2=p2*50;
+ x.save();x.translate(X2,0);x.scale(.65,.65);
+ vbCoach(0,1540,340,112,a2,.5+.5*Math.sin(t*7),false);
+ vbCoach(352,1540,340,112,a2,.5+.5*Math.sin(t*7-1.1),false);
+ vbCoach(704,1540,330,112,a2,.5+.5*Math.sin(t*7-2.2),true);
+ x.restore();
+ pill(2.0,t,780,1070,'EVERY COACH',MINT,24);
+ // Progress bars
+ [[920,p1,MUTED],[1430,p2,BLUE]].forEach(([y,p,col])=>{x.fillStyle=PAL.dark?'rgba(255,255,255,.08)':'rgba(15,27,51,.10)';rr(60,y,W-120,12,6);x.fill();x.fillStyle=col;rr(60,y,(W-120)*p,12,6);x.fill()});
+ // Speed counter
+ if(t>3.5){let sp2=ease((t-3.5)/1)*160;x.save();x.textAlign='center';x.font='900 60px Montserrat';x.fillStyle=MINT;x.shadowColor=MINT;x.shadowBlur=14;x.fillText(Math.round(sp2)+' km/h',W/2,1520);x.shadowBlur=0;x.restore()}
+ // Verdict icons
+ cross(950,620,(t-7)/.4,MUTED);tick(950,1130,(t-5)/.4,MINT);
+ mark9()}},
+
+// 6. BRAKE: regenerative braking, energy flows back
+brake:{d:11.48,f(t){
+ sky9(t,0);wire9(960,t,0);rail9(1280,t,0);
+ head9(t,"HERE'S THE WILD PART",'REGENERATIVE BRAKING',BLUE);
+ // Train decelerating
+ let sp=ease(t/3);let X=-800+sp*850;
+ vbShort(X,1140,0.85,(1-Math.pow(1-Math.min(1,t/3),2))*30,t,0);
+ // Pantograph to wire
+ let px=X+(1*352+170)*0.85;
+ x.strokeStyle=PAL.dark?'#C8D0D8':'#5E6E89';x.lineWidth=4;
+ x.beginPath();x.moveTo(px-20,1140);x.lineTo(px,962);x.lineTo(px+20,1140);x.stroke();
+ // Energy dots flowing UP to wire after t>3
+ if(t>3){for(let i=0;i<8;i++){let ph=((t*1.2+i/8)%1);let yy=1300-ph*340;
+  x.fillStyle=MINT;x.shadowColor=MINT;x.shadowBlur=14;x.beginPath();x.arc(px,yy,7,0,7);x.fill();x.shadowBlur=0}
+  // Energy flowing along wire
+  let wp=ease((t-3.5)/.8);x.strokeStyle=MINT;x.lineWidth=5;x.globalAlpha=.7;
+  x.beginPath();x.moveTo(px,960);x.lineTo(px+wp*500,960);x.moveTo(px,960);x.lineTo(px-wp*500,960);x.stroke();x.globalAlpha=1}
+ // Pills for the story beats
+ pill(2.0,t,W/2,700,'MOTORS RUN IN REVERSE',BLUE,26);
+ pill(4.5,t,W/2,780,'MOTION → ELECTRICITY',MINT,26);
+ // "MAKES POWER" big text
+ if(t>8){let mp=ease((t-8)/.4);x.save();x.globalAlpha=mp;x.textAlign='center';x.font='900 52px Montserrat';x.fillStyle=MINT;x.shadowColor=MINT;x.shadowBlur=20;x.fillText('MAKES POWER',W/2,870);x.font='900 38px Montserrat';x.fillText("WHILE IT'S STOPPING",W/2,930);x.shadowBlur=0;x.restore()}
+ mark9()}},
+
+// 7. AERO: bullet nose vs boxy front
+aero:{d:7.94,f(t){
+ sky9(t,0);
+ head9(t,'SHAPE MATTERS','CUTTING THROUGH THE AIR',BLUE);
+ // Top: boxy loco (muted)
+ x.save();x.translate(-400,660);x.scale(.85,.85);loco(690,0,300,110,0);x.restore();
+ x.font='800 28px Montserrat';x.textAlign='left';x.fillStyle=MUTED;x.fillText('BOXY FRONT',80,650);
+ // Bottom: aero nose (blue highlight)
+ x.save();x.translate(-400,1050);x.scale(.85,.85);vbCoach(690,0,330,112,0,0,true);x.restore();
+ x.fillStyle=BLUE;x.fillText('AERO NOSE',80,1040);
+ // Airflow lines - boxy (turbulent, wavy)
+ for(let i=0;i<6;i++){let ph=(t*.8+i/6)%1;let X0=950-ph*900;let y0=680+i*14;
+  x.strokeStyle='rgba(138,151,173,.6)';x.lineWidth=3;x.beginPath();x.moveTo(X0,y0);
+  let wob=X0<600?Math.sin(X0/18+i)*16:0;x.lineTo(X0-100,y0+wob);x.stroke()}
+ // Airflow lines - aero (smooth, follow nose)
+ for(let i=0;i<6;i++){let ph=(t*1.1+i/6)%1;let X0=950-ph*900;let y0=1070+i*14;
+  let bend=X0<680&&X0>400?-(i<4?(680-X0)/300*25:0):0;
+  x.strokeStyle='rgba(76,141,255,.8)';x.lineWidth=3;x.beginPath();x.moveTo(X0,y0+bend);x.lineTo(X0-120,y0+bend);x.stroke()}
+ // Verdict icons
+ cross(900,780,(t-4)/.4,MUTED);tick(900,1170,(t-3)/.4,MINT);
+ mark9()}},
+
+// 8. FACTORY: made in India, ICF Chennai
+factory:{d:6.28,f(t){
+ sky9(t,0);
+ // India outline (simple)
+ x.save();x.translate(W/2,900);let sp=ease(t/.6);x.scale(sp,sp);x.globalAlpha=sp;
+ x.strokeStyle=BLUE;x.lineWidth=4;x.shadowColor=BLUE;x.shadowBlur=20;
+ // Simplified India outline
+ x.beginPath();x.moveTo(0,-280);x.bezierCurveTo(80,-300,160,-260,180,-200);x.bezierCurveTo(200,-140,190,-80,170,-20);
+ x.bezierCurveTo(160,40,140,100,100,180);x.bezierCurveTo(70,250,40,300,0,340);
+ x.bezierCurveTo(-30,310,-60,260,-90,190);x.bezierCurveTo(-120,120,-150,50,-170,-20);
+ x.bezierCurveTo(-190,-90,-200,-160,-180,-220);x.bezierCurveTo(-150,-270,-80,-290,0,-280);
+ x.stroke();x.shadowBlur=0;
+ // Chennai dot
+ if(t>1.5){let dp=ease((t-1.5)/.3);x.fillStyle=MINT;x.shadowColor=MINT;x.shadowBlur=16*dp;
+  x.beginPath();x.arc(60,180,10*dp,0,7);x.fill();x.shadowBlur=0;
+  x.font='800 22px Montserrat';x.fillStyle=MINT;x.textAlign='left';x.fillText('CHENNAI',78,186)}
+ x.restore();
+ // Title
+ let tp=ease(t/.35);x.save();x.globalAlpha=tp;x.textAlign='center';
+ x.font='900 58px Montserrat';x.fillStyle=PAL.text;x.fillText('DESIGNED & BUILT',W/2,330);
+ x.font='900 58px Montserrat';x.fillStyle=MINT;x.shadowColor=MINT;x.shadowBlur=18;x.fillText('IN INDIA',W/2,400);x.shadowBlur=0;
+ x.restore();
+ // Factory icon (simplified shed shape)
+ if(t>2.5){let fp=ease((t-2.5)/.4);x.save();x.globalAlpha=fp;x.translate(W/2,1400);
+  x.fillStyle=PAL.pillBg;x.beginPath();x.moveTo(-120,0);x.lineTo(-120,-80);x.lineTo(0,-120);x.lineTo(120,-80);x.lineTo(120,0);x.closePath();x.fill();
+  x.strokeStyle=BLUE;x.lineWidth=3;x.stroke();
+  // Rolling train out of shed
+  let rp=ease((t-3)/.8);x.save();x.translate(-80+rp*160,-20);x.scale(.2,.2);
+  vbCoach(0,0,330,112,0,.8,true);x.restore();
+  x.restore()}
+ pill(2.0,t,W/2,500,'ICF CHENNAI',BLUE,28);
+ pill(3.5,t,W/2,1550,'ONE TRAIN, MADE RIGHT HERE',MINT,26);
+ mark9()}},
+
+// 9. OUTRO: CTA + end card
+outro:{d:4.63,f(t){
+ sky9(t,1);wire9(960,t,800);rail9(1280,t,1000);
+ vbShort(40,1140,0.85,t*35,t);
+ let tp=ease(t/.35);x.save();x.globalAlpha=tp;x.textAlign='center';
+ x.font='900 52px Montserrat';x.fillStyle=PAL.text;x.fillText('FULL VIDEO ↑',W/2,350);
+ x.font='900 36px Montserrat';x.fillStyle=BLUE;x.shadowColor=BLUE;x.shadowBlur=14;
+ x.fillText('VANDE BHARAT EXPLAINED',W/2,420);x.shadowBlur=0;
+ x.restore();
+ pill(1.0,t,W/2,560,'SUBSCRIBE',BLUE,34);
+ pill(1.5,t,W/2,650,'BEYOND THE STACK',MINT,30);
+ mark9()}}
+};
+
+window.render=function(t){if(S[SCENE])S[SCENE].f(t)};
+window.DUR=S[SCENE]?S[SCENE].d:5;
+document.fonts.load('900 40px Montserrat').then(()=>document.fonts.ready).then(()=>{window.render(parseFloat(Q.get('t')||'0'));window.READY=true});
+</script></body></html>

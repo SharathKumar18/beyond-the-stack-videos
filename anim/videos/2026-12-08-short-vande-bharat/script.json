@@ -1,0 +1,36 @@
+{
+  "title": "No Engine. 160 km/h. How?",
+  "speed": 0.97,
+  "lead": 0.1,
+  "gap": 0.28,
+  "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2215265",
+    "https://en.wikipedia.org/wiki/Vande_Bharat_Express",
+    "https://en.wikipedia.org/wiki/Train_18",
+    "https://icf.indianrailways.gov.in/"
+  ],
+  "lines": [
+    {"text": "Picture this.", "scene": "hook"},
+    {"text": "A train pulls into the station, and there's no engine at the front.", "scene": "hook"},
+    {"text": "No diesel smoke, just a quiet electric hum.", "scene": "hook"},
+    {"text": "That's the Vande Bharat Express, India's fastest train.", "scene": "reveal", "gap": 0.4},
+    {"text": "And what makes it fast is unlike any train you've ridden.", "scene": "reveal"},
+    {"text": "See, a normal train has one locomotive dragging twenty dead-weight coaches.", "scene": "drag", "gap": 0.4},
+    {"text": "Vande Bharat flipped that completely.", "scene": "drag"},
+    {"text": "Every single coach has its own electric motors underneath.", "scene": "push"},
+    {"text": "Instead of pulling, the whole train pushes itself forward.", "scene": "push", "gap": 0.4},
+    {"text": "That's how it hits a hundred and sixty kilometres per hour.", "scene": "race"},
+    {"text": "It goes from zero to a hundred in under a minute.", "scene": "race"},
+    {"text": "A normal train is still crawling out of the station.", "scene": "race"},
+    {"text": "Now here's the wild part.", "scene": "brake", "gap": 0.4},
+    {"text": "When the driver brakes, those same motors run in reverse.", "scene": "brake"},
+    {"text": "They turn motion into electricity and feed it back into the grid.", "scene": "brake"},
+    {"text": "The train makes power while it's stopping.", "scene": "brake"},
+    {"text": "Then there's the nose, shaped like a bullet to cut through wind.", "scene": "aero", "gap": 0.4},
+    {"text": "While normal trains fight the air with a flat, boxy face.", "scene": "aero"},
+    {"text": "And all of this was designed and built in India.", "scene": "factory"},
+    {"text": "One factory in Chennai, one train, made right here.", "scene": "factory", "gap": 0.4},
+    {"text": "Want the full story?", "scene": "outro"},
+    {"text": "The six-minute video is linked right here.", "scene": "outro"}
+  ]
+}
