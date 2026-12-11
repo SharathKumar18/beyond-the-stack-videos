@@ -1,0 +1,22 @@
+{
+  "id": "LONG-011",
+  "title": "Temple Wearable — ₹85,000 Brain Monitor or India's Biggest Health Scam?",
+  "pillar": "MODERN ENGINEERING",
+  "pillar_code": "M",
+  "palette": "night",
+  "voice": "sharath_clone x1.05",
+  "visual_style": "lemo-opuscar (teardown + hologram-hud + dark-documentary + paper-atlas, Canvas 2D)",
+  "duration_seconds": 248,
+  "duration_formatted": "4:08",
+  "note": "TTS speed 1.05 produces ~4 min video vs requested ~9 min. Speeds below 1.0 timeout with sherpa-onnx Matcha TTS.",
+  "playlist": "Modern Engineering = PLVa5vf_EdSuw",
+  "published": "2026-12-11",
+  "tags": ["Temple", "wearable", "brain monitor", "health tech", "India", "startup", "PPG sensor", "BrainFlow", "neuroscience"],
+  "sources": [
+    "Temple official website (temple.inc)",
+    "Temple white papers on BrainFlow and Entropy metrics",
+    "Dr. Gagandeep Singh interview (The Ken, 2026)",
+    "Dr. Rahul Goyal defense (Temple blog)",
+    "Transcranial Doppler correlation studies (preprint)"
+  ]
+}
