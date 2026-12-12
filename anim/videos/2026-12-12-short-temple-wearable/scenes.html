@@ -1,0 +1,757 @@
+<!doctype html><html><head><style>html,body{margin:0;background:#000;overflow:hidden}
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&display=swap');
+</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),W=1080,H=1920;
+
+const PALETTES={
+ night:{name:'Night Blue + Mint (dark)',dark:1,bg:['#060E22','#10275A','#060D1E'],A:'#4C8DFF',B:'#34D399',muted:'#8A97AD',pillBg:'rgba(5,12,30,.8)',text:'#F4F6F8',text2:'#E9EEF7',mark:'rgba(255,255,255,.6)'},
+ plum:{name:'Plum + Coral (dark)',dark:1,bg:['#12081F','#2B1247','#0D0618'],A:'#A78BFA',B:'#FF7A6B',muted:'#A397B5',pillBg:'rgba(18,8,31,.8)',text:'#F6F2FB',text2:'#ECE6F5',mark:'rgba(255,255,255,.6)'},
+ sky:{name:'Sky White + Royal Blue + Emerald (light)',dark:0,bg:['#F7FAFF','#E4EDFB','#D6E3F7'],A:'#2563EB',B:'#059669',muted:'#5B6B85',pillBg:'rgba(255,255,255,.92)',text:'#0F1B33',text2:'#24324D',mark:'rgba(15,27,51,.55)'},
+ mintlight:{name:'Mint White + Teal + Violet (light)',dark:0,bg:['#F6FCF9','#E2F5EC','#D3EDE1'],A:'#0F766E',B:'#7C3AED',muted:'#587266',pillBg:'rgba(255,255,255,.92)',text:'#0E231B',text2:'#1F3A2F',mark:'rgba(14,35,27,.55)'},
+};
+const PAL=PALETTES[new URLSearchParams(location.search).get('pal')||'plum'];
+const A=PAL.A,B=PAL.B,MUTED=PAL.muted;
+const ease=p=>{p=Math.max(0,Math.min(1,p));return 1-Math.pow(1-p,3)};
+const eio=p=>{p=Math.max(0,Math.min(1,p));return p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2};
+const Q=new URLSearchParams(location.search),SCENE=Q.get('scene')||'hook';
+
+function rr(X,Y,w,h,r){x.beginPath();x.moveTo(X+r,Y);x.arcTo(X+w,Y,X+w,Y+h,r);x.arcTo(X+w,Y+h,X,Y+h,r);x.arcTo(X,Y+h,X,Y,r);x.arcTo(X,Y,X+w,Y,r);x.closePath()}
+function pill(t0,t,X,Y,txt,col,size){size=size||34;const p=ease((t-t0)/.3);if(p<=0)return;x.save();x.globalAlpha=p;x.translate(X,Y);x.scale(.85+.15*p,.85+.15*p);x.font='800 '+size+'px Montserrat';const w=x.measureText(txt).width+48;rr(-w/2,-size*.9,w,size*1.8,size*.9);x.fillStyle=PAL.pillBg;x.fill();x.lineWidth=3;x.strokeStyle=col;x.shadowColor=col;x.shadowBlur=14;x.stroke();x.shadowBlur=0;x.fillStyle=col;x.textAlign='center';x.textBaseline='middle';x.fillText(txt,0,2);x.restore()}
+function tick(cx,cy,p,col){if(p<=0)return;p=Math.min(1,p);x.save();x.strokeStyle=col;x.lineWidth=10;x.lineCap='round';x.shadowColor=col;x.shadowBlur=16;x.beginPath();x.moveTo(cx-22,cy);let a=Math.min(1,p*2);x.lineTo(cx-22+16*a,cy+18*a);if(p>.5){let b=(p-.5)*2;x.lineTo(cx-6+36*b,cy+18-48*b)}x.stroke();x.restore()}
+function cross(cx,cy,p,col){if(p<=0)return;p=Math.min(1,p);x.save();x.strokeStyle=col;x.lineWidth=10;x.lineCap='round';let a=Math.min(1,p*2),b=Math.max(0,(p-.5)*2);x.beginPath();x.moveTo(cx-20,cy-20);x.lineTo(cx-20+40*a,cy-20+40*a);if(b>0){x.moveTo(cx+20,cy-20);x.lineTo(cx+20-40*b,cy-20+40*b)}x.stroke();x.restore()}
+function arrow(x1,y1,x2,y2,col,w){w=w||8;let a=Math.atan2(y2-y1,x2-x1);x.strokeStyle=col;x.fillStyle=col;x.lineWidth=w;x.lineCap='round';x.beginPath();x.moveTo(x1,y1);x.lineTo(x2-Math.cos(a)*14,y2-Math.sin(a)*14);x.stroke();x.beginPath();x.moveTo(x2,y2);x.lineTo(x2-Math.cos(a-0.5)*26,y2-Math.sin(a-0.5)*26);x.lineTo(x2-Math.cos(a+0.5)*26,y2-Math.sin(a+0.5)*26);x.fill()}
+function mark(){x.font='700 18px Montserrat';x.textAlign='left';x.fillStyle=PAL.mark;x.fillText('BEYOND THE STACK',30,36)}
+function sky(t){let g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,PAL.bg[0]);g.addColorStop(.5,PAL.bg[1]);g.addColorStop(1,PAL.bg[2]);x.fillStyle=g;x.fillRect(0,0,W,H);
+ if(PAL.dark)for(let i=0;i<80;i++){x.fillStyle='rgba(255,255,255,'+(0.08+0.15*Math.abs(Math.sin(t*.5+i*1.7)))+')';x.fillRect((i*311)%W,(i*197)%(H*.35),1.5,1.5)}}
+function head(t,txt,sub,col){col=col||A;let p=ease(t/.3);x.save();x.globalAlpha=p;x.textAlign='center';x.font='900 68px Montserrat';x.fillStyle=PAL.text;x.fillText(txt,W/2,340+(1-p)*16);if(sub){x.font='900 42px Montserrat';x.fillStyle=col;x.shadowColor=col;x.shadowBlur=18;x.fillText(sub,W/2,400)}x.restore()}
+
+// ===== TEMPLE WEARABLE DRAWING FUNCTIONS =====
+
+// Head silhouette (side profile, stylized)
+function headSilhouette(cx,cy,s,templeGlow){
+ x.save();x.translate(cx,cy);x.scale(s,s);
+ // skull outline
+ x.beginPath();
+ x.moveTo(-30,120); // chin
+ x.quadraticCurveTo(-60,60,-50,0); // jaw to cheek
+ x.quadraticCurveTo(-55,-50,-30,-80); // cheek to forehead
+ x.quadraticCurveTo(0,-130,50,-120); // forehead curve
+ x.quadraticCurveTo(100,-100,110,-50); // top of head
+ x.quadraticCurveTo(115,10,100,60); // back of head
+ x.quadraticCurveTo(85,110,50,120); // back to neck
+ x.lineTo(-30,120);
+ x.closePath();
+ let g=x.createLinearGradient(-60,-130,110,120);
+ g.addColorStop(0,'#3B2459');g.addColorStop(.5,'#2B1247');g.addColorStop(1,'#1A0A30');
+ x.fillStyle=g;x.fill();
+ x.strokeStyle=A;x.lineWidth=2.5;x.shadowColor=A;x.shadowBlur=6;x.stroke();x.shadowBlur=0;
+ // eye
+ x.fillStyle='#1A0A30';x.beginPath();x.ellipse(-28,-20,16,9,-.1,0,Math.PI*2);x.fill();
+ x.strokeStyle=PAL.muted;x.lineWidth=1.5;x.stroke();
+ // ear
+ x.beginPath();x.ellipse(95,0,10,22,0,-.8,2.4);x.strokeStyle=A;x.lineWidth=2;x.stroke();
+ // temple spot glow
+ if(templeGlow>0){
+  x.fillStyle=B;x.shadowColor=B;x.shadowBlur=30*templeGlow;x.globalAlpha=templeGlow*.8;
+  x.beginPath();x.arc(-42,-55,12,0,Math.PI*2);x.fill();
+  x.shadowBlur=0;x.globalAlpha=1;
+ }
+ x.restore();
+}
+
+// Wrist with fitness band
+function wristBand(cx,cy,s,col){
+ x.save();x.translate(cx,cy);x.scale(s,s);
+ // forearm
+ x.fillStyle='#3B2459';x.strokeStyle=A;x.lineWidth=2;
+ x.beginPath();x.moveTo(-40,80);x.lineTo(-30,-80);x.quadraticCurveTo(-25,-100,0,-100);
+ x.quadraticCurveTo(25,-100,30,-80);x.lineTo(40,80);x.closePath();x.fill();x.stroke();
+ // band
+ let g=x.createLinearGradient(-35,-10,35,-10);g.addColorStop(0,col||B);g.addColorStop(1,A);
+ x.fillStyle=g;rr(-38,-20,76,40,8);x.fill();
+ x.strokeStyle='rgba(255,255,255,.3)';x.lineWidth=1.5;rr(-38,-20,76,40,8);x.stroke();
+ // small screen on band
+ x.fillStyle='#0D0618';rr(-24,-12,48,24,4);x.fill();
+ // heart icon
+ x.fillStyle=B;x.font='700 16px Montserrat';x.textAlign='center';x.fillText('♥',0,4);
+ x.restore();
+}
+
+// Temple device (headband with sensor module)
+function templeDevice(cx,cy,s,glow){
+ x.save();x.translate(cx,cy);x.scale(s,s);
+ // headband arc
+ x.strokeStyle=A;x.lineWidth=8;x.shadowColor=A;x.shadowBlur=10*glow;
+ x.beginPath();x.arc(0,0,90,-.3,Math.PI+.3);x.stroke();x.shadowBlur=0;
+ // sensor module at temple
+ let g=x.createLinearGradient(-100,-20,-100,20);g.addColorStop(0,A);g.addColorStop(1,'#6D5BB0');
+ x.fillStyle=g;rr(-110,-18,36,36,8);x.fill();
+ x.strokeStyle='rgba(255,255,255,.4)';x.lineWidth=1.5;rr(-110,-18,36,36,8);x.stroke();
+ // LED dots on module
+ x.fillStyle=B;x.shadowColor=B;x.shadowBlur=8*glow;
+ x.beginPath();x.arc(-98,-4,3,0,7);x.fill();
+ x.beginPath();x.arc(-88,-4,3,0,7);x.fill();
+ x.shadowBlur=0;
+ // inner padding
+ x.strokeStyle='rgba(167,139,250,.3)';x.lineWidth=4;
+ x.beginPath();x.arc(0,0,82,-.2,Math.PI+.2);x.stroke();
+ x.restore();
+}
+
+// Blood vessel cross-section
+function vesselCross(cx,cy,r,pulsePhase,showArtery){
+ x.save();x.translate(cx,cy);
+ // outer skin layer
+ x.fillStyle='#3B2459';x.beginPath();x.arc(0,0,r,0,7);x.fill();
+ x.strokeStyle=A;x.lineWidth=2;x.stroke();
+ // dermis layer
+ x.fillStyle='#2B1247';x.beginPath();x.arc(0,0,r*.82,0,7);x.fill();
+ // vessel wall
+ let vr=r*.55+Math.sin(pulsePhase)*r*.04;
+ x.fillStyle='#5B2459';x.beginPath();x.arc(0,0,vr+8,0,7);x.fill();
+ // blood flow (animated)
+ let g=x.createRadialGradient(0,0,0,0,0,vr);
+ g.addColorStop(0,B);g.addColorStop(.6,'#CC3A2B');g.addColorStop(1,'#8B1A10');
+ x.fillStyle=g;x.beginPath();x.arc(0,0,vr,0,7);x.fill();
+ // blood cells floating
+ for(let i=0;i<6;i++){
+  let a=pulsePhase*2+i*1.05;let d=vr*.3+vr*.4*((Math.sin(a*.7+i)*.5+.5));
+  let bx=Math.cos(a)*d,by=Math.sin(a)*d;
+  x.fillStyle='rgba(255,122,107,.7)';x.beginPath();x.ellipse(bx,by,5,3,a,0,7);x.fill();
+ }
+ if(showArtery){
+  x.font='700 16px Montserrat';x.textAlign='center';x.fillStyle=PAL.text;
+  x.fillText('TEMPORAL',0,r+24);x.fillText('ARTERY',0,r+44);
+ }
+ x.restore();
+}
+
+// Brain outline (top view, simplified)
+function brainOutline(cx,cy,s,glow,entropy){
+ x.save();x.translate(cx,cy);x.scale(s,s);
+ // left hemisphere
+ x.beginPath();
+ x.moveTo(0,-80);x.bezierCurveTo(-60,-85,-100,-40,-95,10);
+ x.bezierCurveTo(-90,60,-50,90,-5,85);x.lineTo(0,85);x.lineTo(0,-80);
+ x.fillStyle='#2B1247';x.fill();x.strokeStyle=A;x.lineWidth=2;x.shadowColor=A;x.shadowBlur=8*glow;x.stroke();
+ // right hemisphere
+ x.beginPath();
+ x.moveTo(0,-80);x.bezierCurveTo(60,-85,100,-40,95,10);
+ x.bezierCurveTo(90,60,50,90,5,85);x.lineTo(0,85);x.lineTo(0,-80);
+ x.fillStyle='#331550';x.fill();x.stroke();x.shadowBlur=0;
+ // folds (sulci)
+ x.strokeStyle='rgba(167,139,250,.4)';x.lineWidth=1.5;
+ [[-50,-30,-70,20,-30,50],[-30,-60,-55,-10,-20,30],[50,-30,70,20,30,50],[30,-60,55,-10,20,30]].forEach(([x1,y1,cx1,cy1,x2,y2])=>{
+  x.beginPath();x.moveTo(x1,y1);x.quadraticCurveTo(cx1,cy1,x2,y2);x.stroke();
+ });
+ // entropy sparks
+ if(entropy>0){
+  for(let i=0;i<8;i++){
+   let a=entropy*3+i*.785;let d=40+20*Math.sin(a*2.1+i);
+   let sx=Math.cos(a)*d,sy=Math.sin(a)*d;
+   x.fillStyle=B;x.shadowColor=B;x.shadowBlur=10;x.globalAlpha=.4+.4*Math.sin(entropy*5+i*1.2);
+   x.beginPath();x.arc(sx,sy,3,0,7);x.fill();
+  }
+  x.globalAlpha=1;x.shadowBlur=0;
+ }
+ x.restore();
+}
+
+// PPG sensor beam
+function ppgBeam(cx,cy,s,t,intensity){
+ x.save();x.translate(cx,cy);x.scale(s,s);
+ // sensor housing
+ let g=x.createLinearGradient(-20,-30,20,-30);g.addColorStop(0,'#4B2D6B');g.addColorStop(1,'#3B2050');
+ x.fillStyle=g;rr(-22,-35,44,30,6);x.fill();
+ x.strokeStyle=A;x.lineWidth=2;rr(-22,-35,44,30,6);x.stroke();
+ // IR LEDs
+ for(let i=-1;i<=1;i++){
+  x.fillStyle=B;x.shadowColor=B;x.shadowBlur=12*intensity;
+  x.beginPath();x.arc(i*12,-20,4,0,7);x.fill();
+ }
+ x.shadowBlur=0;
+ // light beams going down into skin
+ for(let i=-1;i<=1;i++){
+  let bx=i*12;
+  x.save();x.globalAlpha=.3+.4*intensity;
+  let bg=x.createLinearGradient(bx,-10,bx,100);
+  bg.addColorStop(0,B);bg.addColorStop(.5,'rgba(255,122,107,.3)');bg.addColorStop(1,'rgba(255,122,107,0)');
+  x.fillStyle=bg;
+  x.beginPath();x.moveTo(bx-8,-6);x.lineTo(bx-18,100);x.lineTo(bx+18,100);x.lineTo(bx+8,-6);x.closePath();x.fill();
+  x.restore();
+ }
+ // reflected beam (detector)
+ let rp=ease((t-.5)/.5);
+ if(rp>0){
+  x.save();x.globalAlpha=rp*.5;
+  let rg=x.createLinearGradient(30,80,30,-10);
+  rg.addColorStop(0,'rgba(167,139,250,.4)');rg.addColorStop(1,'rgba(167,139,250,0)');
+  x.fillStyle=rg;
+  x.beginPath();x.moveTo(20,80);x.lineTo(26,-6);x.lineTo(38,-6);x.lineTo(44,80);x.closePath();x.fill();
+  x.restore();
+ }
+ x.restore();
+}
+
+// Pulse wave line
+function pulseWave(y,t,speed,amp,col){
+ x.save();x.strokeStyle=col||B;x.lineWidth=3;x.shadowColor=col||B;x.shadowBlur=10;
+ x.beginPath();
+ let off=t*speed*200;
+ for(let px=0;px<=W;px+=2){
+  let phase=(px+off)*.015;
+  let beat=Math.pow(Math.max(0,Math.sin(phase)),12);
+  let v=beat*amp+Math.sin(phase*.3)*amp*.1;
+  if(px===0)x.moveTo(px,y-v);else x.lineTo(px,y-v);
+ }
+ x.stroke();x.shadowBlur=0;
+ // leading dot
+ let dotX=W*.75;let dotPhase=(dotX+off)*.015;let dotBeat=Math.pow(Math.max(0,Math.sin(dotPhase)),12);
+ let dotY=y-(dotBeat*amp+Math.sin(dotPhase*.3)*amp*.1);
+ x.fillStyle=col||B;x.shadowColor=col||B;x.shadowBlur=14;
+ x.beginPath();x.arc(dotX,dotY,6,0,7);x.fill();
+ x.shadowBlur=0;x.restore();
+}
+
+// Metric gauge card
+function metricCard(cx,cy,w,h,label,value,unit,col,progress,t0,t){
+ let p=ease((t-t0)/.4);if(p<=0)return;
+ x.save();x.globalAlpha=p;x.translate(cx,cy);x.scale(.9+.1*p,.9+.1*p);
+ // card bg
+ rr(-w/2,-h/2,w,h,16);x.fillStyle=PAL.pillBg;x.fill();
+ x.strokeStyle=col;x.lineWidth=2;x.shadowColor=col;x.shadowBlur=12;rr(-w/2,-h/2,w,h,16);x.stroke();x.shadowBlur=0;
+ // label
+ x.font='700 20px Montserrat';x.textAlign='center';x.fillStyle=PAL.muted;x.fillText(label,0,-h/2+32);
+ // value
+ x.font='900 44px Montserrat';x.fillStyle=col;
+ let displayVal=progress<1?(parseFloat(value)*progress).toFixed(value.includes('.')?1:0):value;
+ x.fillText(displayVal,0,8);
+ // unit
+ x.font='700 18px Montserrat';x.fillStyle=PAL.text2;x.fillText(unit,0,36);
+ // bottom bar
+ rr(-w/2+12,h/2-16,w-24,6,3);x.fillStyle='rgba(255,255,255,.08)';x.fill();
+ rr(-w/2+12,h/2-16,(w-24)*Math.min(1,progress),6,3);x.fillStyle=col;x.fill();
+ x.restore();
+}
+
+// Doctor figure (simple but clear)
+function doctorFig(cx,cy,s,alpha){
+ x.save();x.translate(cx,cy);x.scale(s,s);x.globalAlpha=alpha;
+ // body (white coat)
+ x.fillStyle='#E8E0F0';
+ x.beginPath();x.moveTo(-25,10);x.lineTo(-30,80);x.lineTo(30,80);x.lineTo(25,10);x.closePath();x.fill();
+ x.strokeStyle=PAL.muted;x.lineWidth=2;x.stroke();
+ // head
+ x.fillStyle='#3B2459';x.beginPath();x.arc(0,-15,22,0,7);x.fill();
+ x.strokeStyle=A;x.lineWidth=2;x.stroke();
+ // stethoscope
+ x.strokeStyle=B;x.lineWidth=2.5;x.beginPath();x.moveTo(-8,10);x.quadraticCurveTo(-15,40,-5,55);x.stroke();
+ x.fillStyle=B;x.beginPath();x.arc(-5,55,5,0,7);x.fill();
+ // cross on coat
+ x.fillStyle=B;x.fillRect(-4,30,8,18);x.fillRect(-9,35,18,8);
+ x.restore();
+}
+
+// Signal wave (noisy or clean)
+function signalLine(y,t,noisy,col,alpha){
+ x.save();x.globalAlpha=alpha||1;x.strokeStyle=col;x.lineWidth=2.5;
+ x.beginPath();
+ for(let px=0;px<=W;px+=3){
+  let base=Math.sin(px*.008+t*2)*30+Math.sin(px*.02+t*3)*15;
+  let noise=noisy?(Math.sin(px*.15+t*17)*12+Math.sin(px*.09+t*11)*8):0;
+  let v=y-base-noise;
+  if(px===0)x.moveTo(px,v);else x.lineTo(px,v);
+ }
+ x.stroke();x.restore();
+}
+
+// ===== SCENES =====
+const S={
+
+// 1. HOOK: fitness band → forehead (4.1s)
+hook:{d:4.1,f(t){
+ sky(t);
+ // wrist band slides up and morphs to forehead band
+ let phase=eio(Math.min(1,t/2.2));
+ // wrist position → head position
+ let bandY=1200-phase*300;
+ let bandScale=1-phase*.3;
+ if(phase<.5){
+  // show wrist with band
+  let wp=1-phase*2;
+  x.save();x.globalAlpha=wp;
+  wristBand(W/2,1200,1.8,B);
+  x.restore();
+ }
+ if(phase>.3){
+  // show head with device appearing
+  let hp=ease((phase-.3)/.7);
+  x.save();x.globalAlpha=hp;
+  headSilhouette(W/2,950,2.8,Math.max(0,(phase-.6)/.4));
+  templeDevice(W/2-120,890,2.2,Math.max(0,(phase-.7)/.3));
+  x.restore();
+ }
+ // morphing band in between
+ if(phase>.1&&phase<.7){
+  let mp=Math.sin(((phase-.1)/.6)*Math.PI);
+  x.save();x.globalAlpha=mp*.6;
+  x.strokeStyle=A;x.lineWidth=6;x.shadowColor=A;x.shadowBlur=20;
+  let my=1200-phase*450;
+  x.beginPath();x.arc(W/2,my,40+phase*30,0,Math.PI*2);x.stroke();
+  x.shadowBlur=0;x.restore();
+ }
+ // question text
+ let tp=ease((t-1.8)/.35);
+ if(tp>0){
+  x.save();x.globalAlpha=tp;x.textAlign='center';
+  x.font='900 56px Montserrat';x.fillStyle=PAL.text;
+  x.fillText('YOUR WRIST?',W/2,380+(1-tp)*14);
+  x.font='900 56px Montserrat';x.fillStyle=B;x.shadowColor=B;x.shadowBlur=18;
+  x.fillText('NO. YOUR FOREHEAD.',W/2,460);
+  x.restore();
+ }
+ mark();
+}},
+
+// 2. DEVICE: Temple on head, price, Zomato founder (10.8s)
+device:{d:10.8,f(t){
+ sky(t);
+ // head with device
+ let hp=ease(t/.6);
+ headSilhouette(W/2,900,3.2*hp,Math.min(1,t/1.5));
+ templeDevice(W/2-135,830,2.6*hp,0.5+0.5*Math.sin(t*3));
+ // price tag drops in
+ let pp=ease((t-1.2)/.4);
+ if(pp>0){
+  x.save();x.globalAlpha=pp;x.translate(W/2+160,750);x.scale(pp,pp);x.rotate(-.12);
+  rr(-90,-30,180,60,12);x.fillStyle=B;x.shadowColor=B;x.shadowBlur=16;x.fill();x.shadowBlur=0;
+  x.font='900 32px Montserrat';x.textAlign='center';x.fillStyle='#FFF';x.fillText('₹85,000',0,10);
+  x.restore();
+ }
+ // "TEMPLE" title
+ head(t,'TEMPLE','READS YOUR BRAIN?',B);
+ // phone comparison (line 2)
+ let phonep=ease((t-5)/.4);
+ if(phonep>0&&t<8){
+  x.save();x.globalAlpha=phonep;
+  // phone icon
+  x.strokeStyle=MUTED;x.lineWidth=3;rr(W/2-200,1250,100,170,14);x.stroke();
+  x.fillStyle='#1A0A30';rr(W/2-200,1250,100,170,14);x.fill();
+  x.fillStyle=MUTED;x.beginPath();x.arc(W/2-150,1400,6,0,7);x.fill();
+  // vs
+  x.font='900 36px Montserrat';x.textAlign='center';x.fillStyle=PAL.muted;x.fillText('VS',W/2,1340);
+  // device icon
+  x.strokeStyle=A;x.lineWidth=3;
+  x.beginPath();x.arc(W/2+150,1310,50,.3,Math.PI-.3);x.stroke();
+  rr(W/2+108,1298,24,24,6);x.fillStyle=A;x.fill();
+  // costs more label
+  pill(5.6,t,W/2,1500,'COSTS MORE THAN MOST PHONES',B,26);
+  x.restore();
+ }
+ // Zomato founder hint (line 3)
+ let zp=ease((t-8)/.4);
+ if(zp>0){
+  x.save();x.globalAlpha=zp;
+  // plate/fork icon (food delivery)
+  x.strokeStyle=A;x.lineWidth=3;
+  x.beginPath();x.arc(W/2,1300,40,0,7);x.stroke();
+  x.fillStyle=PAL.pillBg;x.beginPath();x.arc(W/2,1300,38,0,7);x.fill();
+  x.font='700 36px Montserrat';x.textAlign='center';x.fillStyle=A;x.fillText('🍽',W/2,1312);
+  pill(8.5,t,W/2,1450,"INDIA'S BIGGEST FOOD APP FOUNDER",A,24);
+  x.restore();
+ }
+ mark();
+}},
+
+// 3. ARTERY: temporal artery under skull (6.3s)
+artery:{d:6.3,f(t){
+ sky(t);
+ head(t,'THE ENGINEERING','WHY THIS SPOT?',A);
+ // skull cross-section
+ let sp=ease((t-.4)/.8);
+ // side view of head with layers
+ x.save();x.translate(W/2,950);x.scale(sp*2.5,sp*2.5);
+ // skin layer
+ x.fillStyle='#3B2459';x.strokeStyle=A;x.lineWidth=2;
+ x.beginPath();x.moveTo(-120,-100);x.quadraticCurveTo(-140,0,-120,100);
+ x.lineTo(120,100);x.quadraticCurveTo(140,0,120,-100);x.closePath();
+ x.fill();x.stroke();
+ // skull bone layer
+ x.fillStyle='#1A0A30';
+ x.beginPath();x.moveTo(-90,-80);x.quadraticCurveTo(-110,0,-90,80);
+ x.lineTo(90,80);x.quadraticCurveTo(110,0,90,-80);x.closePath();x.fill();
+ x.strokeStyle='rgba(167,139,250,.3)';x.lineWidth=1.5;x.stroke();
+ // temporal artery (between skin and skull)
+ let pulse=Math.sin(t*6)*.5+.5;
+ x.strokeStyle=B;x.lineWidth=5+pulse*2;x.shadowColor=B;x.shadowBlur=12;
+ x.beginPath();x.moveTo(-100,-70);
+ x.bezierCurveTo(-105,-30,-108,20,-100,70);x.stroke();
+ x.shadowBlur=0;
+ // blood flow dots moving along artery
+ for(let i=0;i<5;i++){
+  let p=((t*1.5+i*.2)%1);
+  let ay=-70+p*140;
+  let ax=-100-5*Math.sin(p*3);
+  x.fillStyle=B;x.globalAlpha=.5+.3*Math.sin(t*8+i);
+  x.beginPath();x.arc(ax,ay,3.5,0,7);x.fill();
+ }
+ x.globalAlpha=1;
+ // labels
+ x.font='700 14px Montserrat';x.textAlign='left';x.fillStyle=PAL.text2;
+ let lp1=ease((t-1.5)/.3);
+ if(lp1>0){x.globalAlpha=lp1;x.fillText('SKIN',55,-60);
+  x.strokeStyle=PAL.muted;x.lineWidth=1;x.beginPath();x.moveTo(50,-63);x.lineTo(-115,-63);x.stroke();x.globalAlpha=1}
+ let lp2=ease((t-2)/.3);
+ if(lp2>0){x.globalAlpha=lp2;x.fillStyle=B;x.fillText('TEMPORAL ARTERY',55,-10);
+  x.strokeStyle=B;x.lineWidth=1;x.beginPath();x.moveTo(50,-13);x.lineTo(-95,-13);x.stroke();x.globalAlpha=1}
+ let lp3=ease((t-2.5)/.3);
+ if(lp3>0){x.globalAlpha=lp3;x.fillStyle=PAL.text2;x.fillText('SKULL BONE',55,40);
+  x.strokeStyle=PAL.muted;x.lineWidth=1;x.beginPath();x.moveTo(50,37);x.lineTo(-85,37);x.stroke();x.globalAlpha=1}
+ x.restore();
+ // "Fed by brain's blood supply"
+ pill(3.5,t,W/2,1400,'SAME BLOOD AS YOUR BRAIN',B,26);
+ mark();
+}},
+
+// 4. WINDOW: "window into brain's plumbing" (8.7s)
+window:{d:8.7,f(t){
+ sky(t);
+ head(t,'CLOSEST ACCESS','WITHOUT SURGERY',A);
+ // skull with circular window
+ let wp=ease((t-.5)/.8);
+ x.save();x.translate(W/2,950);x.scale(wp*2.8,wp*2.8);
+ // solid skull
+ x.fillStyle='#1A0A30';x.beginPath();x.arc(0,0,100,0,7);x.fill();
+ x.strokeStyle=A;x.lineWidth=2;x.stroke();
+ // circular "window" opening
+ let openP=eio((t-1.5)/1.2);
+ let wr=openP*55;
+ if(wr>0){
+  x.save();x.beginPath();x.arc(-30,-10,wr,0,7);x.clip();
+  // brain visible through window
+  let bg=x.createRadialGradient(-30,-10,0,-30,-10,wr);
+  bg.addColorStop(0,'#5B2459');bg.addColorStop(.6,'#3B1540');bg.addColorStop(1,'#2B1030');
+  x.fillStyle=bg;x.fillRect(-90,-70,120,120);
+  // blood vessels inside
+  x.strokeStyle=B;x.lineWidth=2;x.shadowColor=B;x.shadowBlur=8;
+  for(let i=0;i<4;i++){
+   let a=i*1.5+.3;x.beginPath();
+   x.moveTo(-30,-10);
+   x.quadraticCurveTo(-30+Math.cos(a)*25,-10+Math.sin(a)*25,-30+Math.cos(a)*45,-10+Math.sin(a)*45);x.stroke();
+  }
+  x.shadowBlur=0;
+  // pulsing blood flow
+  for(let i=0;i<6;i++){
+   let a=t*2+i;let d=10+15*((t*1.2+i*.3)%1);
+   x.fillStyle=B;x.globalAlpha=.3+.3*Math.sin(t*5+i);
+   x.beginPath();x.arc(-30+Math.cos(a)*d,-10+Math.sin(a)*d,2.5,0,7);x.fill();
+  }
+  x.globalAlpha=1;x.restore();
+  // window frame ring
+  x.strokeStyle=A;x.lineWidth=3;x.shadowColor=A;x.shadowBlur=10;
+  x.beginPath();x.arc(-30,-10,wr,0,7);x.stroke();x.shadowBlur=0;
+ }
+ // lock icon on the other side (skull barrier)
+ let lp=ease((t-3.5)/.3);
+ if(lp>0){
+  x.save();x.globalAlpha=lp;x.strokeStyle=MUTED;x.lineWidth=2;
+  x.beginPath();x.arc(50,10,12,Math.PI,0);x.stroke();
+  rr(38,10,24,18,4);x.fillStyle=MUTED;x.fill();
+  x.restore();
+ }
+ x.restore();
+ // "window into brain's plumbing"
+ pill(3,t,W/2,1350,"A WINDOW INTO YOUR BRAIN",A,28);
+ pill(5,t,W/2,1430,'NO SURGERY NEEDED',B,26);
+ mark();
+}},
+
+// 5. PPG: sensor pressing, infrared light (7.4s)
+ppg:{d:7.4,f(t){
+ sky(t);
+ head(t,'PPG SENSORS','INFRARED LIGHT',B);
+ // skin surface
+ let surfY=850;
+ x.fillStyle='#2B1247';x.fillRect(0,surfY,W,H-surfY);
+ x.fillStyle='#3B2459';x.fillRect(0,surfY,W,8);
+ // sensor descending onto skin
+ let descP=ease((t-.3)/.8);
+ let sensorY=surfY-80+descP*50;
+ ppgBeam(W/2,sensorY,3,Math.max(0,t-1.2),ease((t-1.2)/.5));
+ // vessel underneath skin
+ let vp=ease((t-1.5)/.5);
+ if(vp>0){
+  x.save();x.globalAlpha=vp;
+  // artery cross-section below skin
+  vesselCross(W/2,surfY+180,60,t*5,false);
+  // connecting line from sensor to artery
+  x.strokeStyle='rgba(255,122,107,.2)';x.lineWidth=1;x.setLineDash([4,4]);
+  x.beginPath();x.moveTo(W/2,sensorY+90);x.lineTo(W/2,surfY+120);x.stroke();
+  x.setLineDash([]);
+  x.restore();
+ }
+ // light wave animation
+ if(t>1.8){
+  let wp=ease((t-1.8)/.5);
+  for(let i=0;i<3;i++){
+   let wave_t=((t-1.8)*1.5+i*.33)%1;
+   let wy=sensorY+30+wave_t*120;
+   x.save();x.globalAlpha=(1-wave_t)*.4*wp;
+   x.strokeStyle=B;x.lineWidth=2;
+   x.beginPath();x.arc(W/2,wy,20+wave_t*30,0,7);x.stroke();
+   x.restore();
+  }
+ }
+ // labels
+ pill(2.5,t,W/2,1350,'INFRARED LIGHT',B,30);
+ pill(4,t,W/2,1440,'READS BLOOD PULSES',A,26);
+ // pulse wave at bottom
+ if(t>4.5){
+  let pwp=ease((t-4.5)/.5);
+  x.save();x.globalAlpha=pwp;
+  pulseWave(1550,t,1,40,B);
+  x.restore();
+ }
+ mark();
+}},
+
+// 6. PULSE: beat by beat real time (3.4s)
+pulse:{d:3.4,f(t){
+ sky(t);
+ // big centered heartbeat display
+ let p=ease(t/.3);
+ x.save();x.globalAlpha=p;
+ // main pulse wave
+ pulseWave(900,t,1.2,120,B);
+ // secondary wave (thinner)
+ pulseWave(1050,t,1.0,60,A);
+ // "BEAT BY BEAT" text pulses with heartbeat
+ let beat=Math.pow(Math.max(0,Math.sin(t*5)),8);
+ x.textAlign='center';x.font='900 72px Montserrat';
+ x.fillStyle=B;x.shadowColor=B;x.shadowBlur=20+beat*30;
+ let sc=1+beat*.08;
+ x.save();x.translate(W/2,420);x.scale(sc,sc);
+ x.fillText('BEAT BY BEAT',0,0);x.restore();
+ x.shadowBlur=0;
+ // "REAL TIME" subtitle
+ x.font='900 44px Montserrat';x.fillStyle=A;
+ x.fillText('REAL TIME',W/2,500);
+ // BPM counter
+ let bpm=Math.round(72+beat*8);
+ x.font='900 90px Montserrat';x.fillStyle=PAL.text;
+ x.fillText(bpm+'',W/2,1350);
+ x.font='700 28px Montserrat';x.fillStyle=PAL.muted;
+ x.fillText('BPM',W/2,1400);
+ // ring around BPM
+ x.strokeStyle=B;x.lineWidth=4;x.shadowColor=B;x.shadowBlur=10+beat*15;
+ x.beginPath();x.arc(W/2,1360,80,0,7);x.stroke();
+ x.shadowBlur=0;
+ x.restore();
+ // no-blood pill
+ pill(.8,t,W/2,1550,'NO BLOOD DRAWN',A,26);
+ mark();
+}},
+
+// 7. SIGNAL: three metrics dashboard (8.4s)
+signal:{d:8.4,f(t){
+ sky(t);
+ head(t,'ONE SIGNAL','THREE CLAIMS',A);
+ // central signal wave
+ let sp=ease((t-.3)/.5);
+ if(sp>0){
+  x.save();x.globalAlpha=sp;
+  pulseWave(650,t,1,30,MUTED);
+  x.restore();
+ }
+ // arrow splitting into 3
+ let ap=ease((t-1.2)/.5);
+ if(ap>0){
+  x.save();x.globalAlpha=ap;
+  // central line down
+  x.strokeStyle=MUTED;x.lineWidth=3;x.setLineDash([6,4]);
+  x.beginPath();x.moveTo(W/2,680);x.lineTo(W/2,750);x.stroke();
+  // split to 3
+  x.beginPath();x.moveTo(W/2,750);x.lineTo(W/2-250,850);x.stroke();
+  x.beginPath();x.moveTo(W/2,750);x.lineTo(W/2,850);x.stroke();
+  x.beginPath();x.moveTo(W/2,750);x.lineTo(W/2+250,850);x.stroke();
+  x.setLineDash([]);
+  x.restore();
+ }
+ // Three metric cards
+ let prog1=ease((t-2)/.8);
+ let prog2=ease((t-3.2)/.8);
+ let prog3=ease((t-4.4)/.8);
+ metricCard(W/2-280,980,220,160,'BLOOD FLOW','14.2','mL/min',B,prog1,2,t);
+ metricCard(W/2,980,220,160,'TEMPERATURE','36.8','°C',A,prog2,3.2,t);
+ metricCard(W/2+280,980,220,160,'ENTROPY','0.73','index',B,prog3,4.4,t);
+ // "entropy" explanation
+ if(t>5.5){
+  let ep=ease((t-5.5)/.4);
+  x.save();x.globalAlpha=ep;
+  // brain with sparks
+  brainOutline(W/2,1300,.8,ep,t-5.5);
+  x.restore();
+  pill(6,t,W/2,1480,'HOW UNPREDICTABLE YOUR BRAIN IS',A,22);
+ }
+ mark();
+}},
+
+// 8. DOCTORS: skepticism, scalp vs brain (5.4s)
+doctors:{d:5.4,f(t){
+ sky(t);
+ // "BUT DOCTORS SAY..." dramatic
+ let tp=ease(t/.25);
+ x.save();x.globalAlpha=tp;x.textAlign='center';
+ x.font='900 64px Montserrat';x.fillStyle=B;x.shadowColor=B;x.shadowBlur=20;
+ x.fillText('BUT DOCTORS SAY...',W/2,350);
+ x.shadowBlur=0;x.restore();
+ // doctor figure
+ let dp=ease((t-.5)/.5);
+ doctorFig(W/2,580,2.5*dp,dp);
+ // split comparison: scalp vs brain
+ let sp=ease((t-1.5)/.5);
+ if(sp>0){
+  x.save();x.globalAlpha=sp;
+  // divider
+  x.strokeStyle=PAL.muted;x.lineWidth=2;x.setLineDash([8,6]);
+  x.beginPath();x.moveTo(W/2,850);x.lineTo(W/2,1400);x.stroke();x.setLineDash([]);
+  // LEFT: scalp blood
+  x.textAlign='center';x.font='800 28px Montserrat';x.fillStyle=MUTED;
+  x.fillText('SCALP BLOOD',W/4,900);
+  // scalp surface with vessel
+  x.strokeStyle=MUTED;x.lineWidth=4;
+  x.beginPath();x.moveTo(W/4-80,1000);x.bezierCurveTo(W/4-40,980,W/4+40,1020,W/4+80,1000);x.stroke();
+  // wavy vessel on top
+  x.strokeStyle='rgba(163,151,181,.5)';x.lineWidth=3;
+  x.beginPath();x.moveTo(W/4-60,990);x.bezierCurveTo(W/4-20,975,W/4+20,1005,W/4+60,990);x.stroke();
+  cross(W/4,1100,(t-2.2)/.4,B);
+  // RIGHT: brain activity
+  x.font='800 28px Montserrat';x.fillStyle=A;
+  x.fillText('BRAIN ACTIVITY',3*W/4,900);
+  brainOutline(3*W/4,1020,.6,sp*.5,0);
+  cross(3*W/4,1150,(t-2.8)/.4,B);
+  x.restore();
+ }
+ // bottom pill
+ pill(3,t,W/2,1480,'PPG READS SCALP, NOT BRAIN',MUTED,24);
+ mark();
+}},
+
+// 9. AI FILTER: company claims AI separates signals (6.6s)
+aifilter:{d:6.6,f(t){
+ sky(t);
+ head(t,'THE COMPANY SAYS','AI SEPARATES THE SIGNALS',A);
+ // mixed/noisy signal at top
+ let sp=ease((t-.5)/.5);
+ if(sp>0){
+  x.save();x.globalAlpha=sp;
+  x.font='700 20px Montserrat';x.textAlign='left';x.fillStyle=MUTED;x.fillText('RAW SIGNAL',60,620);
+  signalLine(700,t,true,MUTED,.7);
+  x.restore();
+ }
+ // AI filter box sweeps down
+ let fp=ease((t-2)/.8);
+ if(fp>0){
+  let filterY=760+fp*100;
+  // filter box
+  x.save();
+  rr(W/2-160,filterY-25,320,50,12);
+  x.fillStyle=PAL.pillBg;x.fill();
+  x.strokeStyle=A;x.lineWidth=3;x.shadowColor=A;x.shadowBlur=14;
+  rr(W/2-160,filterY-25,320,50,12);x.stroke();x.shadowBlur=0;
+  x.font='900 24px Montserrat';x.textAlign='center';x.fillStyle=A;
+  x.fillText('AI FILTER',W/2,filterY+8);
+  x.restore();
+  // separated signals below
+  let sep=ease((t-3)/.6);
+  if(sep>0){
+   x.save();x.globalAlpha=sep;
+   // brain signal (clean, purple)
+   x.font='700 18px Montserrat';x.textAlign='left';x.fillStyle=A;x.fillText('BRAIN SIGNAL',60,920);
+   signalLine(980,t,false,A,.8);
+   // scalp noise (gray, noisy)
+   x.fillStyle=MUTED;x.fillText('SCALP NOISE',60,1080);
+   signalLine(1140,t,true,MUTED,.4);
+   x.restore();
+  }
+ }
+ // question mark (no independent study)
+ let qp=ease((t-4.5)/.4);
+ if(qp>0){
+  x.save();x.globalAlpha=qp;x.textAlign='center';
+  x.font='900 120px Montserrat';x.fillStyle=B;x.shadowColor=B;x.shadowBlur=24;
+  x.fillText('?',W/2,1380);x.shadowBlur=0;
+  x.restore();
+  pill(5,t,W/2,1480,'NO INDEPENDENT STUDY YET',B,24);
+ }
+ mark();
+}},
+
+// 10. VERDICT: the ₹85,000 question + subscribe (9.6s)
+verdict:{d:9.6,f(t){
+ sky(t);
+ // price in center with orbiting question marks
+ let pp=ease(t/.5);
+ x.save();x.globalAlpha=pp;x.textAlign='center';
+ // big price
+ x.font='900 80px Montserrat';x.fillStyle=B;x.shadowColor=B;x.shadowBlur=22;
+ x.fillText('₹85,000',W/2,500);x.shadowBlur=0;
+ x.font='900 36px Montserrat';x.fillStyle=PAL.text;
+ x.fillText('THE QUESTION',W/2,560);
+ x.restore();
+ // orbiting ?s
+ for(let i=0;i<5;i++){
+  let a=t*.8+i*1.257;let r=160+30*Math.sin(t*2+i);
+  let qx=W/2+Math.cos(a)*r,qy=520+Math.sin(a)*r*.6;
+  let qp=ease((t-.5-i*.15)/.3);
+  if(qp>0){x.save();x.globalAlpha=qp*.6;x.font='900 40px Montserrat';x.textAlign='center';
+   x.fillStyle=i%2?A:B;x.fillText('?',qx,qy);x.restore()}
+ }
+ // "breakthrough or..." split
+ let sp=ease((t-2.5)/.5);
+ if(sp>0){
+  x.save();x.globalAlpha=sp;
+  // left: breakthrough
+  x.textAlign='center';
+  rr(W/2-240,800,200,200,20);x.fillStyle=PAL.pillBg;x.fill();
+  x.strokeStyle=A;x.lineWidth=3;rr(W/2-240,800,200,200,20);x.stroke();
+  x.font='900 20px Montserrat';x.fillStyle=A;x.fillText('BREAKTHROUGH',W/2-140,860);
+  x.font='700 16px Montserrat';x.fillStyle=PAL.text2;x.fillText('PPG',W/2-140,920);
+  tick(W/2-140,970,(t-3.2)/.4,A);
+  // right: expensive headband
+  rr(W/2+40,800,200,200,20);x.fillStyle=PAL.pillBg;x.fill();
+  x.strokeStyle=B;x.lineWidth=3;rr(W/2+40,800,200,200,20);x.stroke();
+  x.font='900 20px Montserrat';x.fillStyle=B;x.fillText('MOST EXPENSIVE',W/2+140,860);
+  x.font='700 16px Montserrat';x.fillStyle=PAL.text2;x.fillText('HEADBAND',W/2+140,920);
+  cross(W/2+140,970,(t-3.8)/.4,B);
+  x.restore();
+ }
+ // VS between them
+ let vp=ease((t-3)/.3);
+ if(vp>0){
+  x.save();x.globalAlpha=vp;x.textAlign='center';
+  x.font='900 32px Montserrat';x.fillStyle=PAL.muted;x.fillText('OR',W/2,920);
+  x.restore();
+ }
+ // subscribe CTA
+ let cp=ease((t-7)/.4);
+ if(cp>0){
+  x.save();x.globalAlpha=cp;x.textAlign='center';
+  // subscribe button
+  rr(W/2-150,1300,300,70,35);x.fillStyle=A;x.shadowColor=A;x.shadowBlur=18;x.fill();x.shadowBlur=0;
+  x.font='900 30px Montserrat';x.fillStyle='#FFF';x.fillText('SUBSCRIBE',W/2,1345);
+  // "Full video on our channel"
+  x.font='700 24px Montserrat';x.fillStyle=PAL.text2;
+  x.fillText('FULL VIDEO ON OUR CHANNEL',W/2,1250);
+  x.restore();
+ }
+ mark();
+}},
+
+};
+
+window.render=function(t){S[SCENE].f(t)};window.DUR=S[SCENE].d;
+document.fonts.load('900 40px Montserrat').then(()=>document.fonts.ready).then(()=>{window.render(parseFloat(Q.get('t')||'0'));window.READY=true});
+</script></body></html>

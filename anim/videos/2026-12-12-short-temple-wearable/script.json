@@ -1,0 +1,37 @@
+{
+  "title": "₹85,000 to Read Your BRAIN… Doctors Say It's FAKE",
+  "speed": 1.05,
+  "lead": 0.1,
+  "outro": 0.5,
+  "gap": 0.15,
+  "music": "bed",
+  "sources": [
+    "https://trak.in/stories/temple-wearable-opens-pre-orders-in-india-at-%E2%82%B985000/",
+    "https://www.digit.in/news/wearable-devices/temple-price-in-india-revealed-ahead-of-november-1-pre-orders-here-is-how-much-it-will-cost.html",
+    "https://en.wikipedia.org/wiki/Photoplethysmogram",
+    "https://en.wikipedia.org/wiki/Temporal_artery",
+    "https://publishing.aip.org/publications/latest-content/wearable-optical-device-distinguishes-blood-flow-signals-from-the-brain-and-scalp/"
+  ],
+  "lines": [
+    {"text": "Picture this — a fitness band, but instead of your wrist, it wraps around your forehead.", "gap": 0.15},
+    {"text": "That's Temple, an eighty-five thousand rupee gadget that claims to monitor your brain.", "gap": 0.15},
+    {"text": "It costs more than most phones you'll find in India.", "gap": 0.15},
+    {"text": "And the man behind it built India's biggest food delivery app.", "gap": 0.25},
+    {"text": "Now here's why the engineering is actually clever.", "gap": 0.15},
+    {"text": "Right under the skin at your temple, there's a blood vessel called the temporal artery.", "gap": 0.15},
+    {"text": "It's fed by the same blood supply that feeds your brain.", "gap": 0.15},
+    {"text": "It's the closest you can get to your brain without opening your skull.", "gap": 0.15},
+    {"text": "Think of it as a window right into your brain's plumbing.", "gap": 0.25},
+    {"text": "Temple presses tiny infrared lights against that spot using PPG sensors.", "gap": 0.15},
+    {"text": "These lights measure every pulse of blood flowing through that artery.", "gap": 0.15},
+    {"text": "Beat by beat, in real time, without touching a drop of your blood.", "gap": 0.15},
+    {"text": "From that one signal, it claims to track brain blood flow, body temperature, and something called entropy.", "gap": 0.15},
+    {"text": "Entropy is how unpredictable your brain's electrical patterns are.", "gap": 0.25},
+    {"text": "But doctors say slow down.", "gap": 0.15},
+    {"text": "PPG at the temple mostly reads scalp blood, not actual brain activity.", "gap": 0.15},
+    {"text": "The company fires back, saying their AI separates brain signals from scalp noise.", "gap": 0.15},
+    {"text": "No independent study has confirmed this yet.", "gap": 0.25},
+    {"text": "Whether this is breakthrough Photoplethysmography or the most expensive headband ever made, that's the eighty-five thousand rupee question.", "gap": 0.15},
+    {"text": "Full video on our channel, hit subscribe.", "gap": 0.15}
+  ]
+}
