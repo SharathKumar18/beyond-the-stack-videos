@@ -1,5 +1,5 @@
 """
-glossy.py - the look Sharath approved on 23 Dec 2026 ("this looks good, create videos like this for shorts").
+glossy.py - ONE style in the Shorts rotation (Sharath liked it on 23 Dec 2026). Not for every Short.
 One hero object, solid and shiny, moved by real-feeling physics on a dark lit background.
 
     from glossy import *          # needs pycairo; font: Poppins Bold (Noto Sans if missing)
