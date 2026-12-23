@@ -1,7 +1,7 @@
 """
-v5.4 motion bucket: ready money animations to choose from, adapt and combine.
+v5.4 motion collection: ready money animations to choose from, adapt and combine.
 
-  draw_motion(ctx, "leaky_bucket", x, y, scale, p, t, pal)   # p = 0..1 through the action, t = seconds
+  draw_motion(ctx, "torn_pocket", x, y, scale, p, t, pal)   # p = 0..1 through the action, t = seconds
   pick_motions(text, n, recent)                              # names that fit the line, not used recently
 
 Each one fills about a 600 x 600 box centred on (x, y) at scale 1. pal = palette(style, is_dark).
@@ -51,36 +51,30 @@ def note(c, x, y, w=170, rot=0.0, col=(.52, .74, .62), label="₹500"):
     c.set_source_rgb(*dark(col)); c.set_line_width(3); c.stroke(); text(c, label, 0, 0, h * .46, dark(col, .42)); c.restore()
 
 
-def _bucket(c, x, y, w, h, level, pal, t, holes=0):
-    top, bot = w / 2, w * .36
-    def shape(k=0):
-        c.new_path(); c.move_to(x - top + k, y - h / 2); c.line_to(x + top - k, y - h / 2); c.line_to(x + bot - k, y + h / 2 - k); c.line_to(x - bot + k, y + h / 2 - k); c.close_path()
-    shape(); _f(c, pal["glass"]); c.save(); shape(8); c.clip(); yl = y + h / 2 - h * .92 * clamp(level)
-    c.move_to(x - top, y + h); [c.line_to(x - top + i * w / 14, yl + 6 * math.sin(i * .9 + t * 5)) for i in range(15)]; c.line_to(x + top, y + h); c.close_path(); _f(c, GOLD)
-    r = random.Random(4)
-    for i in range(16): _dot(c, x + r.uniform(-bot, bot), yl + 22 + r.random() * h, 15, GOLD2, .45)
-    c.restore(); shape(); c.set_source_rgb(*pal["line"]); c.set_line_width(9); c.stroke(); _line(c, [(x - top - 10, y - h / 2), (x + top + 10, y - h / 2)], pal["line"], 16)
-
-
 # --- saving, spending, leaking ------------------------------------------------
-def coins_into_bucket(c, p, t, pal):
-    lv = .08 + .80 * p; _bucket(c, 0, 90, 380, 380, lv, pal, t); land = 270 - 350 * lv
-    for k in range(6):
-        u = (t * 1.1 + k / 6) % 1
-        if p < .97: coin(c, -90 + k * 36, -300 + (land + 290) * u * u, 27, t * 7 + k)
-def leaky_bucket(c, p, t, pal):
-    lv = .88 - .74 * p; _bucket(c, 0, 0, 380, 380, lv, pal, t)
-    for k, (hx, hy) in enumerate(((-118, 90), (124, 40), (20, 186))):
-        _dot(c, hx, hy, 15, INK)
-        if 190 - 350 * lv < hy:
-            for j in range(4):
-                u = (t * 1.5 + j / 4 + k * .13) % 1; coin(c, hx + (hx * .9) * u, hy + 230 * u * u + 20, 19, t * 9 + j)
-def bucket_to_buckets(c, p, t, pal):
-    q = eio(p); c.save(); c.translate(-20, -165); c.rotate(.62 * seg(p, 0, .2)); _bucket(c, 0, 0, 230, 210, .85 - .75 * q, pal, t); c.restore()
-    for k, (x, sh) in enumerate(((-205, .9), (0, .55), (205, .3))):
-        u = seg(p, .15 + k * .25, .42 + k * .25); _bucket(c, x, 190, 165, 170, sh * u, pal, t + k)
-        if 0 < u < 1:
-            for j in range(4): v = (t * 2 + j / 4) % 1; coin(c, 95 + (x - 95) * v, -110 + 230 * v * v, 17, t * 8 + j)
+def wallet_fill(c, p, t, pal):
+    lea, lea2 = (.52, .32, .20), (.40, .24, .15); _box(c, -230, -90, 460, 300, lea2, 34); n = 6
+    for k in range(n):
+        u = eio(seg(p, k * .14, k * .14 + .22))
+        if u > 0: note(c, -90 + k * 34, -330 + 235 * u - k * 5, 230, .10 * (1 - u) + (k - 3) * .03, ((.52, .74, .62), (.80, .70, .52), (.62, .66, .84))[k % 3], ("₹500", "₹200", "₹100")[k % 3])
+    puff = 12 * p; _box(c, -240 - puff, -40, 480 + 2 * puff, 260, lea, 38); rr(c, -222 - puff, -22, 444 + 2 * puff, 224, 28); c.set_source_rgb(.78, .58, .40); c.set_line_width(4); c.set_dash([14, 10]); c.stroke(); c.set_dash([])
+    _box(c, 130, 50, 130 + puff, 80, lea2, 30); _dot(c, 176, 90, 17, GOLD)
+def torn_pocket(c, p, t, pal):
+    den, den2 = (.24, .38, .60), (.17, .28, .46); _box(c, -260, -270, 520, 500, den2, 20); _box(c, -260, -270, 520, 60, dark(den2, .8), 10)
+    c.new_path(); c.move_to(-175, -170); c.line_to(175, -170); c.line_to(175, 120); c.line_to(0, 190); c.line_to(-175, 120); c.close_path(); _f(c, den); left = int(9 * (1 - p) + .99)
+    for k in range(left): coin(c, -128 + (k % 5) * 64, -178 - (k // 5) * 34, 32, .25)
+    c.new_path(); c.move_to(-175, -160); c.line_to(175, -160); c.line_to(175, 120); c.line_to(0, 190); c.line_to(-175, 120); c.close_path(); _f(c, den)
+    for q in (((-160, -145), (160, -145)), ((-160, -145), (-160, 112)), ((160, -145), (160, 112))): c.set_dash([15, 11]); _line(c, q, (.95, .72, .35), 5); c.set_dash([])
+    c.new_path(); c.move_to(-46, 140); c.line_to(-20, 118); c.line_to(6, 142); c.line_to(34, 116); c.line_to(52, 150); c.line_to(8, 178); c.close_path(); _f(c, (.06, .08, .14))
+    if p < .98: [coin(c, 4 + 26 * math.sin(j * 2), 160 + 170 * ((t * 1.3 + j / 3) % 1) ** 2, 27, t * 8 + j) for j in range(3)]
+def salary_to_envelopes(c, p, t, pal):
+    left = 9 - int(9 * p); [note(c, (k % 2) * 6 - 3, -150 - k * 15, 230, .02 * (k % 3 - 1)) for k in range(left)]
+    for k, (x, col) in enumerate(((-200, pal["a"]), (0, pal["c"]), (200, pal["d"]))):
+        n = (4, 3, 2)[k]; st = (0, 4, 7)[k]; _box(c, x - 88, 110, 176, 130, dark(col, .7), 10)
+        for j in range(n):
+            u = eio(clamp(p * 9 - st - j))
+            if u > 0: note(c, x * u, -200 + 300 * u - 110 * math.sin(math.pi * u) - (j * 13) * u, 150 + 60 * (1 - u), .2 * math.sin(u * 6.28))
+        _box(c, x - 88, 130, 176, 120, col, 10); c.new_path(); c.move_to(x - 88, 132); c.line_to(x, 196); c.line_to(x + 88, 132); c.set_source_rgb(*dark(col, .78)); c.set_line_width(7); c.stroke()
 def jar_vs_time(c, p, t, pal):
     _box(c, -120, -120, 240, 330, pal["glass"], 46); _box(c, -96, -160, 192, 46, pal["steel"], 12); n = int(28 * p); r = random.Random(2)
     for i in range(n): coin(c, -84 + (i % 5) * 42 + r.uniform(-6, 6), 180 - (i // 5) * 40, 24, .3)
@@ -215,9 +209,9 @@ def house_blocks(c, p, t, pal):
 
 # name: (function, what it makes the viewer see, words that suggest it)
 MOTIONS = {
-    "coins_into_bucket": (coins_into_bucket, "money collecting", "save saving collect deposit monthly emergency"),
-    "leaky_bucket": (leaky_bucket, "money leaking away in small amounts", "leak gone small upi charges spend penalty hidden fees"),
-    "bucket_to_buckets": (bucket_to_buckets, "one salary poured into parts", "budget salary split parts rent share 50-30-20"),
+    "wallet_fill": (wallet_fill, "a wallet getting thicker with notes", "save saving collect deposit monthly emergency"),
+    "torn_pocket": (torn_pocket, "small amounts slipping away unnoticed", "leak gone small upi charges spend penalty hidden fees"),
+    "salary_to_envelopes": (salary_to_envelopes, "one salary shared into parts", "budget salary split parts rent share 50-30-20"),
     "jar_vs_time": (jar_vs_time, "small amounts filling a jar", "daily habit first lakh child"),
     "piggy_shake": (piggy_shake, "coins dropping into a piggy bank", "savings child piggy small"),
     "shrinking_basket": (shrinking_basket, "the same note buying fewer things", "inflation price groceries costlier buys less"),
