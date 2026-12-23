@@ -207,6 +207,50 @@ def house_blocks(c, p, t, pal):
     for x in (-105, 60): (p > .5) and _box(c, x, -22, 48, 48, GOLD if p > .92 else PAPER, 4)
 
 
+# --- moving maps (India shown with its official border) -----------------------------
+_MAP = {}
+def _map():
+    if not _MAP:
+        import json, os, urllib.request
+        f = os.path.join(os.path.dirname(os.path.abspath(__file__)), "map.json")
+        if not os.path.exists(f):
+            urllib.request.urlretrieve("https://raw.githubusercontent.com/SharathKumar18/beyond-the-stack-videos/social-posts-dec-2026/engine-addons/map.json", f)
+        with open(f) as fh: _MAP.update(json.load(fh))
+    return _MAP
+CITIES = {"Mumbai": (72.9, 19.1), "Delhi": (77.2, 28.6), "Kolkata": (88.4, 22.6), "Bengaluru": (77.6, 13.0), "Chennai": (80.3, 13.1), "Hyderabad": (78.5, 17.4), "Jaipur": (75.8, 26.9), "Kochi": (76.3, 10.0), "Guwahati": (91.7, 26.1), "New York": (-74.0, 40.7), "Dubai": (55.3, 25.2), "London": (-.1, 51.5)}
+def map_xy(view, lon, lat): return (lon - view[0]) * view[2] * .927, -(lat - view[1]) * view[2]
+def mix_view(a, b, u): return a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u, math.exp(math.log(a[2]) + (math.log(b[2]) - math.log(a[2])) * u)
+def draw_map(c, view, pal, highlight=("india",)):
+    """view = (centre lon, centre lat, px per degree), drawn round (0, 0). Fills the frame: call it before other objects."""
+    M = _map()
+    def path(P):
+        c.new_path()
+        for ring in P:
+            for i, q in enumerate(ring): (c.line_to if i else c.move_to)(*map_xy(view, *q))
+            c.close_path()
+    near = [r for r in M["world"] if min(q[0] for q in r) < view[0] + 1700 / view[2] and max(q[0] for q in r) > view[0] - 1700 / view[2]]
+    path(near); c.set_source_rgba(*pal["steel"], .30); c.fill_preserve(); c.set_source_rgba(*pal["line"], .45); c.set_line_width(2); c.stroke()
+    for name in highlight:
+        path(M[name]); [(c.set_source_rgba(*pal["d"], a), c.set_line_width(w), c.stroke_preserve()) for w, a in ((22, .12), (11, .22))]; c.set_source_rgba(*pal["a"], .85); c.fill_preserve(); c.set_source_rgb(*pal["d"]); c.set_line_width(4); c.stroke()
+def map_arc(c, A, B, u, lift, col, w=6):
+    if u <= 0: return A
+    P = [(A[0] + (B[0] - A[0]) * u * i / 40, A[1] + (B[1] - A[1]) * u * i / 40 - lift * 4 * (u * i / 40) * (1 - u * i / 40)) for i in range(41)]; _line(c, P, col, w * 3, .2); _line(c, P, col, w); return P[-1]
+def map_pin(c, x, y, u, t, col, s=1.0):
+    y -= 420 * (1 - eo(u)); [(c.save(), c.translate(x, y), c.scale(1, .4), c.new_path(), c.arc(0, 0, 60 * ((t * .8 + j / 2) % 1) + 4, 0, TAU), c.restore(), c.set_source_rgba(*col, 1 - (t * .8 + j / 2) % 1), c.set_line_width(4), c.stroke()) for j in range(2) if u >= 1]
+    c.save(); c.translate(x, y); c.scale(s, s); c.new_path(); c.move_to(0, 0); c.curve_to(-12, -26, -46, -50, -46, -84); c.arc(0, -84, 46, math.pi, 0); c.curve_to(46, -50, 12, -26, 0, 0); c.close_path(); _f(c, col); _dot(c, 0, -84, 30, PAPER); text(c, "₹", 0, -84, 40, dark(col, .6)); c.restore()
+def india_map_flight(c, p, t, pal, stops=("Mumbai", "Kolkata", "Delhi", "Bengaluru")):
+    """camera flies from city to city, a pin landing on each, joined by a glowing trail"""
+    n = len(stops); wide = (81.5, 21.8, 19); v = wide
+    for k, s in enumerate(stops): v = mix_view(v, (CITIES[s][0], CITIES[s][1] + 1, 46), eio(seg(p, k / (n + 1), (k + .6) / (n + 1))))
+    v = mix_view(v, wide, eio(seg(p, n / (n + 1), 1))); draw_map(c, v, pal)
+    for k in range(n - 1): map_arc(c, map_xy(v, *CITIES[stops[k]]), map_xy(v, *CITIES[stops[k + 1]]), eio(seg(p, (k + 1) / (n + 1), (k + 1.6) / (n + 1))), v[2] * 1.2, GOLD)
+    for k, s in enumerate(stops): u = seg(p, (k + .35) / (n + 1), (k + .7) / (n + 1)); u > 0 and map_pin(c, *map_xy(v, *CITIES[s]), u, t, (pal["b"], pal["c"], RED, GRN)[k % 4])
+def world_route(c, p, t, pal, start="Mumbai", end="New York"):
+    """zooms out from India, flies the route, zooms in on the far end"""
+    A, B = CITIES[start], CITIES[end]; u = eio(seg(p, .1, .85)); q = (A[0] + (B[0] - A[0]) * u, A[1] + (B[1] - A[1]) * u + 24 * 4 * u * (1 - u)); z = math.sin(math.pi * u); v = (q[0], q[1] * .85, 19 * (1 - z) + 6 * z); draw_map(c, v, pal, ("india", "us") if end == "New York" else ("india",))
+    P = [map_xy(v, A[0] + (B[0] - A[0]) * u * i / 50, A[1] + (B[1] - A[1]) * u * i / 50 + 24 * 4 * (u * i / 50) * (1 - u * i / 50)) for i in range(51)]; _line(c, P, GOLD, 20, .2); _line(c, P, GOLD, 7); coin(c, *P[-1], 34, t * 6)
+
+
 # name: (function, what it makes the viewer see, words that suggest it)
 MOTIONS = {
     "wallet_fill": (wallet_fill, "a wallet getting thicker with notes", "save saving collect deposit monthly emergency"),
@@ -233,6 +277,8 @@ MOTIONS = {
     "padlock_years": (padlock_years, "money locked for years", "locked lock-in ppf fd years"),
     "umbrella": (umbrella, "cover keeping bills off the money", "insurance cover health term protect"),
     "note_journey": (note_journey, "one note passing from place to place and shrinking", "follow journey where goes hands"),
+    "india_map_flight": (india_map_flight, "a camera flying over India from city to city", "india city cities state village migrate spread family lives bank branches"),
+    "world_route": (world_route, "money or goods crossing the world from India", "abroad dollar us world global oil gold import export"),
     "house_blocks": (house_blocks, "a home being built from its costs", "house home flat rera buy"),
 }
 
