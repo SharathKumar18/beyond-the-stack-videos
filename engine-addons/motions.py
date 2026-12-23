@@ -1,0 +1,257 @@
+"""
+v5.4 motion bucket: ready money animations to choose from, adapt and combine.
+
+  draw_motion(ctx, "leaky_bucket", x, y, scale, p, t, pal)   # p = 0..1 through the action, t = seconds
+  pick_motions(text, n, recent)                              # names that fit the line, not used recently
+
+Each one fills about a 600 x 600 box centred on (x, y) at scale 1. pal = palette(style, is_dark).
+They are starting points: change the objects, amounts, speed and camera to fit the topic.
+"""
+import math
+import random
+from typing import Dict, List, Sequence
+
+from .primitives import clamp, draw_gear, ease_in_out_cubic as eio, ease_out_back as eob, ease_out_cubic as eo, rounded_rect_path as rr
+
+TAU = 2 * math.pi
+GOLD, GOLD2, PAPER, INK = (.98, .78, .28), (.80, .56, .12), (.995, .985, .95), (.10, .12, .15)
+RED, GRN = (.93, .34, .31), (.22, .70, .48)
+
+
+def palette(style=None, is_dark=True) -> Dict:
+    a = style.accents if style else ((.25, .45, .85), (.55, .40, .75), (.95, .6, .2), (.2, .65, .6))
+    return dict(a=a[0], b=a[1], c=a[2], d=a[3], ink=(.95, .97, .97) if is_dark else INK, glass=(1, 1, 1, .16) if is_dark else (.45, .58, .68, .22),
+                line=(.80, .86, .88) if is_dark else (.30, .36, .42), steel=(.45, .55, .60))
+
+
+def seg(p, a, b): return clamp((p - a) / (b - a))
+def _f(c, col, a=1.0): c.set_source_rgba(*col[:3], col[3] if len(col) > 3 else a); c.fill()
+def _box(c, x, y, w, h, col, r=8, a=1.0):
+    rr(c, x, y, w, h, max(.1, min(r, w / 2, h / 2))); c.set_source_rgba(*col[:3], col[3] if len(col) > 3 else a)
+    if col is PAPER and min(w, h) > 40: c.fill_preserve(); c.set_source_rgba(.62, .60, .54, .8 * a); c.set_line_width(3); c.stroke()   # visible on light backgrounds
+    else: c.fill()
+def _dot(c, x, y, r, col, a=1.0): c.new_path(); c.arc(x, y, max(.1, r), 0, TAU); _f(c, col, a)
+def _line(c, pts, col, w, a=1.0):
+    c.new_path(); c.move_to(*pts[0]); [c.line_to(*q) for q in pts[1:]]
+    c.set_line_cap(1); c.set_line_join(1); c.set_line_width(w); c.set_source_rgba(*col[:3], a); c.stroke()
+def dark(col, k=.74): return tuple(v * k for v in col[:3])
+
+
+def text(c, s, x, y, size, col, a=1.0):
+    c.save(); c.select_font_face("Noto Sans", 0, 1); c.set_font_size(size); e = c.text_extents(s)
+    c.move_to(x - e.width / 2 - e.x_bearing, y + size * .36); c.set_source_rgba(*col[:3], a); c.show_text(s); c.new_path(); c.restore()
+
+
+def coin(c, x, y, r=26, spin=0.0):
+    c.save(); c.translate(x, y); c.scale(max(.14, abs(math.cos(spin))), 1); _dot(c, 0, 0, r, GOLD2); _dot(c, 0, 0, r * .84, GOLD); text(c, "₹", 0, 0, r * 1.1, (.52, .34, .05)); c.restore()
+
+
+def note(c, x, y, w=170, rot=0.0, col=(.52, .74, .62), label="₹500"):
+    h = w * .46; c.save(); c.translate(x, y); c.rotate(rot); _box(c, -w / 2, -h / 2, w, h, col, 8); rr(c, -w / 2 + 7, -h / 2 + 7, w - 14, h - 14, 5)
+    c.set_source_rgb(*dark(col)); c.set_line_width(3); c.stroke(); text(c, label, 0, 0, h * .46, dark(col, .42)); c.restore()
+
+
+def _bucket(c, x, y, w, h, level, pal, t, holes=0):
+    top, bot = w / 2, w * .36
+    def shape(k=0):
+        c.new_path(); c.move_to(x - top + k, y - h / 2); c.line_to(x + top - k, y - h / 2); c.line_to(x + bot - k, y + h / 2 - k); c.line_to(x - bot + k, y + h / 2 - k); c.close_path()
+    shape(); _f(c, pal["glass"]); c.save(); shape(8); c.clip(); yl = y + h / 2 - h * .92 * clamp(level)
+    c.move_to(x - top, y + h); [c.line_to(x - top + i * w / 14, yl + 6 * math.sin(i * .9 + t * 5)) for i in range(15)]; c.line_to(x + top, y + h); c.close_path(); _f(c, GOLD)
+    r = random.Random(4)
+    for i in range(16): _dot(c, x + r.uniform(-bot, bot), yl + 22 + r.random() * h, 15, GOLD2, .45)
+    c.restore(); shape(); c.set_source_rgb(*pal["line"]); c.set_line_width(9); c.stroke(); _line(c, [(x - top - 10, y - h / 2), (x + top + 10, y - h / 2)], pal["line"], 16)
+
+
+# --- saving, spending, leaking ------------------------------------------------
+def coins_into_bucket(c, p, t, pal):
+    lv = .08 + .80 * p; _bucket(c, 0, 90, 380, 380, lv, pal, t); land = 270 - 350 * lv
+    for k in range(6):
+        u = (t * 1.1 + k / 6) % 1
+        if p < .97: coin(c, -90 + k * 36, -300 + (land + 290) * u * u, 27, t * 7 + k)
+def leaky_bucket(c, p, t, pal):
+    lv = .88 - .74 * p; _bucket(c, 0, 0, 380, 380, lv, pal, t)
+    for k, (hx, hy) in enumerate(((-118, 90), (124, 40), (20, 186))):
+        _dot(c, hx, hy, 15, INK)
+        if 190 - 350 * lv < hy:
+            for j in range(4):
+                u = (t * 1.5 + j / 4 + k * .13) % 1; coin(c, hx + (hx * .9) * u, hy + 230 * u * u + 20, 19, t * 9 + j)
+def bucket_to_buckets(c, p, t, pal):
+    q = eio(p); c.save(); c.translate(-20, -165); c.rotate(.62 * seg(p, 0, .2)); _bucket(c, 0, 0, 230, 210, .85 - .75 * q, pal, t); c.restore()
+    for k, (x, sh) in enumerate(((-205, .9), (0, .55), (205, .3))):
+        u = seg(p, .15 + k * .25, .42 + k * .25); _bucket(c, x, 190, 165, 170, sh * u, pal, t + k)
+        if 0 < u < 1:
+            for j in range(4): v = (t * 2 + j / 4) % 1; coin(c, 95 + (x - 95) * v, -110 + 230 * v * v, 17, t * 8 + j)
+def jar_vs_time(c, p, t, pal):
+    _box(c, -120, -120, 240, 330, pal["glass"], 46); _box(c, -96, -160, 192, 46, pal["steel"], 12); n = int(28 * p); r = random.Random(2)
+    for i in range(n): coin(c, -84 + (i % 5) * 42 + r.uniform(-6, 6), 180 - (i // 5) * 40, 24, .3)
+    if p < .98: u = (28 * p) % 1; coin(c, 0, -300 + 200 * u, 26, t * 8)
+    rr(c, -120, -120, 240, 330, 46); c.set_source_rgb(*pal["line"]); c.set_line_width(8); c.stroke()
+def piggy_shake(c, p, t, pal):
+    a = math.sin(t * 22) * .07 * (p < .7); c.save(); c.rotate(a); pink = (.95, .62, .66); c.save(); c.scale(1.3, 1); _dot(c, 0, 0, 150, pink); c.restore()
+    for x in (-110, 80): _box(c, x, 110, 46, 80, dark(pink, .85), 12)
+    _dot(c, 190, -10, 48, dark(pink, .9)); _dot(c, 176, -12, 8, INK); _dot(c, 204, -12, 8, INK); _dot(c, 120, -58, 11, INK); _box(c, -40, -158, 90, 14, INK, 7); c.move_to(60, -120); c.line_to(120, -190); c.line_to(132, -100); _f(c, dark(pink, .88)); c.restore()
+    for k in range(5):
+        u = seg(p, .1 + k * .15, .3 + k * .15)
+        if 0 < u < 1: coin(c, -170 + 175 * u, -300 + 150 * u + (-90 * math.sin(u * math.pi)), 28, t * 8)
+def shrinking_basket(c, p, t, pal):
+    items = [(-120, -70, RED), (-50, -110, pal["a"]), (30, -85, GRN), (100, -110, GOLD), (-85, -165, pal["d"]), (60, -175, pal["b"]), (-10, -190, pal["c"])]
+    for i, (x, y, col) in enumerate(reversed(items)):
+        u = seg(p, .08 + i * .12, .22 + i * .12)
+        if u < 1: c.save(); c.translate(x, y - 260 * u * u); c.rotate(u * 2); _box(c, -36, -48, 72, 96, col, 12, 1 - u); _box(c, -36, -22, 72, 26, PAPER, 2, .8 * (1 - u)); c.restore()
+    c.new_path(); c.move_to(-200, -30); c.line_to(200, -30); c.line_to(150, 180); c.line_to(-150, 180); c.close_path(); _f(c, (.80, .58, .34))
+    for k in range(-3, 4): _line(c, [(k * 52, -26), (k * 40, 176)], (.62, .43, .24), 7)
+    _box(c, -216, -50, 432, 34, (.62, .43, .24), 12); note(c, 0, 245, 170, label="₹500")
+
+
+# --- loans, interest, growth ----------------------------------------------------
+def _stack(c, x, base, n, w, h, col):
+    y = base
+    for i in range(int(n)): _box(c, x - w / 2, y - h + 2, w, h - 2, col, 5); _box(c, x - w / 2, y - 7, w, 7, dark(col), 3); y -= h
+    f = n - int(n)
+    if f > .05: _box(c, x - w / 2, y - h * f, w, h * f, col, 4); y -= h * f
+    return y
+def interest_tap(c, p, t, pal):
+    n = 6 + 6 * p; y = _stack(c, 60, 270, 6, 250, 34, PAPER); y = _stack(c, 60, y, n - 6, 250, 34, RED)
+    _box(c, -300, -292, 380, 50, pal["steel"], 6); _box(c, 34, -292, 54, 84, pal["steel"], 6); _box(c, 20, -214, 82, 22, dark(pal["steel"]), 6)
+    c.save(); c.translate(-90, -292); c.rotate(t * 1.5); [(_line(c, [(0, 0), (34 * math.cos(k * TAU / 4), 34 * math.sin(k * TAU / 4))], RED, 14)) for k in range(4)]; c.restore()
+    if p < .98: _box(c, 50, -192, 22, y + 192, RED, 4); [_dot(c, 61 + 44 * math.sin(k * 2 + t * 9), y - 8 - 20 * abs(math.sin(t * 13 + k)), 8, RED) for k in range(4)]
+def payments_lift(c, p, t, pal):
+    k = 6; i = min(k - 1, int(p * k)); u = p * k - i if p < 1 else 1; q = eio(seg(u, .1, .9)); a = _stack(c, -150, 270, 13 - i - 1, 220, 34, PAPER); b = _stack(c, 150, 270, i, 220, 34, GRN)
+    c.save(); c.translate(-150 + 300 * q, a + (b - a) * q - 150 * math.sin(math.pi * q) - 17); c.rotate(.25 * math.sin(math.pi * q)); _box(c, -110, -17, 220, 34, GRN if q > .5 else PAPER, 5); c.restore()
+def splitter_machine(c, p, t, pal):
+    a = eio(seg(p, 0, .35)); b = eio(seg(p, .4, .8))
+    if a < 1: c.save(); c.rectangle(-400, -400, 800, 260); c.clip(); note(c, 0, -330 + 220 * a, 230); c.restore()
+    for s in (-1, 1): _line(c, [(s * 50, 60), (s * 170, 170)], pal["steel"], 84)
+    if 0 < b < 1: _box(c, -60 - 190 * b, 60 + 200 * b, 120, 62, RED, 6); _box(c, 20 + 150 * b, 60 + 200 * b, 56, 62, GRN, 6)
+    _box(c, -230, -150, 460, 230, pal["b"], 30); _box(c, -200, -160, 400, 24, INK, 10); _box(c, -196, -112, 392, 140, (.12, .13, .20), 20)
+    for k in range(3): draw_gear(c, -118 + k * 118, -42, 62, 11, t * 4 * (-1) ** k, GOLD if k != 1 else (.8, .84, .88), hole_r=19)
+def snowball(c, p, t, pal):
+    c.new_path(); c.move_to(-300, -140); c.line_to(300, 210); c.line_to(300, 290); c.line_to(-300, 290); c.close_path(); _f(c, pal["steel"], .55); r = 28 + 105 * p; x = -250 + 430 * p; y = -140 + (x + 300) * .583 - r * 1.12
+    c.save(); c.translate(x, y); c.rotate(p * 9); _dot(c, 0, 0, r, PAPER); [_line(c, [(r * .72 * math.cos(k), r * .72 * math.sin(k)), (r * .45 * math.cos(k + .7), r * .45 * math.sin(k + .7))], (.80, .82, .84), 7) for k in range(6)]; c.restore(); text(c, "₹", x, y, r * 1.05, RED)
+def money_plant(c, p, t, pal):
+    h = 330 * eo(p); sw = 10 * math.sin(t * 1.6); c.new_path(); c.move_to(-90, 150); c.line_to(90, 150); c.line_to(66, 290); c.line_to(-66, 290); c.close_path(); _f(c, (.76, .42, .28)); _box(c, -102, 130, 204, 36, (.66, .35, .23), 8); _line(c, [(0, 130), (sw * .4, 130 - h * .5), (sw, 130 - h)], (.25, .55, .32), 13)
+    for k in range(7):
+        u = eob(seg(p, .15 + k * .11, .3 + k * .11)); yy = 130 - h * (.25 + k * .11); s = -1 if k % 2 else 1; xx = sw * (.25 + k * .11)
+        if u > .02: _line(c, [(xx, yy), (xx + s * 66 * u, yy - 30 * u)], (.25, .55, .32), 8); coin(c, xx + s * 86 * u, yy - 42 * u, 29 * clamp(u), .25 * math.sin(t * 2 + k))
+def dominoes(c, p, t, pal):
+    _box(c, -300, 170, 600, 14, pal["line"], 4)
+    for k in range(7):
+        u = eio(seg(p, .05 + k * .11, .25 + k * .11)); c.save(); c.translate(-250 + k * 78, 170); c.rotate(1.12 * u if k < 6 else 1.45 * u); _box(c, -17, -200, 34, 200, (pal["a"], pal["c"], pal["d"])[k % 3] if u < .5 else RED, 6); [_dot(c, 0, -160 + j * 60, 7, PAPER) for j in range(3)]; c.restore()
+def rope_pull(c, p, t, pal):
+    x = 120 * math.sin(t * 2.2) * (1 - p) - 190 * eio(p); _line(c, [(-300, 0), (300, 0)], (.78, .62, .40), 16); [_line(c, [(k * 40 + (x % 40) - 20, -7), (k * 40 + (x % 40) - 6, 7)], (.60, .45, .26), 4) for k in range(-6, 7)]
+    _dot(c, x, 0, 56, RED); text(c, "₹", x, 0, 62, PAPER); _box(c, -305, -120, 60, 240, pal["steel"], 10); _box(c, 245, -120, 60, 240, pal["a"], 10); _line(c, [(0, 80), (0, 130)], pal["line"], 8)
+
+
+# --- comparing, deciding, time ----------------------------------------------------
+def balance_tip(c, p, t, pal):
+    a = .30 * eob(p) + .03 * math.sin(t * 2) * (1 - p); _box(c, -14, -170, 28, 400, pal["steel"], 8); _box(c, -130, 220, 260, 30, pal["steel"], 10); c.save(); c.translate(0, -170)
+    lx, ly, rx, ry = -230 * math.cos(a), 230 * math.sin(a), 230 * math.cos(a), -230 * math.sin(a); lx, ly, rx, ry = lx, -ly, rx, -ry; _line(c, [(lx, ly), (rx, ry)], pal["line"], 16); _dot(c, 0, 0, 22, GOLD)
+    for x, y, col, n in ((lx, ly, pal["a"], 2), (rx, ry, RED, 2 + int(4 * p))):
+        _line(c, [(x, y), (x - 80, y + 150)], pal["line"], 4); _line(c, [(x, y), (x + 80, y + 150)], pal["line"], 4); _box(c, x - 100, y + 148, 200, 20, pal["line"], 10); [_box(c, x - 50, y + 148 - 32 * (k + 1), 100, 30, col, 5) for k in range(n)]
+    c.restore()
+def hourglass(c, p, t, pal):
+    c.save(); g = pal["line"]
+    for s in (1, -1): c.new_path(); c.move_to(-140, -s * 230); c.line_to(140, -s * 230); c.line_to(12, 0); c.line_to(-12, 0); c.close_path(); _f(c, pal["glass"])
+    q = 1 - p; h = 200 * math.sqrt(max(0, q)); c.new_path(); c.move_to(0, 0); c.line_to(-128 * h / 215, -h); c.line_to(128 * h / 215, -h); c.close_path(); _f(c, GOLD); h2 = 150 * math.sqrt(p); c.new_path(); c.move_to(-134 * min(1, p * 3), 226); c.line_to(134 * min(1, p * 3), 226); c.line_to(0, 226 - h2); c.close_path(); _f(c, GOLD)
+    if p < .98: [_dot(c, 2 * math.sin(k), ((t * 300 + k * 28) % max(20, 220 - h2)), 6, GOLD) for k in range(8)]
+    for s in (-1, 1): _box(c, -170, s * 245 - 16, 340, 32, (.60, .42, .26), 8); _line(c, [(s * 150, -230), (s * 150, 230)], (.60, .42, .26), 12)
+    c.restore()
+def calendar_flip(c, p, t, pal):
+    M = "JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC".split(); k = min(11, int(p * 12)); u = p * 12 - k; _box(c, -190, -170, 380, 380, dark(PAPER, .8), 26); _box(c, -200, -185, 380, 380, PAPER, 26); text(c, M[k], -10, 60, 130, INK)
+    if u < .4 and k: c.save(); c.translate(0, -90); c.scale(1, 1 - u / .4); _box(c, -200, 0, 380, 285, dark(PAPER, .93), 20); text(c, M[k - 1], -10, 150, 130, INK); c.restore()
+    _box(c, -200, -185, 380, 100, RED, 26); [_box(c, x, -215, 22, 66, pal["steel"], 10) for x in (-120, 80)]
+def two_roads(c, p, t, pal):
+    for s, col, top in ((-1, pal["a"], .55), (1, GRN, 1.0)):
+        pts = [(0, 280), (0, 120)] + [(s * 210 * math.sin(k / 12 * math.pi / 2), 120 - 380 * top * (k / 12) ** 1.1) for k in range(13)]; _line(c, pts, pal["steel"], 74, .55); u = clamp(p * 1.1) * (len(pts) - 1); i = min(int(u), len(pts) - 2); f = u - i; x = pts[i][0] + (pts[i + 1][0] - pts[i][0]) * f; y = pts[i][1] + (pts[i + 1][1] - pts[i][1]) * f; [coin(c, x, y - j * 15, 32, .2) for j in range(1 + int((2 if s < 0 else 5) * p))]
+
+
+# --- documents, phones, rules, protection -------------------------------------------
+def receipt_print(c, p, t, pal):
+    L = 470 * p; c.save(); c.rectangle(-300, -170, 600, 520); c.clip(); _box(c, -130, -180, 260, L + 10, PAPER, 2)
+    for k in range(9):
+        y = -180 + L - 40 - k * 48
+        if y > -170: _box(c, -104, y, 90 + (k * 37 % 50), 13, (.74, .74, .72), 5); _box(c, 52, y, 52, 13, RED if k % 4 == 0 else (.55, .56, .58), 5)
+    [(c.move_to(-130 + k * 26, -171 + L), c.line_to(-117 + k * 26, -157 + L), c.line_to(-104 + k * 26, -171 + L), _f(c, PAPER)) for k in range(10)]; c.restore()
+    _box(c, -190, -290, 380, 130, pal["b"], 24); _box(c, -150, -178, 300, 16, INK, 7); _dot(c, 146, -250, 11, GRN if int(t * 6) % 2 else (.2, .3, .25))
+def phone_trap(c, p, t, pal):
+    sh = 7 * math.sin(t * 60) * (.18 < p < .34); c.save(); c.translate(sh, 0); _box(c, -150, -290, 300, 580, (.06, .07, .10), 40); _box(c, -134, -272, 268, 544, (.93, .95, .96), 28); _box(c, -46, -262, 92, 18, (.06, .07, .10), 9); u = eob(seg(p, .15, .32))
+    if u > .02: c.save(); c.translate(0, -130); c.scale(u, u); _box(c, -112, -60, 224, 130, (.82, .92, .86), 20); [_box(c, -90, -36 + k * 32, (170, 140, 90)[k], 14, (.35, .45, .42), 6) for k in range(3)]; c.restore()
+    v = seg(p, .45, .65)
+    if v: _box(c, -112, 60, 224, 70, RED if int(t * 5) % 2 else dark(RED, .85), 18, v); text(c, "PAY", 0, 95, 40, PAPER, v)
+    w = seg(p, .7, .95)
+    for k in range(4):
+        q = clamp(w * 1.5 - k * .16)
+        if 0 < q < 1: note(c, 230 * q, 20 - 230 * q - 20 * k, 110, .5 * q)
+    c.restore()
+def magnify_line(c, p, t, pal):
+    _box(c, -200, -290, 400, 560, PAPER, 8); _box(c, -200, -290, 400, 66, pal["a"], 8); [_box(c, -170, -190 + k * 52, 180 + (k * 53 % 120), 15, (.78, .78, .76), 6) for k in range(8)]; q = eio(p); y = -180 + 262 * q; hot = seg(p, .75, .95)
+    if hot: _box(c, -184, 58, 368, 48, GOLD, 8, .85 * hot); _box(c, -170, 74, 290, 15, RED, 6)
+    x = 60 + 60 * math.sin(p * 7); _line(c, [(x + 78, y + 78), (x + 170, y + 170)], (.38, .25, .17), 30); _dot(c, x, y, 105, (1, 1, 1), .22); c.new_path(); c.arc(x, y, 105, 0, TAU); c.set_source_rgb(.82, .86, .88); c.set_line_width(18); c.stroke()
+def stamp_reject(c, p, t, pal, ok=False):
+    _box(c, -190, -250, 380, 500, PAPER, 8); [_box(c, -156, -200 + k * 50, 200 + (k * 67 % 110), 15, (.78, .78, .76), 6) for k in range(8)]; col = GRN if ok else RED; hit = p > .45; y = -420 + 440 * seg(p, .25, .45) ** 2 if not hit else 20 - 420 * eo(seg(p, .52, .85))
+    if hit: c.save(); c.translate(0, 60); c.rotate(-.2); rr(c, -150, -52, 300, 104, 14); c.set_source_rgb(*col); c.set_line_width(12); c.stroke(); text(c, "APPROVED" if ok else "REJECTED", 0, 0, 50, col); c.restore()
+    if y > -400: _box(c, -110, y - 10, 220, 50, (.55, .34, .20), 10); _box(c, -34, y - 130, 68, 130, (.66, .42, .25), 26)
+def padlock_years(c, p, t, pal):
+    k = eob(seg(p, 0, .25)); c.new_path(); c.arc(0, -60 - 60 * (1 - k), 100, math.pi, TAU); c.line_to(100, 0 - 60 * (1 - k)); c.move_to(-100, -60 - 60 * (1 - k)); c.line_to(-100, 10); c.set_source_rgb(*pal["line"]); c.set_line_width(38); c.stroke(); _box(c, -160, -20, 320, 250, GOLD, 34); _dot(c, 0, 80, 30, INK); _box(c, -12, 80, 24, 74, INK, 8)
+    c.new_path(); c.arc(0, 60, 255, -math.pi / 2, -math.pi / 2 + TAU * seg(p, .2, 1)); c.set_source_rgb(*pal["d"]); c.set_line_width(20); c.stroke()
+def umbrella(c, p, t, pal):
+    o = eo(seg(p, 0, .3)); w = 60 + 200 * o
+    for k in range(9):
+        u = (t * .8 + k * .37) % 1; x = -270 + k * 67; yy = -310 + 600 * u; roof = -40 - 130 * math.sqrt(max(0, 1 - (x / max(1, w)) ** 2))
+        if abs(x) < w and yy > roof: a = (yy - roof) / 200; yy = roof - 60 * math.sin(clamp(a) * math.pi); x += (1 if x > 0 else -1) * 200 * clamp(a)
+        c.save(); c.translate(x, yy); c.rotate(u * 3 + k); _box(c, -20, -27, 40, 54, PAPER, 4); _box(c, -20, -27, 40, 13, RED, 3); c.restore()
+    c.new_path(); c.save(); c.translate(0, -40); c.scale(w, 130 + 20 * o); c.arc(0, 0, 1, math.pi, TAU); c.restore(); c.close_path(); _f(c, pal["a"]); [(_line(c, [(0, -186), (w * k / 2.0, -42)], dark(pal["a"]), 5)) for k in (-1, 0, 1)]; _line(c, [(0, -40), (0, 200)], pal["line"], 14); coin(c, 0, 236, 40, .2); coin(c, -62, 246, 32, .2); coin(c, 62, 246, 32, .2)
+def note_journey(c, p, t, pal):
+    st = [(-215, 150), (-75, -120), (90, 130), (225, -130)]; _line(c, st, pal["steel"], 10, .6)
+    for (x, y), col, k in zip(st, (pal["a"], RED, pal["c"], GRN), range(4)): u = 1 + .12 * math.sin(math.pi * clamp(1 - abs(p * 3 - k) * 2)); c.save(); c.translate(x, y); c.scale(u, u); _box(c, -62, -34, 124, 100, col, 8); c.new_path(); c.move_to(-78, -30); c.line_to(0, -92); c.line_to(78, -30); c.close_path(); _f(c, dark(col)); _box(c, -18, 12, 36, 54, PAPER, 4); c.restore()
+    i = min(2, int(p * 3)); u = eio(p * 3 - i); a, b = st[i], st[i + 1]; note(c, a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u - 90 * math.sin(math.pi * u) - 60, 150 - 26 * p * 3, .25 * math.sin(u * TAU))
+def house_blocks(c, p, t, pal):
+    B = [(-150, 170, 300, 70, pal["steel"]), (-150, 60, 145, 106, pal["a"]), (5, 60, 145, 106, pal["a"]), (-150, -50, 300, 106, pal["c"]), (-40, 100, 80, 140, PAPER)]
+    for k, (x, y, w, h, col) in enumerate(B): u = eo(seg(p, k * .13, .18 + k * .13)); (u > 0) and _box(c, x, y - 420 * (1 - u), w, h, col, 6)
+    u = eo(seg(p, .68, .9))
+    if u: c.save(); c.translate(0, -400 * (1 - u)); c.new_path(); c.move_to(-200, -46); c.line_to(0, -200); c.line_to(200, -46); c.close_path(); _f(c, RED); c.restore()
+    for x in (-105, 60): (p > .5) and _box(c, x, -22, 48, 48, GOLD if p > .92 else PAPER, 4)
+
+
+# name: (function, what it makes the viewer see, words that suggest it)
+MOTIONS = {
+    "coins_into_bucket": (coins_into_bucket, "money collecting", "save saving collect deposit monthly emergency"),
+    "leaky_bucket": (leaky_bucket, "money leaking away in small amounts", "leak gone small upi charges spend penalty hidden fees"),
+    "bucket_to_buckets": (bucket_to_buckets, "one salary poured into parts", "budget salary split parts rent share 50-30-20"),
+    "jar_vs_time": (jar_vs_time, "small amounts filling a jar", "daily habit first lakh child"),
+    "piggy_shake": (piggy_shake, "coins dropping into a piggy bank", "savings child piggy small"),
+    "shrinking_basket": (shrinking_basket, "the same note buying fewer things", "inflation price groceries costlier buys less"),
+    "interest_tap": (interest_tap, "interest pouring on top of a debt", "interest debt loan card due grows"),
+    "payments_lift": (payments_lift, "payments moving from owed to paid", "emi repay payment months balance"),
+    "splitter_machine": (splitter_machine, "one payment cut into two unequal parts", "splits interest principal tax cut tds commission"),
+    "snowball": (snowball, "an amount growing faster as it rolls", "compounding snowball grows debt trap faster"),
+    "money_plant": (money_plant, "slow growth over years", "sip invest grow years mutual fund ppf"),
+    "dominoes": (dominoes, "one miss causing the next", "missed effects chain cibil score late"),
+    "rope_pull": (rope_pull, "two sides pulling one rupee", "versus bank customer who earns cashback"),
+    "balance_tip": (balance_tip, "a choice getting heavier on one side", "compare versus rent buy cost risk"),
+    "hourglass": (hourglass, "time running through money", "time wait years delay deadline retire"),
+    "calendar_flip": (calendar_flip, "months passing", "months year days calendar"),
+    "two_roads": (two_roads, "the same start ending in two places", "two people paths start 25 35 same salary"),
+    "receipt_print": (receipt_print, "a bill that keeps getting longer", "bill charges costs total hospital flat brochure"),
+    "phone_trap": (phone_trap, "a message that makes money fly out", "scam message link otp kyc upi fraud call"),
+    "magnify_line": (magnify_line, "the one line nobody reads", "slip policy agreement document terms line"),
+    "stamp_reject": (stamp_reject, "a form being rejected", "rejected loan claim refused"),
+    "padlock_years": (padlock_years, "money locked for years", "locked lock-in ppf fd years"),
+    "umbrella": (umbrella, "cover keeping bills off the money", "insurance cover health term protect"),
+    "note_journey": (note_journey, "one note passing from place to place and shrinking", "follow journey where goes hands"),
+    "house_blocks": (house_blocks, "a home being built from its costs", "house home flat rera buy"),
+}
+
+
+def draw_motion(ctx, name, x, y, scale, p, t, pal=None, **kw):
+    if name not in MOTIONS:
+        raise ValueError(f"Unknown motion '{name}'. Valid: {', '.join(MOTIONS)}")
+    ctx.save(); ctx.new_path(); ctx.translate(x, y); ctx.scale(scale, scale); MOTIONS[name][0](ctx, clamp(p), t, pal or palette(), **kw); ctx.restore(); ctx.new_path()
+
+
+def pick_motions(text_line: str, n: int = 3, recent: Sequence[str] = ()) -> List[str]:
+    """Best n for a script line or title. Anything in `recent` is left out unless nothing else is left."""
+    low = text_line.lower()
+    score = {k: sum(w in low for w in v[2].split()) for k, v in MOTIONS.items()}
+    fresh = sorted((k for k in MOTIONS if k not in recent), key=lambda k: -score[k])
+    return (fresh + [k for k in recent if k in MOTIONS])[:n]
