@@ -7,6 +7,15 @@ v5.4 motion collection: ready money animations to choose from, adapt and combine
 Each one fills about a 600 x 600 box centred on (x, y) at scale 1. pal = palette(style, is_dark).
 They are starting points: change the objects, amounts, speed and camera to fit the topic.
 """
+CHECKS = """PRODUCTION CHECKS (from the review of the 23 Dec 2026 videos)
+1. Captions: use draw_caption(). It wraps, and lights the words in reading order across both lines. The W1 long video lit both lines together.
+2. draw_caption() returns its box. No object, wheel, foot or label may touch that box: pass your object boxes to clear_of().
+3. Centre a row of objects on the frame. W1 had four coins on the left and an empty right side.
+4. Main object at least 40% of the height; carry floor, wall or scenery down behind the caption so the lower part is not blank.
+5. No scene holds still for more than 2 s, the last scene included. Finish within 0.5 s of the last word (D1 ended with 1.6 s of silence).
+6. Thumbnail: nothing on top of the letters, and 5% clear space around them. W1 had a coin on the question mark.
+7. Use a new example name each time. "Ravi" was in both 23 Dec videos."""
+print(CHECKS)
 import math
 import random
 from typing import Dict, List, Sequence
@@ -295,3 +304,31 @@ def pick_motions(text_line: str, n: int = 3, recent: Sequence[str] = ()) -> List
     score = {k: sum(w in low for w in v[2].split()) for k, v in MOTIONS.items()}
     fresh = sorted((k for k in MOTIONS if k not in recent), key=lambda k: -score[k])
     return (fresh + [k for k in recent if k in MOTIONS])[:n]
+
+
+def draw_caption(draw, text_line, progress, cx, y, max_w, size=52, is_dark=True, max_lines=2):
+    """Wrapped caption, words lit in reading order. y = top. Returns its box (x0, y0, x1, y1). Shrinks to 48 px at most, then adds a line."""
+    from .primitives import get_font, rgb255
+    words = text_line.split()
+    while True:
+        f = get_font(size, bold=True); gap = draw.textlength(" ", font=f); lines, cur, cw = [], [], 0.0
+        for w in words:
+            ww = draw.textlength(w, font=f)
+            if cur and cw + gap + ww > max_w: lines.append((cur, cw)); cur, cw = [], 0.0
+            cw += ww + (gap if cur else 0); cur.append((w, ww))
+        lines.append((cur, cw))
+        if len(lines) <= max_lines or size <= 48: break
+        size -= 2
+    on, off = ((.97, .97, .99), (.55, .59, .65)) if is_dark else ((.09, .12, .15), (.50, .53, .58))
+    lit, i, lh = max(1, math.ceil(clamp(progress) * len(words))), 0, size * 1.32
+    for r, (row, rw) in enumerate(lines):
+        x = cx - rw / 2
+        for w, ww in row:
+            draw.text((x, y + r * lh), w, font=f, fill=rgb255(on if i < lit else off, 255)); x += ww + gap; i += 1
+    half = max(rw for _, rw in lines) / 2
+    return cx - half - 14, y - 8, cx + half + 14, y + len(lines) * lh + 8
+
+
+def clear_of(box, *others, pad=16):
+    """True when no other (x0, y0, x1, y1) box touches `box`."""
+    return all(o[2] + pad <= box[0] or o[0] - pad >= box[2] or o[3] + pad <= box[1] or o[1] - pad >= box[3] for o in others)
