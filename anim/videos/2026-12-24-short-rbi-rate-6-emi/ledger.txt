@@ -1,0 +1,63 @@
+SHORT-009 - DONE
+
+Date: 2026-12-24
+TOPIC CODE: T1 (TOPIC REQUEST - SHORT - Dated trending topics, row 2026-12-24; displaces calendar D2, already listed as a moved row for 2027-05-11)
+TITLE: RBI Rate Is Now 6%. How Much More Is Your EMI? #Shorts
+HOT OR CALENDAR: hot topic
+FORMAT: Race (same rate rise, two paths: Path 1 EMI goes up, Path 2 EMI stays and the loan grows longer; both results shown, no winner named)
+OPENING LINE: Same salary. Same flat. But the home loan just got heavier.
+CLOSING LINE: One rate rise. It lands in the EMI, or in the end date. / Q: Did your bank change your EMI, or your end date?
+MAIN OBJECT: a home-loan train (house-shaped locomotive pulling EMI wagons) followed through every scene
+LEAD VISUAL: a 6% iron weight dropping onto the house-train and squashing its springs, hook "SAME SALARY. HEAVIER LOAN?"
+MOTIONS: bucket - two_roads (track junction for the two paths), receipt_print (two receipts printing total interest, one longer); new - weight_drop_squash (6% weight lands, wagons sink, dust + impact rays), repo_gauge_swing (gauge needle 5.50 to 6.00 with rolling number), vault_pipe_coin_flow (RBI building lends coins to a bank through a pipe, 6% token flows back), rate_gear_chain_tag_flip (repo gear drives smaller gears, pulse runs down a link, home-loan rate tag flips 7.5% to 8%), wagon_block_topup (orange blocks drop onto each wagon as the EMI counter rolls), wagon_coupling_pan (25 orange wagons couple on while the camera pans), envelope_to_phone_letter_unfold (RBI rule letter opens with three pictogram options), weight_split_two_outcomes (the weight splits: taller wagons vs longer train)
+LOOK: technical_blueprint_motion|light_blueprint|bank|2
+ORIGINAL INSIGHT: own calculation on a ₹30 lakh, 20-year example (7.5% to 8%): EMI path +₹925/month and +₹2.22 lakh total interest; same-EMI path 264.5 EMIs (about 25 more, about 2 years) and +₹5.93 lakh total interest; plus the RBI reset rule text (lender must offer higher EMI, longer tenor or a mix, and communicate the change; external-benchmark rate reset at least once in three months)
+KEY FINDING: The same 0.5% rise costs about ₹2.2 lakh more interest if the EMI rises, but about ₹5.9 lakh more if the EMI stays the same, because the loan then runs about two years longer and interest keeps running.
+SELF-REVIEW (script and finished video): 1 NO (repo rate, EMI vs tenor and the train paths only fit this title) | 2 YES (light blueprint train race vs paper-cut follow-the-money and CTC-math Shorts; new opening, structure and drawings) | 3 Keeping the EMI the same does not avoid the rise: it adds about 25 EMIs and costs more in total, and RBI requires the bank to offer the choice | 4 YES (a 6% weight falling on a house-train under "SAME SALARY. HEAVIER LOAN?") | 5 NO | 6 YES (12 animations, numbers only on the gauge, counter, tags and two totals; one person only in scene 4)
+SCENES WITH A PERSON: scene 4 only - Kavya (example IT engineer, Hyderabad) beside her flat, because the line introduces whose loan is followed
+PLAYLIST: Personal finance (PLc0EICOjlQNE) - added
+youtube_video_id: m0bhoIBGSiY
+youtube_video_url: https://www.youtube.com/watch?v=m0bhoIBGSiY
+AUDIO LANGUAGE: en (defaultAudioLanguage and defaultLanguage already "en" after processing; checked, no change needed)
+instagram_media_id: 17980363422168530
+facebook_post_id: 1492644480599559_122114626215569324 (video 1076396072141108)
+HOSTING: GitHub (push to main OK)
+VIDEO URL: https://raw.githubusercontent.com/SharathKumar18/beyond-the-stack-videos/main/videos/2026-12-24-short-rbi-rate-6-emi.mp4
+UPLOAD QUALITY: 1080x1920, 30 fps, 51.0 s, 8.5 MB, libx264 slow / tune animation / CRF 18 / high, AAC-LC 256k 48 kHz stereo, faststart
+VISUALS: 9 scenes, Python engine/ (PyCairo) with looks.py + motions.py; 0 card/table scenes, 0 chart scenes; QA: first/mid/end PNG of every scene inspected over 3 rounds (fixed: hook text vs weight, everything enlarged to fill the frame, caption vs train overlap, path label vs coin, phone vs caption, option text size, tofu "≈" glyph replaced)
+PALETTE: Technical Blueprint on light blueprint, lead colours teal wagons / orange added blocks / red rate
+VOICE: clone - full ZipVoice (sherpa-onnx 1.12.30, text_encoder/fm_decoder), 16 steps, guidance 1.0, speed 1.0, enhanced prompt (from 3.95 s, EQ chain as specified); 3 takes per line, whisper base.en word check, highest median pitch among correct takes; line 7 re-voiced (reworded "rises" to "goes up"); RMS 0.13 per line, 0.30/0.60 s gaps; mastering chain as specified; narration -13.0 LUFS, final mix -13.0 LUFS
+SFX: 5 synthetic at 0.12 (weight thud, needle whoosh, block clunk, wagon coupling clunk, letter paper), then final level again
+THUMBNAIL: uploaded to YouTube (Windsor update_video_thumbnail); https://raw.githubusercontent.com/SharathKumar18/beyond-the-stack-videos/main/videos/2026-12-24-short-rbi-rate-6-emi-thumb.png
+THUMBNAIL LAYOUT: centred stack - navy headline band at top, big 6% weight crushing the house-train in the middle with orange impact rays, red "RBI REPO 6%" pill below
+THUMBNAIL_TEXT: YOUR EMI / GOT HEAVIER? / RBI REPO 6%
+PERFORMANCE SNAPSHOT (last 5 uploads, 24 Dec): Emergency Money long (W2, manual upload) 4 | ₹30,000 budget long (W1) 8 | Salary gone by the 10th Short (D1, calendar) 7 | ₹40 LPA Short (pre-plan) 40 | ₹1 Lakh salary long (pre-plan) 26. This is the first hot-topic Short.
+SOURCES COMMENT: posted (UgzHBswqYHDkio13K4d4AaABAg); not pinned (API has no pin action)
+LENGTH NOTE: 51.0 s (1 s over the 50 s target, to keep the reset rule line)
+steps_completed: topic requests read, ledgers read, double-post guard, analytics, research, script, advice check, voice (clone), word check, SFX, visuals, QA x3, self-review x2, GitHub hosting, YouTube (Windsor), thumbnail, Instagram, Facebook, playlist, sources comment, audio language check, GitHub commit of script/working/scenes, ledger, email
+steps_skipped: pinning the comment (API limitation)
+
+SCRIPT
+1. Same salary. Same flat. But the home loan just got heavier.
+2. On 4 December, RBI raised its repo rate to 6%.
+3. That is the rate banks pay to borrow from RBI.
+4. Many home loans follow it, so their rate climbs too.
+5. Take Kavya, an IT engineer in Hyderabad, with a ₹30 lakh loan.
+6. Her bank can pass on the rise in two ways.
+7. Path one. Her EMI goes up by about ₹925 a month.
+8. Path two. Her EMI stays exactly the same.
+9. But her loan runs about two years longer.
+10. The quiet path costs more in total, because interest runs longer.
+11. RBI's rules say the bank must offer her these choices.
+13. One rate rise. It lands in the EMI, or in the end date.
+14. Did your bank change your EMI, or your end date?
+
+WORKING: anim/videos/2026-12-24-short-rbi-rate-6-emi/working.md in the repo
+
+Sources:
+https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR163843FDA98975D54FE597ED30D1060FD5BF.PDF
+https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0
+https://www.rbi.org.in/Scripts/BS_ViewMasterDirections.aspx?id=10295
+https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQRFIR10012025.pdf
+
+NEXT: H1 - From 1 January, WhatsApp Needs the SIM in Your Phone. Here's Why (25 Dec 2026, hot batch 2)
