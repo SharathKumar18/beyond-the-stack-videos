@@ -1,0 +1,73 @@
+STATUS: PARTIAL. Video finished and hosted on GitHub; YouTube upload failed (Windsor daily limit 1/day reached; Zapier upload 429 Too Many Requests x3).
+
+TOPIC CODE: W2
+FORMAT: 3. Side-by-side race of three amounts (the same ₹50,000 in a tin, a savings account and an FD) over one year, with an emergency on day 200
+OPENING LINE: At eleven at night, the hospital counter asks for ₹30,000 before the scan.
+CLOSING LINE: When your family last needed money fast, where was it kept, and how long did it take to reach it?
+MAIN OBJECT: a bundle of a hundred ₹500 notes (₹50,000), copied into three homes: steel tin, blue savings passbook, glass FD time-box
+LEAD METAPHOR: the buying-power shadow: the notes keep their size while their shadow (what they buy) shrinks or grows
+MOTIONS: bucket = receipt_print, hourglass, shrinking_basket, splitter_machine, umbrella. New = bundle split into three copies, three tests (stopwatch / scissors / shadow), note riffle counter 0 to 100, tin drop behind rice drum, passbook swallowing the bundle, FD time-box with month ring and lock, bank-as-landlord rent coins, daily bead abacus with quarterly coin drop, glass rate towers with snapshot flash, price-tag balloon, buying-power shadow, day odometer to 200 with night falling, three-lane race to the hospital, threat ring around the tin, UPI beam with ₹5 lakh limit bar, cracking FD glass, RBI page highlighter sweep, rate dial sliding 1 year to 200 days, coin pile with scissors slice, spotlit coin-stack race (reveal), app close-FD slide, three condition switches (7-day clock, ₹5 lakh gate, closed branch), rewind + shadow bars vs price line, rain on the uncovered tin, rotating trade triangle
+LOOK: cinematic_illustrated_2d|beige_honeycomb|street|0
+ORIGINAL WORK: own calculation for one ₹50,000 fund kept 3 ways, using rates from 3 banks checked 24 Dec 2026 (SBI 6.50%, HDFC Bank 6.60%, Kotak 6.60% for 1 year; savings 2.5%), SBI's 180–210-day rate 5.65% and 0.50% penalty, RBI's premature-withdrawal rule read in the Master Direction, and CPI Nov 2026 (6.17%, food 9.04%). Working: anim/videos/2026-12-24-long-emergency-money/working.py
+KEY FINDING: In this example, an FD broken on day 200 still earned about ₹1,411, about twice the ₹685 a savings account earned, because RBI's rule pays the rate for the time it stayed (5.65%) minus a 0.50% penalty; the penalty took about ₹137 of interest and none of the ₹50,000. Over a full year at 6.17% inflation only the FD stayed slightly ahead of prices; against 9% food inflation none did. It differs if closed within 7 days (no interest), above ₹5 lakh (1% penalty at SBI), or when rates change.
+SELF-REVIEW: 1 NO (built on cash/savings/FD and day 200) | 2 YES (race format, cinematic style on beige, tin/passbook/FD box, shadow metaphor vs last video's tiffin blueprint live calculation) | 3 Breaking an FD early under RBI's rule cuts only interest; in this example it still earned about 2x the savings account | 4 YES | 5 NO advice left | 6 YES (28 scenes, 5 bucket + 25 new animations, a person only in scene 2)
+SCENES WITH A PERSON: scene 2 only (introduces the example, Selvi, a tailor in Madurai)
+PLAYLIST: not added (not uploaded); intended Personal finance (PLc0EICOjlQNE)
+youtube_video_id: none
+AUDIO LANGUAGE: not set (not uploaded); set defaultAudioLanguage "en" after the manual upload
+HOSTING: GitHub OK
+video URL: https://raw.githubusercontent.com/SharathKumar18/beyond-the-stack-videos/main/videos/2026-12-24-long-emergency-money.mp4
+UPLOAD QUALITY: 1920x1080, 30 fps, H.264 high CRF 18 preset slow tune animation, AAC-LC 256k 48 kHz stereo, 6:13, 39.5 MB, -13.0 LUFS
+VISUALS: 28 scenes, Python engine, beige honeycomb, Cinematic Illustrated 2D look, 25 animations drawn new
+PALETTE: Beige honeycomb; amber lead, jade, ember, moonlight blue
+THUMBNAIL: videos/2026-12-24-long-emergency-money-thumb.png (1280x720), sent in chat and by email
+THUMBNAIL LAYOUT: dark night-blue background, text left (white + amber block), cracked FD glass box hero on the right with a coin stack
+THUMBNAIL_TEXT: FD BROKEN / STILL 2×?
+VOICE: ZipVoice full clone (Sharath), sherpa-onnx 1.12.30, 16 steps, guidance 1.0, enhanced prompt; 107 takes, whisper word check, 15 lines re-voiced
+SFX: 8 (printer, whoosh x2, lock click, coins x2, glass crack, snip) at 0.12
+PERFORMANCE SNAPSHOT (last 5 uploads): best 40 (₹40 LPA Short), worst 6 (W1 long and the salary Short), average 17
+steps_completed: topic, research, script, advice check, voice + word check, master, SFX, 28 scenes + 2 QA rounds, encode, thumbnail, GitHub hosting, repo commit
+steps_skipped: YouTube upload (Windsor: daily limit 1 upload/day reached; Zapier: 429 x3), playlist, sources comment, audio language, thumbnail upload
+
+TITLE: Emergency Money: What Happens to It in Cash, Savings and FD
+TAGS: personal finance, money, india, did you know, personal finance india, fixed deposit, FD premature withdrawal, emergency fund, savings account interest, inflation india, DICGC, FD penalty, SBI FD rates
+
+DESCRIPTION:
+If an FD is broken halfway through the year, is any of the ₹50,000 itself lost?
+
+This video follows one example amount, ₹50,000 kept for emergencies, in three places at once: a steel tin at home, a regular savings account, and a one-year fixed deposit. On day 200 a ₹30,000 hospital bill arrives. We look at how fast each one pays, what it costs to take the money out, and what it is still worth.
+
+What the numbers show (example, rates checked 24 Dec 2026):
+• Savings account at 2.5%: about ₹685 interest by day 200.
+• FD broken on day 200: RBI's rule pays the rate for the time it stayed (SBI card, 180–210 days: 5.65%) minus SBI's 0.50% penalty = 5.15%, about ₹1,411. The penalty cuts interest (about ₹137), not the ₹50,000.
+• Full year, no emergency: tin ₹50,000 buys about ₹47,094 of today's goods (CPI 6.17%, Nov 2026); savings ₹51,260 buys about ₹48,280; FD ₹53,330 buys about ₹50,230.
+• DICGC insures bank deposits up to ₹5 lakh per depositor per bank. Cash at home has no such cover.
+
+This changes if an FD is closed within 7 days (no interest), above ₹5 lakh (SBI penalty 1%), or when rates change. Each bank sets its own rates and penalties.
+
+Chapters
+0:00 ₹30,000 tonight
+0:36 Three copies of one bundle
+1:04 The rules of each home
+1:50 Prices keep moving
+2:14 Day 200
+3:13 What the RBI rule says
+4:24 When the result changes
+4:42 A full year
+5:23 If a bank fails
+5:44 Three answers
+
+Narrated by Sharath, a software engineer learning and explaining money in simple words. General education only, not financial advice. Rates and rules change; dates are given where they matter.
+
+Sources:
+- RBI Master Direction, Interest Rate on Deposits: https://www.rbi.org.in/SCRIPTS/BS_ViewMasDirections.aspx?id=10296
+- SBI retail term deposit rates: https://sbi.co.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits
+- SBI FD rates from 15 Dec 2026 (BusinessWorld): https://www.businessworld.in/article/sbi-raises-fd-rates-by-up-to-30-bps-from-december-15-638317
+- SBI premature withdrawal penalty: https://sbi.bank.in/documents/26242/65574/td+penlsty+sbi.co.in.pdf
+- HDFC Bank FD rates from 16 Dec 2026 (Upstox): https://upstox.com/news/personal-finance/investing/hdfc-bank-hikes-fd-rates-by-up-to-45-bps-check-revised-fixed-deposit-interest-rates-for-general-and-senior-citizens-effective-december-16/article-205141/
+- Savings and FD rates, banking year-ender 2026 (Outlook Money): https://www.outlookmoney.com/banking/banking-year-ender-2026-atm-charges-minimum-balance-rules-savings-account-interest-and-fd-rates
+- MoSPI CPI press release, November 2026: https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf
+- DICGC FAQs: https://dicgc.org.in/FAQs
+- UPI limit for hospitals raised to ₹5 lakh (BusinessWorld): https://businessworld.in/article/upi-transaction-limit-to-hospitals-education-institutes-raised-to-rs-5-lakh-501492
+
+#personalfinance #money #india #didyouknow #fixeddeposit #emergencyfund #savingsaccount #inflation
