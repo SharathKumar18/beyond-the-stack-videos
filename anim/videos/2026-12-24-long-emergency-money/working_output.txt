@@ -1,0 +1,15 @@
+savings_1y                        51262
+fd_1y_sbi                         53330
+fd_1y_hdfc                        53383
+fd_1y_kotak                       53383
+savings_interest_day200             685
+fd_broken_interest_day200          1411
+penalty_cost                        137
+cash_real_1y_cpi                  47094
+sav_real_1y_cpi                   48283
+fd_real_1y_cpi                    50231
+cash_real_1y_food                 45855
+fd_real_1y_food                   48909
+cash_real_day200                  48386
+after_bill_left_fd                21411
+after_bill_left_sav               20685

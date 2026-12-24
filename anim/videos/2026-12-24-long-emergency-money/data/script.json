@@ -1,0 +1,406 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "text": "At eleven at night, the hospital counter asks for ₹30,000 before the scan.",
+   "tts": "At eleven at night, the hospital counter asks for thirty thousand rupees before the scan.",
+   "gap": "s"
+  },
+  {
+   "i": 1,
+   "text": "Selvi is our example. She's a tailor in Madurai, and she saved ₹50,000 for a night like this.",
+   "tts": "Selvi is our example. She's a tailor in Madurai, and she saved fifty thousand rupees for a night like this.",
+   "gap": "s"
+  },
+  {
+   "i": 2,
+   "text": "But the same ₹50,000 behaves very differently, depending on where it sleeps.",
+   "tts": "But the same fifty thousand rupees behaves very differently, depending on where it sleeps.",
+   "gap": "s"
+  },
+  {
+   "i": 3,
+   "text": "In a steel tin at home. In a savings account. Or in a fixed deposit.",
+   "tts": "In a steel tin at home. In a savings account. Or in a fixed deposit.",
+   "gap": "s"
+  },
+  {
+   "i": 4,
+   "text": "Where it sleeps decides three things: how fast it comes out, what it costs, and what it's still worth.",
+   "tts": "Where it sleeps decides three things: how fast it comes out, what it costs, and what it's still worth.",
+   "gap": "s"
+  },
+  {
+   "i": 5,
+   "text": "By the end, you'll see all three, day by day, with real bank rates from December 2026.",
+   "tts": "By the end, you'll see all three, day by day, with real bank rates from December twenty twenty-six.",
+   "gap": "b"
+  },
+  {
+   "i": 6,
+   "text": "So picture Selvi's bundle copied three times, with each copy sent somewhere different.",
+   "tts": "So picture Selvi's bundle copied three times, with each copy sent somewhere different.",
+   "gap": "s"
+  },
+  {
+   "i": 7,
+   "text": "A hundred notes of ₹500. Same money, three homes, one year.",
+   "tts": "A hundred notes of five hundred rupees. Same money, three homes, one year.",
+   "gap": "s"
+  },
+  {
+   "i": 8,
+   "text": "Copy one goes into a steel tin, behind the rice drum.",
+   "tts": "Copy one goes into a steel tin, behind the rice drum.",
+   "gap": "s"
+  },
+  {
+   "i": 9,
+   "text": "Copy two goes into a regular savings account.",
+   "tts": "Copy two goes into a regular savings account.",
+   "gap": "s"
+  },
+  {
+   "i": 10,
+   "text": "Copy three goes into a one-year fixed deposit, an FD.",
+   "tts": "Copy three goes into a one-year fixed deposit, an F D.",
+   "gap": "s"
+  },
+  {
+   "i": 11,
+   "text": "An FD means the bank keeps the money for a fixed time, and pays a fixed rate for it.",
+   "tts": "An F D means the bank keeps the money for a fixed time, and pays a fixed rate for it.",
+   "gap": "b"
+  },
+  {
+   "i": 12,
+   "text": "The tin has the simplest rule. Nothing goes out, and nothing is added.",
+   "tts": "The tin has the simplest rule. Nothing goes out, and nothing is added.",
+   "gap": "s"
+  },
+  {
+   "i": 13,
+   "text": "The savings account pays interest. That's the bank's rent for using the money.",
+   "tts": "The savings account pays interest. That's the bank's rent for using the money.",
+   "gap": "s"
+  },
+  {
+   "i": 14,
+   "text": "At SBI, HDFC Bank and ICICI Bank, a regular savings account paid 2.5% a year in December 2026.",
+   "tts": "At S B I, H D F C Bank and I C I C I Bank, a regular savings account paid two and a half percent a year, in December.",
+   "gap": "s"
+  },
+  {
+   "i": 15,
+   "text": "RBI's rule says this interest is counted on each day's balance.",
+   "tts": "R B I's rule says this interest is counted on each day's balance.",
+   "gap": "s"
+  },
+  {
+   "i": 16,
+   "text": "And it has to be paid into the account at least once every three months.",
+   "tts": "And it has to be paid into the account at least once every three months.",
+   "gap": "s"
+  },
+  {
+   "i": 17,
+   "text": "The FD pays more, because the bank gets to keep the money for longer.",
+   "tts": "The F D pays more, because the bank gets to keep the money for longer.",
+   "gap": "s"
+  },
+  {
+   "i": 18,
+   "text": "We checked three banks' rate cards from mid-December 2026.",
+   "tts": "We checked three banks' rate cards from mid December.",
+   "gap": "s"
+  },
+  {
+   "i": 19,
+   "text": "SBI paid 6.5% for one year. HDFC Bank and Kotak paid 6.6%.",
+   "tts": "S B I paid six and a half percent for one year. H D F C Bank and Kotak paid six point six percent.",
+   "gap": "s"
+  },
+  {
+   "i": 20,
+   "text": "These rates change often, so they're a snapshot, not a promise.",
+   "tts": "These rates change often, so they're a snapshot, not a promise.",
+   "gap": "b"
+  },
+  {
+   "i": 21,
+   "text": "One more thing is moving quietly in the background: prices.",
+   "tts": "One more thing is moving quietly in the background: prices.",
+   "gap": "s"
+  },
+  {
+   "i": 22,
+   "text": "India's retail inflation was 6.17% in November 2026, in the government's price index.",
+   "tts": "India's retail inflation was six point one seven percent in November, in the government's price index.",
+   "gap": "s"
+  },
+  {
+   "i": 23,
+   "text": "Food prices were rising faster, at about 9%.",
+   "tts": "Food prices were rising faster, at about nine percent.",
+   "gap": "s"
+  },
+  {
+   "i": 24,
+   "text": "Inflation means the same note buys a little less every month.",
+   "tts": "Inflation means the same note buys a little less every month.",
+   "gap": "s"
+  },
+  {
+   "i": 25,
+   "text": "So even the tin, which never loses a single note, is shrinking in a way nobody can see.",
+   "tts": "So even the tin, which never loses a single note, is shrinking in a way nobody can see.",
+   "gap": "b"
+  },
+  {
+   "i": 26,
+   "text": "Now jump to day 200, about six and a half months in.",
+   "tts": "Now jump to day two hundred, about six and a half months in.",
+   "gap": "s"
+  },
+  {
+   "i": 27,
+   "text": "That's the night the counter asks for ₹30,000.",
+   "tts": "That's the night the counter asks for thirty thousand rupees.",
+   "gap": "s"
+  },
+  {
+   "i": 28,
+   "text": "Copy one, the tin, is the fastest. The notes are in hand within minutes.",
+   "tts": "Copy one, the tin, is the fastest. The notes are in hand within minutes.",
+   "gap": "s"
+  },
+  {
+   "i": 29,
+   "text": "But only if they're still there. Cash at home has no insurance against theft, fire or flood.",
+   "tts": "But only if they're still there. Cash at home has no insurance against theft, fire or flood.",
+   "gap": "s"
+  },
+  {
+   "i": 30,
+   "text": "And after 200 days, that ₹50,000 buys only what about ₹48,400 bought on day one.",
+   "tts": "And after two hundred days, that fifty thousand buys only what about forty-eight thousand, four hundred bought on day one.",
+   "gap": "s"
+  },
+  {
+   "i": 31,
+   "text": "Copy two, the savings account, is nearly as fast.",
+   "tts": "Copy two, the savings account, is nearly as fast.",
+   "gap": "s"
+  },
+  {
+   "i": 32,
+   "text": "Since January 2024, a UPI payment to a hospital can go up to ₹5 lakh at once.",
+   "tts": "Since January twenty twenty-four, a U P I payment to a hospital can go up to five lakh rupees at once.",
+   "gap": "s"
+  },
+  {
+   "i": 33,
+   "text": "By day 200, this account has earned about ₹685 in interest.",
+   "tts": "By day two hundred, this account has earned about six hundred and eighty-five rupees in interest.",
+   "gap": "s"
+  },
+  {
+   "i": 34,
+   "text": "Copy three, the FD, has a problem. Its year isn't over yet.",
+   "tts": "Copy three, the F D, has a problem. Its year isn't over yet.",
+   "gap": "s"
+  },
+  {
+   "i": 35,
+   "text": "So the FD has to be broken early. Banks call this premature withdrawal.",
+   "tts": "So the F D has to be broken early. Banks call this premature withdrawal.",
+   "gap": "s"
+  },
+  {
+   "i": 36,
+   "text": "Here, many people expect a part of the ₹50,000 itself to be lost.",
+   "tts": "Here, many people expect a part of the fifty thousand itself to be lost.",
+   "gap": "b"
+  },
+  {
+   "i": 37,
+   "text": "So we read the actual rule, in RBI's directions on interest rates on deposits.",
+   "tts": "So we read the actual rule, in R B I's directions on interest rates on deposits.",
+   "gap": "s"
+  },
+  {
+   "i": 38,
+   "text": "It says an FD closed early gets the rate for the time it actually stayed.",
+   "tts": "It says an F D closed early gets the rate for the time it actually stayed.",
+   "gap": "s"
+  },
+  {
+   "i": 39,
+   "text": "Not the one-year rate. The rate for 200 days.",
+   "tts": "Not the one-year rate. The rate for two hundred days.",
+   "gap": "s"
+  },
+  {
+   "i": 40,
+   "text": "On SBI's rate card, a deposit of 180 to 210 days earns 5.65%.",
+   "tts": "On S B I's rate card, a deposit of a hundred and eighty to two hundred and ten days earns five point six five percent.",
+   "gap": "s"
+  },
+  {
+   "i": 41,
+   "text": "Then the bank cuts a penalty. SBI's is half a percent, for deposits up to ₹5 lakh.",
+   "tts": "Then the bank cuts a penalty. S B I's is half a percent, for deposits up to five lakh rupees.",
+   "gap": "s"
+  },
+  {
+   "i": 42,
+   "text": "So Selvi's broken FD earns 5.15% for those 200 days.",
+   "tts": "So Selvi's broken F D earns five point one five percent, for those two hundred days.",
+   "gap": "s"
+  },
+  {
+   "i": 43,
+   "text": "That works out to about ₹1,411.",
+   "tts": "That works out to about one thousand, four hundred and eleven rupees.",
+   "gap": "s"
+  },
+  {
+   "i": 44,
+   "text": "The penalty took about ₹137 out of the interest. The ₹50,000 itself was never touched.",
+   "tts": "The penalty took about a hundred and thirty-seven rupees out of the interest. The fifty thousand itself was never touched.",
+   "gap": "r"
+  },
+  {
+   "i": 45,
+   "text": "And here's what surprises most people.",
+   "tts": "And here's what surprises most people.",
+   "gap": "r"
+  },
+  {
+   "i": 46,
+   "text": "Even broken early, the FD earned about twice what the savings account did.",
+   "tts": "Even broken early, the F D earned about twice what the savings account did.",
+   "gap": "s"
+  },
+  {
+   "i": 47,
+   "text": "₹1,411 against ₹685, because 5.15% is still more than double 2.5%.",
+   "tts": "Fourteen hundred and eleven, against six hundred and eighty-five, because five point one five percent is still more than double two and a half.",
+   "gap": "s"
+  },
+  {
+   "i": 48,
+   "text": "At many banks, an FD can be closed through net banking, and the money moves to the linked savings account.",
+   "tts": "At many banks, an F D can be closed through net banking, and the money moves to the linked savings account.",
+   "gap": "b"
+  },
+  {
+   "i": 49,
+   "text": "This result changes in a few situations.",
+   "tts": "This result changes in a few situations.",
+   "gap": "s"
+  },
+  {
+   "i": 50,
+   "text": "If an FD is closed within seven days, RBI's rule allows no interest at all.",
+   "tts": "If an F D is closed within seven days, R B I's rule allows no interest at all.",
+   "gap": "s"
+  },
+  {
+   "i": 51,
+   "text": "Above ₹5 lakh, SBI's penalty doubles to 1%.",
+   "tts": "Above five lakh rupees, S B I's penalty doubles to one percent.",
+   "gap": "s"
+  },
+  {
+   "i": 52,
+   "text": "And if the FD can only be closed at a branch, the money waits for banking hours.",
+   "tts": "And if the F D can only be closed at a branch, the money waits for banking hours.",
+   "gap": "b"
+  },
+  {
+   "i": 53,
+   "text": "Now rewind. What if that night never came, and all three copies finished the year?",
+   "tts": "Now rewind. What if that night never came, and all three copies finished the year?",
+   "gap": "s"
+  },
+  {
+   "i": 54,
+   "text": "The tin still holds ₹50,000. At 6.17% inflation, it buys what ₹47,094 used to.",
+   "tts": "The tin still holds fifty thousand. At six point one seven percent inflation, it buys what forty-seven thousand and ninety-four used to.",
+   "gap": "s"
+  },
+  {
+   "i": 55,
+   "text": "The savings account grows to about ₹51,260, which buys about ₹48,280 of today's things.",
+   "tts": "The savings account grows to about fifty-one thousand, two hundred and sixty, which buys about forty-eight thousand, two hundred and eighty of today's things.",
+   "gap": "s"
+  },
+  {
+   "i": 56,
+   "text": "The FD grows to about ₹53,330, which buys about ₹50,230.",
+   "tts": "The F D grows to about fifty-three thousand, three hundred and thirty, which buys about fifty thousand, two hundred and thirty.",
+   "gap": "s"
+  },
+  {
+   "i": 57,
+   "text": "So in this example, only the FD stayed slightly ahead of prices.",
+   "tts": "So in this example, only the F D stayed slightly ahead of prices.",
+   "gap": "s"
+  },
+  {
+   "i": 58,
+   "text": "Against food prices rising at 9%, none of the three kept up.",
+   "tts": "Against food prices rising at nine percent, none of the three kept up.",
+   "gap": "b"
+  },
+  {
+   "i": 59,
+   "text": "One last difference is what happens if the bank itself fails.",
+   "tts": "One last difference is what happens if the bank itself fails.",
+   "gap": "s"
+  },
+  {
+   "i": 60,
+   "text": "DICGC, a company owned by RBI, insures deposits up to ₹5 lakh per person in each bank.",
+   "tts": "D I C G C, a company owned by R B I, insures deposits up to five lakh rupees per person, in each bank.",
+   "gap": "s"
+  },
+  {
+   "i": 61,
+   "text": "That cover includes both the savings account and the FD, with their interest.",
+   "tts": "That cover includes both the savings account and the F D, with their interest.",
+   "gap": "s"
+  },
+  {
+   "i": 62,
+   "text": "The tin behind the rice drum has no such cover.",
+   "tts": "The tin behind the rice drum has no such cover.",
+   "gap": "b"
+  },
+  {
+   "i": 63,
+   "text": "So one ₹50,000 gave three answers: fastest in the tin, steady in savings, highest in the FD, even when broken.",
+   "tts": "So one fifty thousand gave three answers. Fastest in the tin, steady in savings, highest in the F D, even when broken.",
+   "gap": "s"
+  },
+  {
+   "i": 64,
+   "text": "Speed, cost and worth pull in different directions, and each home trades one for another.",
+   "tts": "Speed, cost and worth pull in different directions, and each home trades one for another.",
+   "gap": "b"
+  },
+  {
+   "i": 65,
+   "text": "When your family last needed money fast, where was it kept, and how long did it take to reach it?",
+   "tts": "When your family last needed money fast, where was it kept, and how long did it take to reach it?",
+   "gap": "s"
+  },
+  {
+   "i": 66,
+   "text": "The next video follows RBI's December rate rise into every kind of loan. Subscribe to see it.",
+   "tts": "The next video follows R B I's December rate rise into every kind of loan. Subscribe to see it.",
+   "gap": "s"
+  }
+ ]
+}

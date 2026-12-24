@@ -1,0 +1,471 @@
+[
+ {
+  "i": 0,
+  "take": "l00_t1",
+  "start": 0.3,
+  "end": 5.687,
+  "text": "At eleven at night, the hospital counter asks for ₹30,000 before the scan."
+ },
+ {
+  "i": 1,
+  "take": "l01_t0",
+  "start": 6.107,
+  "end": 13.09,
+  "text": "Selvi is our example. She's a tailor in Madurai, and she saved ₹50,000 for a night like this."
+ },
+ {
+  "i": 2,
+  "take": "l02_t0",
+  "start": 13.51,
+  "end": 18.267,
+  "text": "But the same ₹50,000 behaves very differently, depending on where it sleeps."
+ },
+ {
+  "i": 3,
+  "take": "l03_t0",
+  "start": 18.687,
+  "end": 23.138,
+  "text": "In a steel tin at home. In a savings account. Or in a fixed deposit."
+ },
+ {
+  "i": 4,
+  "take": "l04_t0",
+  "start": 23.558,
+  "end": 28.825,
+  "text": "Where it sleeps decides three things: how fast it comes out, what it costs, and what it's still worth."
+ },
+ {
+  "i": 5,
+  "take": "l05_t0",
+  "start": 29.245,
+  "end": 35.659,
+  "text": "By the end, you'll see all three, day by day, with real bank rates from December 2026."
+ },
+ {
+  "i": 6,
+  "take": "l06_t0",
+  "start": 36.659,
+  "end": 41.41,
+  "text": "So picture Selvi's bundle copied three times, with each copy sent somewhere different."
+ },
+ {
+  "i": 7,
+  "take": "l07_t2",
+  "start": 41.83,
+  "end": 45.789,
+  "text": "A hundred notes of ₹500. Same money, three homes, one year."
+ },
+ {
+  "i": 8,
+  "take": "l08_t0",
+  "start": 46.209,
+  "end": 49.823,
+  "text": "Copy one goes into a steel tin, behind the rice drum."
+ },
+ {
+  "i": 9,
+  "take": "l09_t2",
+  "start": 50.243,
+  "end": 53.097,
+  "text": "Copy two goes into a regular savings account."
+ },
+ {
+  "i": 10,
+  "take": "l10_t2",
+  "start": 53.517,
+  "end": 57.023,
+  "text": "Copy three goes into a one-year fixed deposit, an FD."
+ },
+ {
+  "i": 11,
+  "take": "l11_t2",
+  "start": 57.443,
+  "end": 63.198,
+  "text": "An FD means the bank keeps the money for a fixed time, and pays a fixed rate for it."
+ },
+ {
+  "i": 12,
+  "take": "l12_t0",
+  "start": 64.198,
+  "end": 67.863,
+  "text": "The tin has the simplest rule. Nothing goes out, and nothing is added."
+ },
+ {
+  "i": 13,
+  "take": "l13_t0",
+  "start": 68.283,
+  "end": 72.383,
+  "text": "The savings account pays interest. That's the bank's rent for using the money."
+ },
+ {
+  "i": 14,
+  "take": "l14_t0",
+  "start": 72.803,
+  "end": 81.414,
+  "text": "At SBI, HDFC Bank and ICICI Bank, a regular savings account paid 2.5% a year in December 2026."
+ },
+ {
+  "i": 15,
+  "take": "l15_t0",
+  "start": 81.834,
+  "end": 85.792,
+  "text": "RBI's rule says this interest is counted on each day's balance."
+ },
+ {
+  "i": 16,
+  "take": "l16_t0",
+  "start": 86.212,
+  "end": 89.968,
+  "text": "And it has to be paid into the account at least once every three months."
+ },
+ {
+  "i": 17,
+  "take": "l17_t0",
+  "start": 90.388,
+  "end": 94.051,
+  "text": "The FD pays more, because the bank gets to keep the money for longer."
+ },
+ {
+  "i": 18,
+  "take": "l18_t2",
+  "start": 94.471,
+  "end": 97.498,
+  "text": "We checked three banks' rate cards from mid-December 2026."
+ },
+ {
+  "i": 19,
+  "take": "l19_t0",
+  "start": 97.918,
+  "end": 104.566,
+  "text": "SBI paid 6.5% for one year. HDFC Bank and Kotak paid 6.6%."
+ },
+ {
+  "i": 20,
+  "take": "l20_t1",
+  "start": 104.986,
+  "end": 109.044,
+  "text": "These rates change often, so they're a snapshot, not a promise."
+ },
+ {
+  "i": 21,
+  "take": "l21_t0",
+  "start": 110.044,
+  "end": 113.42,
+  "text": "One more thing is moving quietly in the background: prices."
+ },
+ {
+  "i": 22,
+  "take": "l22_t0",
+  "start": 113.84,
+  "end": 119.397,
+  "text": "India's retail inflation was 6.17% in November 2026, in the government's price index."
+ },
+ {
+  "i": 23,
+  "take": "l23_t0",
+  "start": 119.817,
+  "end": 123.299,
+  "text": "Food prices were rising faster, at about 9%."
+ },
+ {
+  "i": 24,
+  "take": "l24_t0",
+  "start": 123.719,
+  "end": 127.187,
+  "text": "Inflation means the same note buys a little less every month."
+ },
+ {
+  "i": 25,
+  "take": "l25_t0",
+  "start": 127.607,
+  "end": 133.588,
+  "text": "So even the tin, which never loses a single note, is shrinking in a way nobody can see."
+ },
+ {
+  "i": 26,
+  "take": "l26_t0",
+  "start": 134.588,
+  "end": 138.833,
+  "text": "Now jump to day 200, about six and a half months in."
+ },
+ {
+  "i": 27,
+  "take": "l27_t0",
+  "start": 139.253,
+  "end": 142.353,
+  "text": "That's the night the counter asks for ₹30,000."
+ },
+ {
+  "i": 28,
+  "take": "l28_t0",
+  "start": 142.773,
+  "end": 146.497,
+  "text": "Copy one, the tin, is the fastest. The notes are in hand within minutes."
+ },
+ {
+  "i": 29,
+  "take": "l29_t0",
+  "start": 146.917,
+  "end": 152.321,
+  "text": "But only if they're still there. Cash at home has no insurance against theft, fire or flood."
+ },
+ {
+  "i": 30,
+  "take": "l30_t0",
+  "start": 152.741,
+  "end": 160.133,
+  "text": "And after 200 days, that ₹50,000 buys only what about ₹48,400 bought on day one."
+ },
+ {
+  "i": 31,
+  "take": "l31_t0",
+  "start": 160.553,
+  "end": 163.444,
+  "text": "Copy two, the savings account, is nearly as fast."
+ },
+ {
+  "i": 32,
+  "take": "l32_t1",
+  "start": 163.864,
+  "end": 171.978,
+  "text": "Since January 2024, a UPI payment to a hospital can go up to ₹5 lakh at once."
+ },
+ {
+  "i": 33,
+  "take": "l33_t0",
+  "start": 172.398,
+  "end": 177.87,
+  "text": "By day 200, this account has earned about ₹685 in interest."
+ },
+ {
+  "i": 34,
+  "take": "l34_t1",
+  "start": 178.29,
+  "end": 182.185,
+  "text": "Copy three, the FD, has a problem. Its year isn't over yet."
+ },
+ {
+  "i": 35,
+  "take": "l35_t0",
+  "start": 182.605,
+  "end": 187.291,
+  "text": "So the FD has to be broken early. Banks call this premature withdrawal."
+ },
+ {
+  "i": 36,
+  "take": "l36_t0",
+  "start": 187.711,
+  "end": 192.761,
+  "text": "Here, many people expect a part of the ₹50,000 itself to be lost."
+ },
+ {
+  "i": 37,
+  "take": "l37_t0",
+  "start": 193.761,
+  "end": 199.668,
+  "text": "So we read the actual rule, in RBI's directions on interest rates on deposits."
+ },
+ {
+  "i": 38,
+  "take": "l38_t0",
+  "start": 200.088,
+  "end": 204.398,
+  "text": "It says an FD closed early gets the rate for the time it actually stayed."
+ },
+ {
+  "i": 39,
+  "take": "l39_t0",
+  "start": 204.818,
+  "end": 207.461,
+  "text": "Not the one-year rate. The rate for 200 days."
+ },
+ {
+  "i": 40,
+  "take": "l40_t0",
+  "start": 207.881,
+  "end": 214.898,
+  "text": "On SBI's rate card, a deposit of 180 to 210 days earns 5.65%."
+ },
+ {
+  "i": 41,
+  "take": "l41_t0",
+  "start": 215.318,
+  "end": 221.355,
+  "text": "Then the bank cuts a penalty. SBI's is half a percent, for deposits up to ₹5 lakh."
+ },
+ {
+  "i": 42,
+  "take": "l42_t2",
+  "start": 221.775,
+  "end": 227.437,
+  "text": "So Selvi's broken FD earns 5.15% for those 200 days."
+ },
+ {
+  "i": 43,
+  "take": "l43_t0",
+  "start": 227.857,
+  "end": 231.981,
+  "text": "That works out to about ₹1,411."
+ },
+ {
+  "i": 44,
+  "take": "l44_t0",
+  "start": 232.401,
+  "end": 239.457,
+  "text": "The penalty took about ₹137 out of the interest. The ₹50,000 itself was never touched."
+ },
+ {
+  "i": 45,
+  "take": "l45_t1",
+  "start": 240.257,
+  "end": 242.591,
+  "text": "And here's what surprises most people."
+ },
+ {
+  "i": 46,
+  "take": "l46_t1",
+  "start": 243.391,
+  "end": 247.767,
+  "text": "Even broken early, the FD earned about twice what the savings account did."
+ },
+ {
+  "i": 47,
+  "take": "l47_t1",
+  "start": 248.187,
+  "end": 255.727,
+  "text": "₹1,411 against ₹685, because 5.15% is still more than double 2.5%."
+ },
+ {
+  "i": 48,
+  "take": "l48_t0",
+  "start": 256.147,
+  "end": 263.251,
+  "text": "At many banks, an FD can be closed through net banking, and the money moves to the linked savings account."
+ },
+ {
+  "i": 49,
+  "take": "l49_t0",
+  "start": 264.251,
+  "end": 266.392,
+  "text": "This result changes in a few situations."
+ },
+ {
+  "i": 50,
+  "take": "l50_t0",
+  "start": 266.812,
+  "end": 271.818,
+  "text": "If an FD is closed within seven days, RBI's rule allows no interest at all."
+ },
+ {
+  "i": 51,
+  "take": "l51_t0",
+  "start": 272.238,
+  "end": 276.045,
+  "text": "Above ₹5 lakh, SBI's penalty doubles to 1%."
+ },
+ {
+  "i": 52,
+  "take": "l52_t0",
+  "start": 276.465,
+  "end": 281.15,
+  "text": "And if the FD can only be closed at a branch, the money waits for banking hours."
+ },
+ {
+  "i": 53,
+  "take": "l53_t0",
+  "start": 282.15,
+  "end": 286.327,
+  "text": "Now rewind. What if that night never came, and all three copies finished the year?"
+ },
+ {
+  "i": 54,
+  "take": "l54_t2",
+  "start": 286.747,
+  "end": 296.126,
+  "text": "The tin still holds ₹50,000. At 6.17% inflation, it buys what ₹47,094 used to."
+ },
+ {
+  "i": 55,
+  "take": "l55_t2",
+  "start": 296.546,
+  "end": 306.598,
+  "text": "The savings account grows to about ₹51,260, which buys about ₹48,280 of today's things."
+ },
+ {
+  "i": 56,
+  "take": "l56_t2",
+  "start": 307.018,
+  "end": 314.35,
+  "text": "The FD grows to about ₹53,330, which buys about ₹50,230."
+ },
+ {
+  "i": 57,
+  "take": "l57_t0",
+  "start": 314.77,
+  "end": 318.899,
+  "text": "So in this example, only the FD stayed slightly ahead of prices."
+ },
+ {
+  "i": 58,
+  "take": "l58_t0",
+  "start": 319.319,
+  "end": 322.91,
+  "text": "Against food prices rising at 9%, none of the three kept up."
+ },
+ {
+  "i": 59,
+  "take": "l59_t0",
+  "start": 323.91,
+  "end": 327.231,
+  "text": "One last difference is what happens if the bank itself fails."
+ },
+ {
+  "i": 60,
+  "take": "l60_t0",
+  "start": 327.651,
+  "end": 335.538,
+  "text": "DICGC, a company owned by RBI, insures deposits up to ₹5 lakh per person in each bank."
+ },
+ {
+  "i": 61,
+  "take": "l61_t0",
+  "start": 335.958,
+  "end": 340.151,
+  "text": "That cover includes both the savings account and the FD, with their interest."
+ },
+ {
+  "i": 62,
+  "take": "l62_t0",
+  "start": 340.571,
+  "end": 343.505,
+  "text": "The tin behind the rice drum has no such cover."
+ },
+ {
+  "i": 63,
+  "take": "l63_t1",
+  "start": 344.505,
+  "end": 351.408,
+  "text": "So one ₹50,000 gave three answers: fastest in the tin, steady in savings, highest in the FD, even when broken."
+ },
+ {
+  "i": 64,
+  "take": "l64_t0",
+  "start": 351.828,
+  "end": 357.136,
+  "text": "Speed, cost and worth pull in different directions, and each home trades one for another."
+ },
+ {
+  "i": 65,
+  "take": "l65_t2",
+  "start": 358.136,
+  "end": 364.133,
+  "text": "When your family last needed money fast, where was it kept, and how long did it take to reach it?"
+ },
+ {
+  "i": 66,
+  "take": "l66_t2",
+  "start": 364.553,
+  "end": 370.787,
+  "text": "The next video follows RBI's December rate rise into every kind of loan. Subscribe to see it."
+ }
+]

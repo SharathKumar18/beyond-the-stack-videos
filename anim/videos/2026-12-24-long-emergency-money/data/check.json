@@ -1,0 +1,608 @@
+{
+ "chosen": {
+  "0": "l00_t1",
+  "1": "l01_t0",
+  "2": "l02_t0",
+  "3": "l03_t0",
+  "4": "l04_t0",
+  "5": "l05_t0",
+  "6": "l06_t0",
+  "7": "l07_t2",
+  "8": "l08_t0",
+  "9": "l09_t2",
+  "10": "l10_t2",
+  "11": "l11_t2",
+  "12": "l12_t0",
+  "13": "l13_t0",
+  "14": "l14_t0",
+  "15": "l15_t0",
+  "16": "l16_t0",
+  "17": "l17_t0",
+  "18": "l18_t2",
+  "19": "l19_t0",
+  "20": "l20_t1",
+  "21": "l21_t0",
+  "22": "l22_t0",
+  "23": "l23_t0",
+  "24": "l24_t0",
+  "25": "l25_t0",
+  "26": "l26_t0",
+  "27": "l27_t0",
+  "28": "l28_t0",
+  "29": "l29_t0",
+  "30": "l30_t0",
+  "31": "l31_t0",
+  "32": "l32_t1",
+  "33": "l33_t0",
+  "34": "l34_t1",
+  "35": "l35_t0",
+  "36": "l36_t0",
+  "37": "l37_t0",
+  "38": "l38_t0",
+  "39": "l39_t0",
+  "40": "l40_t0",
+  "41": "l41_t0",
+  "42": "l42_t2",
+  "43": "l43_t0",
+  "44": "l44_t0",
+  "45": "l45_t1",
+  "46": "l46_t1",
+  "47": "l47_t1",
+  "48": "l48_t0",
+  "49": "l49_t0",
+  "50": "l50_t0",
+  "51": "l51_t0",
+  "52": "l52_t0",
+  "53": "l53_t0",
+  "54": "l54_t2",
+  "55": "l55_t2",
+  "56": "l56_t2",
+  "57": "l57_t0",
+  "58": "l58_t0",
+  "59": "l59_t0",
+  "60": "l60_t0",
+  "61": "l61_t0",
+  "62": "l62_t0",
+  "63": "l63_t1",
+  "64": "l64_t0",
+  "65": "l65_t2",
+  "66": "l66_t2"
+ },
+ "takes": {
+  "l00_t0": {
+   "score": 0.923,
+   "f0": 111.6,
+   "asr": "At 11 at night, the hospital counter asks for 30,000 rupees before the scan."
+  },
+  "l00_t1": {
+   "score": 0.923,
+   "f0": 113.2,
+   "asr": "At 11 at night, the hospital counter asks for 30,000 rupees before the scan."
+  },
+  "l00_t2": {
+   "score": 0.846,
+   "f0": 110.1,
+   "asr": "At 11 at night, the hospital counter asked for 30,000 rupees before the scan."
+  },
+  "l01_t0": {
+   "score": 1.0,
+   "f0": 110.6,
+   "asr": "Selvi is our example. She's a tailor in Madurai and she saved 50,000 rupees for a night like this."
+  },
+  "l01_t1": {
+   "score": 1.0,
+   "f0": 108.6,
+   "asr": "Selvi is our example, she's a tailor in Madurai and she saved 50,000 rupees for a night like this."
+  },
+  "l01_t2": {
+   "score": 0.865,
+   "f0": 108.4,
+   "asr": "Selvi is our example, she's a tailor in Marjorie and she saved 50,000 rupees for Anandite like this."
+  },
+  "l02_t0": {
+   "score": 1.0,
+   "f0": 106.0,
+   "asr": "But the same 50,000 rupees behaves very differently depending on where it sleeps."
+  },
+  "l03_t0": {
+   "score": 0.897,
+   "f0": 113.5,
+   "asr": "in a stilting at home, in a savings account or in a fixed deposit."
+  },
+  "l04_t0": {
+   "score": 1.0,
+   "f0": 107.6,
+   "asr": "where it sleeps decides three things, how fast it comes out, what it costs and what it's still worth."
+  },
+  "l05_t0": {
+   "score": 0.944,
+   "f0": 106.2,
+   "asr": "By the end, you will see all three day by day with real bank rates from December 2026."
+  },
+  "l06_t0": {
+   "score": 0.929,
+   "f0": 115.4,
+   "asr": "So, picture selfie's bundle copied three times with each copy sent somewhere different."
+  },
+  "l07_t0": {
+   "score": 0.762,
+   "f0": 114.8,
+   "asr": "800 notes of 500 rupees, same money, 3 homes one year."
+  },
+  "l07_t1": {
+   "score": 0.667,
+   "f0": 113.7,
+   "asr": "800 notes of 500 rupees, say money 3 homes one year,"
+  },
+  "l07_t2": {
+   "score": 0.818,
+   "f0": 115.9,
+   "asr": "A 100 notes of 500 rupees, same money 3 homes one year."
+  },
+  "l08_t0": {
+   "score": 1.0,
+   "f0": 108.1,
+   "asr": "Copy one goes into a steel tin behind the rice drum."
+  },
+  "l09_t0": {
+   "score": 0.588,
+   "f0": 110.6,
+   "asr": "Copy it to go into our regular savings account."
+  },
+  "l09_t1": {
+   "score": 0.875,
+   "f0": 106.7,
+   "asr": "Copy 2 goes into a regular savings account."
+  },
+  "l09_t2": {
+   "score": 0.75,
+   "f0": 108.1,
+   "asr": "Copy 2 goes into our regular savings account."
+  },
+  "l10_t0": {
+   "score": 0.636,
+   "f0": 106.2,
+   "asr": "Copy 3 goes into a 1 year fix deposit and FD."
+  },
+  "l10_t1": {
+   "score": 0.545,
+   "f0": 107.6,
+   "asr": "Copy 3 goes into a 1 year fix deposit and F.D."
+  },
+  "l10_t2": {
+   "score": 0.909,
+   "f0": 108.6,
+   "asr": "Copy 3 goes into a one-year fixed deposit, an FD."
+  },
+  "l11_t0": {
+   "score": 0.842,
+   "f0": 108.4,
+   "asr": "And FD means the bank keeps the money for a fixed time and pays I fix rate for it."
+  },
+  "l11_t1": {
+   "score": 0.947,
+   "f0": 104.3,
+   "asr": "And fd means the bank keeps the money for a fixed time and pays a fixed rate for it."
+  },
+  "l11_t2": {
+   "score": 0.947,
+   "f0": 111.9,
+   "asr": "And FD means the bank keeps the money for a fixed time and pays a fixed rate for it."
+  },
+  "l12_t0": {
+   "score": 1.0,
+   "f0": 122.5,
+   "asr": "The tin has the simplest rule, nothing goes out and nothing is added."
+  },
+  "l13_t0": {
+   "score": 1.0,
+   "f0": 105.3,
+   "asr": "The savings account pays interest, that's the bank's rent for using the money."
+  },
+  "l14_t0": {
+   "score": 0.919,
+   "f0": 106.7,
+   "asr": "At SPI HDFC Bank and ICICI Bank, a regular savings account paid 2.5% a year in December."
+  },
+  "l15_t0": {
+   "score": 1.0,
+   "f0": 108.1,
+   "asr": "RBI's rule says this interest is counted on each day's balance."
+  },
+  "l16_t0": {
+   "score": 1.0,
+   "f0": 109.1,
+   "asr": "and it has to be paid into the account at least once every three months."
+  },
+  "l17_t0": {
+   "score": 1.0,
+   "f0": 112.1,
+   "asr": "The FD pays more because the bank gets to keep the money for longer."
+  },
+  "l18_t0": {
+   "score": 0.737,
+   "f0": 108.6,
+   "asr": "We checked three bank straight cards from mid-December."
+  },
+  "l18_t1": {
+   "score": 0.632,
+   "f0": 113.0,
+   "asr": "We checked 3 bank straight cards from mid-December."
+  },
+  "l18_t2": {
+   "score": 0.842,
+   "f0": 109.6,
+   "asr": "We checked three banks red cards from mid-December."
+  },
+  "l19_t0": {
+   "score": 1.0,
+   "f0": 111.1,
+   "asr": "SBI paid 6.5% for one year, HDFC Bank and Kotak paid 6.6%"
+  },
+  "l20_t0": {
+   "score": 0.783,
+   "f0": 109.6,
+   "asr": "These rates change often, so there are snapshot, not a promise."
+  },
+  "l20_t1": {
+   "score": 0.87,
+   "f0": 113.7,
+   "asr": "These rates change often so they are snapshot not a promise"
+  },
+  "l20_t2": {
+   "score": 0.783,
+   "f0": 108.6,
+   "asr": "These rates change often, so there are snapshot, not a promise."
+  },
+  "l21_t0": {
+   "score": 1.0,
+   "f0": 113.7,
+   "asr": "One more thing is moving quietly in the background prices."
+  },
+  "l22_t0": {
+   "score": 0.968,
+   "f0": 107.6,
+   "asr": "India's retail inflation was 6.17% in November in the government's price index."
+  },
+  "l23_t0": {
+   "score": 1.0,
+   "f0": 107.1,
+   "asr": "Food prices were rising faster at about 9%"
+  },
+  "l24_t0": {
+   "score": 0.957,
+   "f0": 110.4,
+   "asr": "Inflation means the same note buys are a little less every month."
+  },
+  "l25_t0": {
+   "score": 1.0,
+   "f0": 110.6,
+   "asr": "So even the tin which never loses a single note is shrinking in a way nobody can see."
+  },
+  "l26_t0": {
+   "score": 0.917,
+   "f0": 114.3,
+   "asr": "Now jump to day 200 about 6 and a half months in."
+  },
+  "l27_t0": {
+   "score": 1.0,
+   "f0": 110.1,
+   "asr": "That's the night the counter asks for 30,000 rupees."
+  },
+  "l28_t0": {
+   "score": 0.857,
+   "f0": 107.6,
+   "asr": "Copy 1. The 10 is the fastest. The notes are in hand within minutes."
+  },
+  "l29_t0": {
+   "score": 0.944,
+   "f0": 108.1,
+   "asr": "But only if they are still there, cash at home has no insurance against theft, fire or flood."
+  },
+  "l30_t0": {
+   "score": 0.933,
+   "f0": 109.1,
+   "asr": "And after 200 days that 50,000 buys only what about 48,400 bought on day 1."
+  },
+  "l31_t0": {
+   "score": 0.889,
+   "f0": 105.7,
+   "asr": "Copy to, the savings account is nearly as fast."
+  },
+  "l32_t0": {
+   "score": 0.882,
+   "f0": 106.7,
+   "asr": "Since January 2004, a UPI payment to our hospital can go up to 5 lakh rupees at once."
+  },
+  "l32_t1": {
+   "score": 1.0,
+   "f0": 107.1,
+   "asr": "Since January 2024, a UPI payment to a hospital can go up to 5 lakh rupees at once."
+  },
+  "l32_t2": {
+   "score": 1.0,
+   "f0": 106.9,
+   "asr": "Since January 2024, a UPI payment to a hospital can go up to 5 lakh rupees at once."
+  },
+  "l33_t0": {
+   "score": 0.957,
+   "f0": 109.6,
+   "asr": "By day 200, this account has earned about 685 Rs. in interest."
+  },
+  "l34_t0": {
+   "score": 0.846,
+   "f0": 114.6,
+   "asr": "Copy 3, the FD has a problem, its ear isn't over yet."
+  },
+  "l34_t1": {
+   "score": 0.923,
+   "f0": 110.9,
+   "asr": "Copy 3. The FD has a problem. Its year isn't over yet."
+  },
+  "l34_t2": {
+   "score": 0.667,
+   "f0": 107.6,
+   "asr": "Copy 3 the FT has a problem. It's here isn't over yet"
+  },
+  "l35_t0": {
+   "score": 1.0,
+   "f0": 110.6,
+   "asr": "So the FD has to be broken early. Banks call this premature withdrawal."
+  },
+  "l36_t0": {
+   "score": 1.0,
+   "f0": 104.3,
+   "asr": "Here many people expect a part of the 50,000 itself to be lost."
+  },
+  "l37_t0": {
+   "score": 1.0,
+   "f0": 110.1,
+   "asr": "So we read the actual rule in RBI's directions on interest rates on deposits."
+  },
+  "l38_t0": {
+   "score": 1.0,
+   "f0": 111.6,
+   "asr": "It says an FD closed early gets the rate for the time it actually stayed."
+  },
+  "l39_t0": {
+   "score": 1.0,
+   "f0": 106.7,
+   "asr": "Not the one year rate, the rate for 200 days."
+  },
+  "l40_t0": {
+   "score": 0.867,
+   "f0": 105.7,
+   "asr": "On SPE iZ rate card a deposit of 180 to 210 days earns 5.65%"
+  },
+  "l41_t0": {
+   "score": 0.857,
+   "f0": 108.6,
+   "asr": "Then the bank cuts up penalty, SBIs is half a percent for deposits up to 5 lakh rupees."
+  },
+  "l42_t0": {
+   "score": 0.64,
+   "f0": 112.4,
+   "asr": "So, self is broken FT earns 5.1, 5% for those 200 days."
+  },
+  "l42_t1": {
+   "score": 0.8,
+   "f0": 105.7,
+   "asr": "So, say love is broken fd earns 5.15% for those 200 days."
+  },
+  "l42_t2": {
+   "score": 0.917,
+   "f0": 110.6,
+   "asr": "So, Celebi's broken FD earns 5.15% for those 200 days."
+  },
+  "l43_t0": {
+   "score": 1.0,
+   "f0": 110.6,
+   "asr": "that works out to about 1,411 rupees."
+  },
+  "l44_t0": {
+   "score": 1.0,
+   "f0": 113.7,
+   "asr": "The penalty took about 137 rupees out of the interest. The 50,000 itself was never touched."
+  },
+  "l45_t0": {
+   "score": 0.857,
+   "f0": 108.6,
+   "asr": "And here's what surprised most people."
+  },
+  "l45_t1": {
+   "score": 1.0,
+   "f0": 111.1,
+   "asr": "And here's what surprises most people."
+  },
+  "l45_t2": {
+   "score": 1.0,
+   "f0": 106.4,
+   "asr": "And here's what surprises most people."
+  },
+  "l46_t0": {
+   "score": 1.0,
+   "f0": 104.8,
+   "asr": "Even broken early the FD earned about twice what the savings account did"
+  },
+  "l46_t1": {
+   "score": 1.0,
+   "f0": 113.7,
+   "asr": "Even broken early, the FD earned about twice what the savings account did."
+  },
+  "l46_t2": {
+   "score": 1.0,
+   "f0": 110.3,
+   "asr": "Even broken early, the FD earned about twice what the savings account did."
+  },
+  "l47_t0": {
+   "score": 0.69,
+   "f0": 105.7,
+   "asr": "1411 against 685 because 5.1, 5% is still more than double 2 and a half."
+  },
+  "l47_t1": {
+   "score": 0.96,
+   "f0": 110.6,
+   "asr": "1411 against 685 because 5.15% is still more than double 2.5."
+  },
+  "l47_t2": {
+   "score": 0.667,
+   "f0": 111.9,
+   "asr": "1411 against 680 if 5 because 5.15% is still more than double 2 and a half."
+  },
+  "l48_t0": {
+   "score": 1.0,
+   "f0": 112.1,
+   "asr": "At many banks, an FD can be closed through net banking and the money moves to the linked savings account."
+  },
+  "l49_t0": {
+   "score": 1.0,
+   "f0": 112.7,
+   "asr": "This result changes in a few situations."
+  },
+  "l50_t0": {
+   "score": 0.938,
+   "f0": 113.7,
+   "asr": "If an FD is closed within 7 days, RBI's rule allows no interest at all."
+  },
+  "l51_t0": {
+   "score": 0.842,
+   "f0": 111.9,
+   "asr": "Above 5 lakh rupees, SBI spinelty doubles to 1%."
+  },
+  "l52_t0": {
+   "score": 1.0,
+   "f0": 108.8,
+   "asr": "And if the FD can only be closed at a branch, the money waits for banking hours."
+  },
+  "l53_t0": {
+   "score": 1.0,
+   "f0": 112.4,
+   "asr": "Now rewind, what if that night never came and all three copies finished the year?"
+  },
+  "l54_t0": {
+   "score": 0.75,
+   "f0": 111.6,
+   "asr": "The teen still holds 50,000 at 6.1, 7% inflation, it buys what 40, 7,094 used to"
+  },
+  "l54_t1": {
+   "score": 0.867,
+   "f0": 111.1,
+   "asr": "The tin still holds 50,000. At 6.17% inflation, it buys what? 47,094, use 2."
+  },
+  "l54_t2": {
+   "score": 1.0,
+   "f0": 108.8,
+   "asr": "The tin still holds 50,000 at 6.17% inflation, it buys what $47,094 used to"
+  },
+  "l55_t0": {
+   "score": 0.75,
+   "f0": 109.1,
+   "asr": "The savings account grows to about 51,000, 1660, which about, for about 280 of today's things."
+  },
+  "l55_t1": {
+   "score": 0.727,
+   "f0": 104.3,
+   "asr": "The savings account grows to about 51,000 to your 260 which buys about 48,280i for today's things."
+  },
+  "l55_t2": {
+   "score": 1.0,
+   "f0": 105.3,
+   "asr": "The savings account grows to about 51,260 which buys about 48,280 of today's things."
+  },
+  "l56_t0": {
+   "score": 0.7,
+   "f0": 107.6,
+   "asr": "The FTPD grows to about 5330 which buys about 5230."
+  },
+  "l56_t1": {
+   "score": 0.783,
+   "f0": 107.9,
+   "asr": "The FD grows to about 5th resounds in 330 which buys about 50,230."
+  },
+  "l56_t2": {
+   "score": 1.0,
+   "f0": 112.2,
+   "asr": "The FD grows to about 53,330 which buys about 50,230."
+  },
+  "l57_t0": {
+   "score": 1.0,
+   "f0": 112.1,
+   "asr": "So in this example only the FD stayed slightly ahead of prices."
+  },
+  "l58_t0": {
+   "score": 1.0,
+   "f0": 106.0,
+   "asr": "Against food prices rising at 9%, none of the three kept up."
+  },
+  "l59_t0": {
+   "score": 1.0,
+   "f0": 117.1,
+   "asr": "One last difference is what happens if the bank itself fails."
+  },
+  "l60_t0": {
+   "score": 0.743,
+   "f0": 108.1,
+   "asr": "DI, CGC, I-Compony owned by RBI ensures deposits up to 5 lakh rupees per person in each bank."
+  },
+  "l61_t0": {
+   "score": 1.0,
+   "f0": 112.9,
+   "asr": "That cover includes both the savings account and the FD with their interest."
+  },
+  "l62_t0": {
+   "score": 1.0,
+   "f0": 107.1,
+   "asr": "The tin behind the rice drum has no such cover."
+  },
+  "l63_t0": {
+   "score": 0.821,
+   "f0": 109.1,
+   "asr": "So 150,000 gave three answers. Fastest in the 10 study in savings. Highest in the FD even when broken."
+  },
+  "l63_t1": {
+   "score": 0.872,
+   "f0": 109.1,
+   "asr": "So, 150,000 gave three answers, fastest in the tin, steady in savings, highest in the F.D. even when broken."
+  },
+  "l63_t2": {
+   "score": 0.789,
+   "f0": 114.3,
+   "asr": "So, 150,000 gave three answers, fastest the 10 steady in savings, highest in the FT, even when broken."
+  },
+  "l64_t0": {
+   "score": 0.933,
+   "f0": 115.1,
+   "asr": "Speed, cost and worth pool in different directions and each home trades one for another."
+  },
+  "l65_t0": {
+   "score": 1.0,
+   "f0": 110.6,
+   "asr": "When your family last needed money fast, where was it kept and how long did it take to reach it?"
+  },
+  "l65_t1": {
+   "score": 1.0,
+   "f0": 105.7,
+   "asr": "When your family last needed money fast, where was it kept and how long did it take to reach it?"
+  },
+  "l65_t2": {
+   "score": 1.0,
+   "f0": 111.6,
+   "asr": "When your family last needed money fast, where was it kept and how long did it take to reach it?"
+  },
+  "l66_t0": {
+   "score": 0.833,
+   "f0": 110.1,
+   "asr": "The next video follows RB as December 8th rise into every kind of loan. Subscribe to see it."
+  },
+  "l66_t1": {
+   "score": 0.833,
+   "f0": 106.7,
+   "asr": "The next video follows RB as December 8th rise into every kind of loan. Subscribe to see it."
+  },
+  "l66_t2": {
+   "score": 1.0,
+   "f0": 108.8,
+   "asr": "The next video follows RBI's December rate rise into every kind of loan. Subscribe to see it."
+  }
+ }
+}
