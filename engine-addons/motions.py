@@ -14,7 +14,10 @@ CHECKS = """PRODUCTION CHECKS (from the review of the 23 Dec 2026 videos)
 4. Main object at least 40% of the height; carry floor, wall or scenery down behind the caption so the lower part is not blank.
 5. No scene holds still for more than 2 s, the last scene included. Finish within 0.5 s of the last word (D1 ended with 1.6 s of silence).
 6. Thumbnail: nothing on top of the letters, and 5% clear space around them. W1 had a coin on the question mark.
-7. Use a new example name each time. "Ravi" was in both 23 Dec videos."""
+7. Use a new example name each time. "Ravi" was in both 23 Dec videos.
+8. Charts: keep the names under the bars above the caption box, and never run a guide line through a number. W2 (24 Dec) did both.
+9. A scene shows its object from its first second. W2 had a spoken line over an empty background, before the full-year chart.
+10. When one title fades into the next, clear the old one first, so two texts never sit on top of each other."""
 print(CHECKS)
 import math
 import random
