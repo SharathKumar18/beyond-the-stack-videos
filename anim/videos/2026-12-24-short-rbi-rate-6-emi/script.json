@@ -1,0 +1,82 @@
+{
+ "lines": [
+  {
+   "id": 1,
+   "text": "Same salary. Same flat. But the home loan just got heavier.",
+   "tts": "Same salary. Same flat. But the home loan just got heavier.",
+   "gap_after": 0.3
+  },
+  {
+   "id": 2,
+   "text": "On 4 December, RBI raised its repo rate to 6%.",
+   "tts": "On the fourth of December, R B I raised its repo rate to six percent.",
+   "gap_after": 0.3
+  },
+  {
+   "id": 3,
+   "text": "That is the rate banks pay to borrow from RBI.",
+   "tts": "That is the rate banks pay to borrow from R B I.",
+   "gap_after": 0.3
+  },
+  {
+   "id": 4,
+   "text": "Many home loans follow it, so their rate climbs too.",
+   "tts": "Many home loans follow it, so their rate climbs too.",
+   "gap_after": 0.6
+  },
+  {
+   "id": 5,
+   "text": "Take Kavya, an IT engineer in Hyderabad, with a ₹30 lakh loan.",
+   "tts": "Take Kavya, an I T engineer in Hyderabad, with a thirty lakh rupee loan.",
+   "gap_after": 0.3
+  },
+  {
+   "id": 6,
+   "text": "Her bank can pass on the rise in two ways.",
+   "tts": "Her bank can pass on the rise in two ways.",
+   "gap_after": 0.6
+  },
+  {
+   "id": 7,
+   "text": "Path one. Her EMI goes up by about ₹925 a month.",
+   "tts": "Path one. Her E M I goes up by about nine hundred and twenty five rupees a month.",
+   "gap_after": 0.3
+  },
+  {
+   "id": 8,
+   "text": "Path two. Her EMI stays exactly the same.",
+   "tts": "Path two. Her E M I stays exactly the same.",
+   "gap_after": 0.3
+  },
+  {
+   "id": 9,
+   "text": "But her loan runs about two years longer.",
+   "tts": "But her loan runs about two years longer.",
+   "gap_after": 0.6
+  },
+  {
+   "id": 10,
+   "text": "The quiet path costs more in total, because interest runs longer.",
+   "tts": "The quiet path costs more in total, because interest runs longer.",
+   "gap_after": 0.3
+  },
+  {
+   "id": 11,
+   "text": "RBI's rules say the bank must offer her these choices.",
+   "tts": "R B I's rules say the bank must offer her these choices.",
+   "gap_after": 0.6
+  },
+  {
+   "id": 13,
+   "text": "One rate rise. It lands in the EMI, or in the end date.",
+   "tts": "One rate rise. It lands in the E M I, or in the end date.",
+   "gap_after": 0.3
+  },
+  {
+   "id": 14,
+   "text": "Did your bank change your EMI, or your end date?",
+   "tts": "Did your bank change your E M I, or your end date?",
+   "gap_after": 0.0
+  }
+ ]
+}

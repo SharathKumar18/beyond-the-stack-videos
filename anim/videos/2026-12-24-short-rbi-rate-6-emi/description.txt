@@ -1,0 +1,18 @@
+If RBI's rate goes up, does your EMI change, or your loan's end date?
+
+On 4 December 2026, RBI raised the repo rate from 5.50% to 6.00%. Many floating-rate home loans are linked to it and reset at least once in three months. Fixed-rate loans do not change.
+
+Example (not a real person): a ₹30 lakh, 20-year home loan going from 7.5% to 8%.
+• EMI goes up: about ₹925 more a month (₹24,168 → ₹25,093), about ₹2.2 lakh more interest in total.
+• EMI stays at ₹24,168: about 25 more EMIs (about 2 years), about ₹5.9 lakh more interest in total.
+RBI's rules on floating-rate resets say lenders must offer these options and tell the borrower about any change.
+
+Figures are an illustration that assumes the full rise is passed on. Rates checked 24 Dec 2026. General education, not financial advice.
+
+Sources:
+https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR163843FDA98975D54FE597ED30D1060FD5BF.PDF
+https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0
+https://www.rbi.org.in/Scripts/BS_ViewMasterDirections.aspx?id=10295
+https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQRFIR10012025.pdf
+
+#didyouknow #personalfinance #money #india #reporate #homeloan #emi #rbi
