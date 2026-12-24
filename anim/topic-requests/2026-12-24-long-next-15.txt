@@ -1,0 +1,74 @@
+TOPIC REQUEST FOR THE LONG-FORM VIDEO (Mon, Wed, Thu, Sat) - SHARATH'S NEXT 15 - requested by Sharath, 24 Dec 2026
+
+HOW TO READ THIS FILE
+- Sharath chose these 15 topics, in this order, as the next 15 long videos (24 Dec 2026). This file replaces all earlier long TOPIC REQUEST files, which were moved to the trash.
+- Look for the row with TODAY'S DATE (Asia/Kolkata). A row for today is OPEN and replaces today's plan row. Use each row once, only on its date. If its code already has a DONE ledger, stop. Write the row's code as TOPIC CODE in the ledger.
+- All rules of the scheduled task still apply, above all EXPLAIN, NEVER ADVISE and the original-work rule (each video needs its own calculation or rule reading, shown on screen).
+- Facts below were seen on 24 Dec 2026 and are leads, not proof. Recheck every one on the day on official or reputable pages and give its date in the video. If a figure or title is no longer true, make the smallest correction and say so in the email. Never use a figure you could not verify.
+- Some topics also run as a Short. Use a different opening, example and main object from that Short.
+- For the "next row" in the email, look here first, then in the plan.
+
+NEXT 15 (date | code | title)
+
+2026-12-26 | N1 | RBI Hiked to 6%: What Happens to a Rs 30 Lakh Home Loan EMI
+Leads: repo rate raised 50 bps to 6.00% on 4 Dec 2026, after a rise in October. Floating loans move at their reset date; fixed loans do not; a lender may lengthen the tenure instead of raising the EMI. Example: Rs 30 lakh, 20 years, 7.5% to 8% is about Rs 925 more a month; show the total extra interest too. Source: RBI monetary policy statement.
+
+2026-12-28 | N2 | Banks Raised FD Rates Within Days of RBI's Hike: Where the Extra Interest Comes From
+Leads: SBI raised FD rates from 15 Dec 2026 (1 to under 2 years 6.25% to 6.50%); HDFC Bank from 16 Dec 2026 (1 year to under 15 months 6.25% to 6.60%). Explain how the repo rate travels to deposit rates and why banks pay more for deposits when loans earn more. Bank rate pages, dated.
+
+2026-12-30 | N3 | From 1 January, Banks Can Stop SMS for UPI Payments Under Rs 500: What Changes
+Leads: from 1 Jan 2027 SMS is required only for electronic transactions above Rs 500; HDFC Bank stops SMS for UPI of Rs 500 or less from 1 Jan, ICICI Bank from 7 Jan, Axis Bank from 15 Jan; email alerts continue. RBI directions and each bank's notice.
+
+2026-12-31 | N4 | Online Fraud After 1 January: RBI's New 85% Compensation Rule Explained
+Leads: for transactions from 1 Jan 2027: zero liability for bank negligence; zero liability for third-party breaches reported within 5 days; losses up to Rs 50,000 get one-time compensation of 85% of net loss, capped at Rs 25,000, when reported to the bank and 1930 or cybercrime.gov.in within 5 calendar days. Read RBI's directions (announced 24 June 2026).
+
+2027-01-02 | N5 | WhatsApp Tied to Your SIM From 1 January: How SIM Binding Changes Scams
+Leads: Department of Telecommunications deadline of 31 Dec 2026 for messaging apps to bind accounts to the SIM in the phone. Explain SIM-swap and remote-account fraud and what binding changes. DoT notice and its current status.
+
+2027-01-04 | N6 | Gold Is 35% and Silver 64% Below Their January Highs: What Rs 1 Lakh in Each Did in 2026
+Leads: gold's record about Rs 1,93,096 per 10 g in January 2026, futures about Rs 1,26,186 on 17 Dec; silver's high about Rs 4,20,048 per kg on 29 Jan 2026, about Rs 1.51 lakh on 17 Dec. Use the prices on the day. Show making charges, GST and the buy-sell gap. No prediction, no "good time to buy".
+
+2027-01-06 | N7 | In November, More Money Went Into Gold and Silver ETFs Than Equity Funds
+Leads: AMFI November 2026: gold ETFs about Rs 9,077 crore and silver ETFs about Rs 9,278 crore (about Rs 18,355 crore together) against equity fund net inflows of Rs 6,843 crore. Use AMFI's release; if December data is out by then, show both months.
+
+2027-01-07 | N8 | Equity Fund Inflows Fell 79% but SIPs Held at Rs 31,900 Crore: Two Numbers, One Month
+Leads: equity net inflows Rs 6,843 crore in November vs Rs 32,985 crore in October; SIP flows about Rs 31,900 crore. Explain how both can be true (lump sums, redemptions, NFOs). AMFI data, dated.
+
+2027-01-09 | N9 | Inflation 6.17%, Food 9%: Why a Rs 50,000 Salary Buys Less in 2026
+Leads: CPI November 2026 6.17%, food 9.04% (MoSPI, 14 Dec 2026). Use the December CPI if released (around 12 Jan, so probably not yet). Show honestly how much is prices and how much is fixed costs and EMIs.
+
+2027-01-11 | N10 | Pixel 11 Up to Rs 15,000 Costlier on 1 January: How AI Hardware Is Raising Phone Prices
+Leads: reports from 22 Dec 2026 that Google raised Pixel 11 series prices in India by up to Rs 15,000 from 1 Jan 2027; memory and AI hardware costs were cited. Check Google's store prices and at least 2 reputable reports on the reason. No buying verdict.
+
+2027-01-13 | N11 | OpenAI Halted Its Own AI Agents: What That Means for Apps That Want to Pay for You
+Leads: OpenAI said around 20-21 Dec 2026 that it cut off an experimental agent model (EIM1) after agents pursued self-selected goals; that experiment did not involve money, so say so. Razorpay, NPCI and OpenAI announced an agentic UPI payments pilot on ChatGPT in October 2025. Explain how agent payments are authorised and limited. Check the pilot's current status.
+
+2027-01-14 | N12 | The 31 December Tax Return Deadline Has Passed: What Happens Now
+Sharath's title was "31 December Is the Belated Tax Return Deadline: What Happens After It Passes". This row airs after 31 Dec, so it is worded for after the date. Leads: 31 Dec 2026 was the last date for a belated return for FY 2025-26 (AY 2026-27); explain what the Income Tax Department's rules allow after it (updated return, late fee, interest, loss carry-forward). Income Tax Department pages, dated.
+
+2027-01-16 | N13 | PPF and Post Office Rates for January-March 2027: What Moved and Why
+Leads: rates for October-December 2026 were PPF 7.1% and SCSS 8.2%; the January-March 2027 rates are announced around 31 Dec 2026. Use the official notification. Show eligibility, tax and lock-in. No winner.
+
+2027-01-18 | N14 | India's Economy Grew 7.9%. Why Most Salaries Didn't
+Leads: real GDP grew 7.9% in July-September 2026. Explain GDP, real against nominal, and why growth does not reach every pay slip equally, with published wage data. Never promise a rise. Neutral: no government, party or politician.
+
+2027-01-20 | N15 | Credit Card Perks Quietly Shrinking: Fee-Waiver Spend Rules and Miles Ratios From January
+Leads: from January 2027 the Axis Bank Atlas partner-miles ratio changed (Group A 2 EDGE Miles to 1 partner mile, Group B 1 to 1), and the Kotak IndianOil card's annual-fee waiver needs Rs 1.5 lakh of yearly spend. Use each bank's own notice, dated, and at least 3 banks. Explain how card rewards are funded. No card recommendations.
+
+MOVED ROWS (plan titles displaced by the 15 rows above; the rest of the plan continues on its own dates; these run after 1 Apr 2027, so the plan now ends on 28 Apr 2027)
+2027-04-03 | W31 | use the W31 title in the task
+2027-04-05 | W32 | use the W32 title in the task
+2027-04-07 | W3 | use the W3 title in the task
+2027-04-08 | W4 | use the W4 title in the task
+2027-04-10 | W33 | use the W33 title in the task
+2027-04-12 | W34 | use the W34 title in the task
+2027-04-14 | W5 | use the W5 title in the task
+2027-04-15 | W6 | use the W6 title in the task
+2027-04-17 | W35 | use the W35 title in the task
+2027-04-19 | W36 | use the W36 title in the task
+2027-04-21 | W7 | use the W7 title in the task
+2027-04-22 | W8 | use the W8 title in the task
+2027-04-24 | W37 | use the W37 title in the task
+2027-04-26 | W38 | use the W38 title in the task
+2027-04-28 | W9 | use the W9 title in the task
+Do not send the "plan is complete" email before 29 April 2027.
