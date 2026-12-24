@@ -9,13 +9,13 @@
   {
    "id": 2,
    "text": "On 4 December, RBI raised its repo rate to 6%.",
-   "tts": "On the fourth of December, R B I raised its repo rate to six percent.",
+   "tts": "On the fourth of December, Aar Bee Eye raised its repo rate to six percent.",
    "gap_after": 0.3
   },
   {
    "id": 3,
-   "text": "That is the rate banks pay to borrow from RBI.",
-   "tts": "That is the rate banks pay to borrow from R B I.",
+   "text": "That is the rate that banks pay to borrow from RBI.",
+   "tts": "That is the rate that banks pay to borrow from Aar Bee Eye.",
    "gap_after": 0.3
   },
   {
@@ -38,14 +38,14 @@
   },
   {
    "id": 7,
-   "text": "Path one. Her EMI goes up by about ₹925 a month.",
-   "tts": "Path one. Her E M I goes up by about nine hundred and twenty five rupees a month.",
+   "text": "Path one. The EMI goes up by about ₹925 a month.",
+   "tts": "Path one. The Ee Em Eye goes up, by about nine hundred and twenty five rupees a month.",
    "gap_after": 0.3
   },
   {
    "id": 8,
    "text": "Path two. Her EMI stays exactly the same.",
-   "tts": "Path two. Her E M I stays exactly the same.",
+   "tts": "Path two. Her Ee Em Eye stays exactly the same.",
    "gap_after": 0.3
   },
   {
@@ -63,19 +63,19 @@
   {
    "id": 11,
    "text": "RBI's rules say the bank must offer her these choices.",
-   "tts": "R B I's rules say the bank must offer her these choices.",
+   "tts": "Aar Bee Eye's rules say the bank must offer her these choices.",
    "gap_after": 0.6
   },
   {
    "id": 13,
    "text": "One rate rise. It lands in the EMI, or in the end date.",
-   "tts": "One rate rise. It lands in the E M I, or in the end date.",
+   "tts": "One rate rise. It lands in the Ee Em Eye, or in the end date.",
    "gap_after": 0.3
   },
   {
    "id": 14,
    "text": "Did your bank change your EMI, or your end date?",
-   "tts": "Did your bank change your E M I, or your end date?",
+   "tts": "Did your bank change your Ee Em Eye, or your end date?",
    "gap_after": 0.0
   }
  ]

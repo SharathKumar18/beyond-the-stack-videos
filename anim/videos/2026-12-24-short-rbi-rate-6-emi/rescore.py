@@ -8,7 +8,7 @@ def norm(s):
     s = re.sub(r'\b4th\b', 'fourth', s)
     s = re.sub(r'\b(\d+)\b', lambda m: NUM.get(m.group(1), m.group(1)), s)
     s = re.sub(r"[^a-z' ]", ' ', s.replace('-', ' ')).replace("'s", 's')
-    s = re.sub(r'\b(r\s*b\s*i|rbi)s?\b', 'rbi', s); s = re.sub(r'\b(e\s*m\s*i|emi)\b', 'emi', s); s = re.sub(r'\b(i\s*t)\b', 'it', s)
+    s = re.sub(r'\baar bee eyes?\b', 'rbi', s); s = re.sub(r'\bee em eye\b', 'emi', s); s = re.sub(r'\b(r\s*b\s*i|rbi)s?\b', 'rbi', s); s = re.sub(r'\b(e\s*m\s*i|emi)\b', 'emi', s); s = re.sub(r'\b(i\s*t)\b', 'it', s)
     s = s.replace('rupees', 'rupee').replace('hundred and', 'hundred').replace('the fourth', 'fourth')
     s = s.replace('path to ', 'path two ')
     return re.sub(r'\s+', ' ', s).strip()
