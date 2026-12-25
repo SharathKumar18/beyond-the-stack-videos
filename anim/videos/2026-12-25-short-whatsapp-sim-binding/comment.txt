@@ -1,0 +1,6 @@
+Sources (checked 25 Dec 2026):
+DoT directions, PIB 1 Dec 2025: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2197146
+New accounts from 1 Jan 2027, staged checks for existing ones (PTI via Business Standard, 13 Dec 2026): https://www.business-standard.com/amp/india-news/whatsapp-telegram-to-enforce-sim-binding-for-new-accounts-from-jan-1-dot-126121200831_1.html
+DoT eases rule for users registered by 31 Dec (ThePrint, 11 Dec 2026): https://theprint.in/tech/dot-eases-sim-binding-rule-messaging-app-users-registered-by-31-dec-can-continue-without-sim-in-phone/3123566/
+The rule's timeline (Business Today, 16 Dec 2026): https://www.businesstoday.in/technology/photo/new-whatsapp-accounts-need-the-sim-in-the-phone-from-january-1-2027-the-rules-13-month-journey-573767-2026-12-16
+DoT compliance tests (Communications Today, 4 Dec 2026): https://www.communicationstoday.co.in/dot-puts-messaging-apps-sim-binding-readiness-to-the-test-before-deadline/

@@ -1,0 +1,22 @@
+import sys, os
+sys.argv = ['x', 'none']
+exec(open(os.path.expanduser('~/work/short/film.py')).read().split("if __name__ == '__main__':")[0])
+surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(surf)
+draw_background(c, W, H, BG)
+over = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(over)
+# layout: split - tilted phone on the left with the tray out, SIM flying to the right, text column right/top
+c.save(); c.translate(330, 1050); c.rotate(-.12)
+scr = phone(c, 0, 0, 1.2, tray=1.0, glow=GRN)
+chat_header(c, d, scr, 1.2, "", GRN); bubbles(c, scr, 1.2, 0, 4.0)
+c.restore()
+speed_lines(c, 820, 1250, -.5, 5, 120, INK, .8, .2)
+sim(c, 830, 1260, 1.3, rot=.5)
+burst(c, 830, 1260, 230, GOLD, 14, .25)
+sim(c, 830, 1260, 1.3, rot=.5)
+box(c, 0, 110, W, 400, OUT, 0, outline=None)
+text(d, "SIM OUT.", 540, 220, 150, (1, 1, 1))
+text(d, "STILL ON?", 540, 390, 150, GOLD)
+pill(c, d, "NEW RULE · 1 JAN", 760, 1560, 70, OUT, GRN)
+buf = np.frombuffer(surf.get_data(), dtype=np.uint8).reshape(H, W, 4)[:, :, [2, 1, 0]].copy()
+img = Image.alpha_composite(Image.fromarray(buf).convert("RGBA"), over).convert("RGB")
+img.save(os.path.expanduser('~/work/short/thumbnail.png')); print('thumb ok')

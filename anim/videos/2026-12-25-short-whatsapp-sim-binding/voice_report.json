@@ -1,0 +1,340 @@
+{
+ "1": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l01_t0.wav",
+    "text": " The sim tray slides out and what's app keeps working.",
+    "ratio": 0.8,
+    "pitch": 106.7,
+    "ratio2": 1.0
+   },
+   {
+    "file": "/root/work/short/voice/l01_t1.wav",
+    "text": " The sim tray slides out and what's app keeps working.",
+    "ratio": 0.8,
+    "pitch": 106.7,
+    "ratio2": 1.0
+   },
+   {
+    "file": "/root/work/short/voice/l01_t2.wav",
+    "text": " The sim tray slides out and what's app keeps working.",
+    "ratio": 0.8,
+    "pitch": 107.1,
+    "ratio2": 1.0
+   }
+  ],
+  "chosen": "/root/work/short/voice/l01_t2.wav"
+ },
+ "2": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l02_t0.wav",
+    "text": " from the first of January new accounts in India lose that trick.",
+    "ratio": 1.0,
+    "pitch": 112.1,
+    "ratio2": 1.0
+   },
+   {
+    "file": "/root/work/short/voice/l02_t1.wav",
+    "text": " from the first of January new accounts in India lose that trick.",
+    "ratio": 1.0,
+    "pitch": 108.4,
+    "ratio2": 1.0
+   },
+   {
+    "file": "/root/work/short/voice/l02_t2.wav",
+    "text": " From the 1st of January, new accounts in India lose that trick.",
+    "ratio": 0.917,
+    "pitch": 113.2,
+    "ratio2": 0.87
+   }
+  ],
+  "chosen": "/root/work/short/voice/l02_t0.wav"
+ },
+ "3": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l03_t0.wav",
+    "text": " The app must find its own sim inside the phone.",
+    "ratio": 1.0,
+    "pitch": 110.1,
+    "ratio2": 1.0
+   },
+   {
+    "file": "/root/work/short/voice/l03_t1.wav",
+    "text": " The app must find its own sim inside the phone.",
+    "ratio": 1.0,
+    "pitch": 110.3,
+    "ratio2": 1.0
+   },
+   {
+    "file": "/root/work/short/voice/l03_t2.wav",
+    "text": " App must find its own sim inside the phone.",
+    "ratio": 0.947,
+    "pitch": 111.9,
+    "ratio2": 0.947
+   }
+  ],
+  "chosen": "/root/work/short/voice/l03_t1.wav"
+ },
+ "4": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l04_t0.wav",
+    "text": " Why? A number with no sim behind it works like a mask.",
+    "ratio": 1.0,
+    "pitch": 105.7,
+    "ratio2": 1.0
+   },
+   {
+    "file": "/root/work/short/voice/l04_t1.wav",
+    "text": " Why a number with no sim behind it works like a mask?",
+    "ratio": 1.0,
+    "pitch": 114.0,
+    "ratio2": 1.0
+   },
+   {
+    "file": "/root/work/short/voice/l04_t2.wav",
+    "text": " Why? A number with no seam behind it works like a mask.",
+    "ratio": 0.917,
+    "pitch": 112.4,
+    "ratio2": 0.917
+   }
+  ],
+  "chosen": "/root/work/short/voice/l04_t0.wav"
+ },
+ "5": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l05_t0.wav",
+    "text": " Someone signs up with an Indian sim, then pulls it out.",
+    "ratio": 1.0,
+    "pitch": 110.6,
+    "ratio2": 1.0
+   },
+   {
+    "file": "/root/work/short/voice/l05_t1.wav",
+    "text": " Someone signs up with an Indian sim, then pulls it out.",
+    "ratio": 1.0,
+    "pitch": 117.1,
+    "ratio2": 1.0
+   },
+   {
+    "file": "/root/work/short/voice/l05_t2.wav",
+    "text": " Someone signs up with an Indian sim, then pulls it out.",
+    "ratio": 1.0,
+    "pitch": 104.3,
+    "ratio2": 1.0
+   }
+  ],
+  "chosen": "/root/work/short/voice/l05_t1.wav"
+ },
+ "6": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l06_t0.wav",
+    "text": " The account keeps working from another city or another country.",
+    "ratio": 1.0,
+    "pitch": 103.9,
+    "ratio2": 1.0
+   },
+   {
+    "file": "/root/work/short/voice/l06_t1.wav",
+    "text": " The account keeps working from another city or another country.",
+    "ratio": 1.0,
+    "pitch": 106.2,
+    "ratio2": 1.0
+   },
+   {
+    "file": "/root/work/short/voice/l06_t2.wav",
+    "text": " The account keeps working from another city or another country.",
+    "ratio": 1.0,
+    "pitch": 106.7,
+    "ratio2": 1.0
+   }
+  ],
+  "chosen": "/root/work/short/voice/l06_t2.wav"
+ },
+ "7": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l07_t0.wav",
+    "text": " To the person they call, it still looks Indian police, bank delivery.",
+    "ratio": 1.0,
+    "pitch": 106.2,
+    "ratio2": 1.0
+   },
+   {
+    "file": "/root/work/short/voice/l07_t1.wav",
+    "text": " to the person they call it still looks Indian police bank delivery.",
+    "ratio": 1.0,
+    "pitch": 108.6,
+    "ratio2": 1.0
+   },
+   {
+    "file": "/root/work/short/voice/l07_t2.wav",
+    "text": " To the person they call, it still looks Indian, police bank deliver.",
+    "ratio": 0.917,
+    "pitch": 114.8,
+    "ratio2": 0.917
+   }
+  ],
+  "chosen": "/root/work/short/voice/l07_t1.wav"
+ },
+ "8": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l08_t0.wav",
+    "text": " banking and upi apps already check for their sim",
+    "ratio": 1.0,
+    "pitch": 106.2,
+    "ratio2": 1.0
+   },
+   {
+    "file": "/root/work/short/voice/l08_t1.wav",
+    "text": " banking and UPI apps already check for their sim.",
+    "ratio": 1.0,
+    "pitch": 106.0,
+    "ratio2": 1.0
+   },
+   {
+    "file": "/root/work/short/voice/l08_t2.wav",
+    "text": " banking and UPI apps already check for their sim.",
+    "ratio": 1.0,
+    "pitch": 109.1,
+    "ratio2": 1.0
+   }
+  ],
+  "chosen": "/root/work/short/voice/l08_t2.wav"
+ },
+ "9": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l09_t0.wav",
+    "text": " chat apps checked only once at signup.",
+    "ratio": 0.8,
+    "pitch": 111.4,
+    "ratio2": 1.0
+   },
+   {
+    "file": "/root/work/short/voice/l09_t1.wav",
+    "text": " chat apps checked only once at signup.",
+    "ratio": 0.8,
+    "pitch": 110.1,
+    "ratio2": 1.0
+   },
+   {
+    "file": "/root/work/short/voice/l09_t2.wav",
+    "text": " chat apps checked only once at signup.",
+    "ratio": 0.8,
+    "pitch": 109.8,
+    "ratio2": 1.0
+   }
+  ],
+  "chosen": "/root/work/short/voice/l09_t0.wav"
+ },
+ "10": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l10_t0.wav",
+    "text": " For 2024, the government put cyber fraud losses at nearly 23,000 crore rupees.",
+    "ratio": 1.0,
+    "pitch": 114.3,
+    "ratio2": 1.0
+   },
+   {
+    "file": "/root/work/short/voice/l10_t1.wav",
+    "text": " For 2024, the government put cyber fraud losses at nearly 20,000 crore rupees.",
+    "ratio": 0.903,
+    "pitch": 111.6,
+    "ratio2": 0.903
+   },
+   {
+    "file": "/root/work/short/voice/l10_t2.wav",
+    "text": " For 2024, the government put cyber fraud losses at nearly 23,000 crore rupees.",
+    "ratio": 1.0,
+    "pitch": 111.1,
+    "ratio2": 1.0
+   }
+  ],
+  "chosen": "/root/work/short/voice/l10_t0.wav"
+ },
+ "11": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l11_t0.wav",
+    "text": " Older accounts get checked in stages with app prompts first.",
+    "ratio": 1.0,
+    "pitch": 109.8,
+    "ratio2": 1.0
+   },
+   {
+    "file": "/root/work/short/voice/l11_t1.wav",
+    "text": " Older accounts get checked in stages with app prompts first",
+    "ratio": 1.0,
+    "pitch": 112.7,
+    "ratio2": 1.0
+   },
+   {
+    "file": "/root/work/short/voice/l11_t2.wav",
+    "text": " Older accounts get checked in stages with app prompts first.",
+    "ratio": 1.0,
+    "pitch": 109.6,
+    "ratio2": 1.0
+   }
+  ],
+  "chosen": "/root/work/short/voice/l11_t1.wav"
+ },
+ "12": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l12_t0.wav",
+    "text": " The same inside is what ties are chat number to a real person.",
+    "ratio": 0.846,
+    "pitch": 111.6,
+    "ratio2": 0.846
+   },
+   {
+    "file": "/root/work/short/voice/l12_t1.wav",
+    "text": " The sim inside is what ties a chat number to a real person.",
+    "ratio": 1.0,
+    "pitch": 105.3,
+    "ratio2": 1.0
+   },
+   {
+    "file": "/root/work/short/voice/l12_t2.wav",
+    "text": " The sim inside is what ties a chat number to a real person.",
+    "ratio": 1.0,
+    "pitch": 105.3,
+    "ratio2": 1.0
+   }
+  ],
+  "chosen": "/root/work/short/voice/l12_t1.wav"
+ },
+ "13": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l13_t0.wav",
+    "text": " Do you use WhatsApp on the same phone as its Simna?",
+    "ratio": 0.909,
+    "pitch": 114.8,
+    "ratio2": 0.909
+   },
+   {
+    "file": "/root/work/short/voice/l13_t1.wav",
+    "text": " to use WhatsApp on the same phone as its sim.",
+    "ratio": 0.857,
+    "pitch": 108.6,
+    "ratio2": 0.857
+   },
+   {
+    "file": "/root/work/short/voice/l13_t2.wav",
+    "text": " Do you use WhatsApp on the same phone as its sim?",
+    "ratio": 1.0,
+    "pitch": 106.7,
+    "ratio2": 1.0
+   }
+  ],
+  "chosen": "/root/work/short/voice/l13_t2.wav"
+ }
+}

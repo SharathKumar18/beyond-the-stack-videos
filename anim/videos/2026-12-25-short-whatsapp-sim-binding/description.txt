@@ -1,0 +1,16 @@
+Why would a chat app need the SIM to sit inside the phone?
+
+From 1 January 2027, the Department of Telecommunications (DoT) requires WhatsApp, Telegram, Signal and other messaging apps in India to create NEW accounts only with SIM binding: the SIM of the registered number must be in the phone. Accounts that existed on 31 December 2026 are checked in stages: in-app prompts first, then limits, and a logout only after adequate opportunity (DoT, 12-13 Dec 2026).
+
+Why: an account that keeps working after its SIM is removed lets the number be used from another city or another country, while it still looks Indian to the person receiving the call. DoT linked this to cyber fraud such as impersonation and "digital arrest" calls, and the government put cyber fraud losses in 2024 above ₹22,800 crore. Banking and UPI apps already check for their SIM.
+
+General education, not financial or legal advice. Rules as reported on 12-16 Dec 2026; DoT may update the staged process. 1930 is the national cyber fraud helpline.
+
+Sources:
+https://www.pib.gov.in/PressReleasePage.aspx?PRID=2197146
+https://www.business-standard.com/amp/india-news/whatsapp-telegram-to-enforce-sim-binding-for-new-accounts-from-jan-1-dot-126121200831_1.html
+https://theprint.in/tech/dot-eases-sim-binding-rule-messaging-app-users-registered-by-31-dec-can-continue-without-sim-in-phone/3123566/
+https://www.businesstoday.in/technology/photo/new-whatsapp-accounts-need-the-sim-in-the-phone-from-january-1-2027-the-rules-13-month-journey-573767-2026-12-16
+https://www.communicationstoday.co.in/dot-puts-messaging-apps-sim-binding-readiness-to-the-test-before-deadline/
+
+#didyouknow #personalfinance #money #india #simbinding #whatsapp #cyberfraud #digitalsafety

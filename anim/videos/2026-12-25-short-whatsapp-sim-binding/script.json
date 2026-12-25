@@ -1,0 +1,82 @@
+{
+ "lines": [
+  {
+   "id": 1,
+   "text": "The SIM tray slides out. And WhatsApp keeps working.",
+   "tts": "The SIM tray slides out. And WhatsApp keeps working.",
+   "gap_after": 0.3
+  },
+  {
+   "id": 2,
+   "text": "From 1 January, new accounts in India lose that trick.",
+   "tts": "From the first of January, new accounts in India lose that trick.",
+   "gap_after": 0.3
+  },
+  {
+   "id": 3,
+   "text": "The app must find its own SIM inside the phone.",
+   "tts": "The app must find its own SIM inside the phone.",
+   "gap_after": 0.6
+  },
+  {
+   "id": 4,
+   "text": "Why? A number with no SIM behind it works like a mask.",
+   "tts": "Why? A number with no SIM behind it works like a mask.",
+   "gap_after": 0.3
+  },
+  {
+   "id": 5,
+   "text": "Someone signs up with an Indian SIM, then pulls it out.",
+   "tts": "Someone signs up with an Indian SIM, then pulls it out.",
+   "gap_after": 0.3
+  },
+  {
+   "id": 6,
+   "text": "The account keeps working, from another city, or another country.",
+   "tts": "The account keeps working, from another city, or another country.",
+   "gap_after": 0.3
+  },
+  {
+   "id": 7,
+   "text": "To the person they call, it still looks Indian. Police. Bank. Delivery.",
+   "tts": "To the person they call, it still looks Indian. Police. Bank. Delivery.",
+   "gap_after": 0.6
+  },
+  {
+   "id": 8,
+   "text": "Banking and UPI apps already check for their SIM.",
+   "tts": "Banking and U P I apps already check for their SIM.",
+   "gap_after": 0.3
+  },
+  {
+   "id": 9,
+   "text": "Chat apps checked only once, at sign-up.",
+   "tts": "Chat apps checked only once, at sign-up.",
+   "gap_after": 0.3
+  },
+  {
+   "id": 10,
+   "text": "For 2024, the government put cyber fraud losses at nearly \u20b923,000 crore.",
+   "tts": "For twenty twenty-four, the government put cyber fraud losses at nearly twenty-three thousand crore rupees.",
+   "gap_after": 0.6
+  },
+  {
+   "id": 11,
+   "text": "Older accounts get checked in stages, with app prompts first.",
+   "tts": "Older accounts get checked in stages, with app prompts first.",
+   "gap_after": 0.6
+  },
+  {
+   "id": 12,
+   "text": "The SIM inside is what ties a chat number to a real person.",
+   "tts": "The SIM inside is what ties a chat number to a real person.",
+   "gap_after": 0.3
+  },
+  {
+   "id": 13,
+   "text": "Do you use WhatsApp on the same phone as its SIM?",
+   "tts": "Do you use WhatsApp on the same phone as its SIM?",
+   "gap_after": 0.0
+  }
+ ]
+}
