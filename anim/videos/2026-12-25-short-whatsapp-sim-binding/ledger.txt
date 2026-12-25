@@ -1,0 +1,68 @@
+SHORT-010 - DONE
+
+Date: 2026-12-25
+TOPIC CODE: H1 (TOPIC REQUEST - SHORT - Hot topics batch 2, row 2026-12-25; today's calendar code P1 is a dropped psychology code)
+TITLE: From 1 January, New WhatsApp Accounts Need the SIM Inside. Why? #Shorts
+ORIGINAL TITLE: From 1 January, WhatsApp Needs the SIM in Your Phone. Here's Why (narrowed: DoT's 10-12 Dec 2026 decision keeps 1 Jan 2027 for NEW accounts only; existing accounts are bound in stages)
+HOT OR CALENDAR: hot topic
+STYLE: Iron Pillar style
+MYSTERY QUESTION: Why would a chat app need the SIM to sit physically inside the phone?
+ANSWER STARTS AT: 7.9 s (line 3, "The app must find its own SIM inside the phone."; the why starts at 11.5 s)
+FORMAT: Phone replay (the chat app as it happens: tray out, chat still on; new account scanned for its SIM; the masked number calling)
+OPENING LINE: The SIM tray slides out. And WhatsApp keeps working.
+CLOSING LINE: The SIM inside is what ties a chat number to a real person. / Q: Do you use WhatsApp on the same phone as its SIM?
+MAIN OBJECT: one phone with a SIM tray (chat app screen), followed through every scene
+LEAD VISUAL: the SIM tray popping out and the SIM card flying away while chat bubbles keep popping, hook "SIM OUT. STILL CHATTING?"
+MOTIONS: bucket - world_route (Mumbai to Dubai, the account riding along as a small phone), phone_trap (receiver's phone, PAY, notes flying), torn_pocket (coins leaking under the unlocked chat tile); new - sim_tray_eject_fly, calendar_tear_off (1 JAN page), xray_sim_scan (beam searching the phone body, NO SIM burst), sim_slide_in_check, thread_snip_mask_drop (scissors cut SIM-to-number thread, mask falls on the number), hand_pull_sim_bin, caller_costume_cycle (police cap / bank / parcel on the same +91 number), sim_key_padlock (SIM keys lock the BANK and UPI tiles), money_sack_drain_counter (sack deflates, notes stream out, counter rolls), staged_gate_conveyor (old account passes ADD YOUR SIM / SOME LIMITS / LOGGED OUT gates one at a time), sim_thread_to_person (x-ray SIM inside, gold thread to a real person, mask falls off the number)
+LOOK: hand_drawn_comic_motion|dark_blueprint|phone|3
+ORIGINAL INSIGHT: rule-text detail across DoT/PIB and 4 dated reports: from 1 Jan 2027 only NEW accounts must be SIM-bound; accounts existing on 31 Dec 2026 get graded checks (prompts, then limits, logout only after adequate opportunity, no end date); banking and UPI apps already bind to the SIM, while chat apps verified the number once at sign-up
+KEY FINDING: The rule targets accounts that outlive their SIM: once the SIM is out, nothing ties the number on screen to a phone in a real person's hand, so the account can call from another city or country and still look Indian.
+SELF-REVIEW (script and finished video): 1 NO (SIM tray, chat app, staged checks only fit this title) | 2 YES (hand-drawn comic phone on dark blueprint vs the light-blueprint train race, paper-cut note pile and magazine CTC Shorts; new opening, structure and drawings) | 3 From 1 Jan only new accounts must have the SIM inside; old ones get staged prompts, and banking/UPI apps already work this way | 4 YES (SIM flying out of a phone that keeps chatting, under "SIM OUT. STILL CHATTING?") | 5 NO | 6 YES (14 animations; numbers only on the calendar page and the loss counter; people in 2 scenes) | 7 YES (one mystery, answer starts 7.9 s, total 52.2 s)
+SCENES WITH A PERSON: scene 5 (the person receiving the call, because the line is about who sees the Indian number) and scene 9 (the real person the SIM ties the number to); scene 4 shows only a hand pulling the SIM
+PLAYLIST: Personal finance (PLc0EICOjlQNE) - added
+youtube_video_id: GCYzXG3kSCo
+youtube_video_url: https://www.youtube.com/watch?v=GCYzXG3kSCo
+AUDIO LANGUAGE: en (defaultAudioLanguage and defaultLanguage already "en" after processing; checked, no change needed)
+SOURCES COMMENT: posted (Ugz3KaeoTsiUXJjsCsJ4AaABAg); pin link https://www.youtube.com/watch?v=GCYzXG3kSCo&lc=Ugz3KaeoTsiUXJjsCsJ4AaABAg (API has no pin action)
+instagram_media_id: 17926635105534374
+facebook_post_id: 1492644480599559_122114970465569324 (video 1948158496625147)
+HOSTING: GitHub (push to main OK)
+VIDEO URL: https://raw.githubusercontent.com/SharathKumar18/beyond-the-stack-videos/main/videos/2026-12-25-short-whatsapp-sim-binding.mp4
+UPLOAD QUALITY: 1080x1920, 30 fps, 52.2 s, 9.4 MB, libx264 slow / tune animation / CRF 18 / high, AAC-LC 256k 48 kHz stereo, faststart
+VISUALS: 9 scenes, Python engine/ (PyCairo) with looks.py + motions.py; 0 card/table scenes, 0 chart scenes; QA: first/mid/end PNG of every scene over 4 rounds (fixed: line-timing bug, calendar falling onto captions, mask under number text, clipped caller number, labels in the right-hand 12%, header text overflow, empty first frame, burst over a face)
+PALETTE: Hand-drawn comic on dark blueprint; green chat / blue SIM / gold accents / red warnings, thick dark outlines and POW bursts
+VOICE: clone - full ZipVoice model (sherpa-onnx 1.12.30, text_encoder/fm_decoder int8 variants of the full model, because fp32 took ~5 min per take here), 16 steps, guidance 1.0, speed 1.0, enhanced prompt; 3 takes per line, whisper base.en word check, highest-pitch correct take (line 4 take 0 chosen by hand: the livelier take read as a question); re-voiced 4 (reworded), 7 ("Courier" heard as "career" -> "Delivery"), 9 ("were the gap" -> "checked only once, at sign-up"), 10 ("twenty-two thousand eight hundred" garbled in 6 takes -> "nearly twenty-three thousand"; on screen ₹22,800+ crore); RMS 0.13, 0.30/0.60 s gaps; mastering chain as specified; narration -13.0 LUFS, final mix -13.0 LUFS
+SFX: 5 synthetic at 0.12 (tray clunk, SIM whoosh, unlock ding, scissors clunk, map whoosh), then final level again
+THUMBNAIL: uploaded (Windsor update_video_thumbnail); https://raw.githubusercontent.com/SharathKumar18/beyond-the-stack-videos/main/videos/2026-12-25-short-whatsapp-sim-binding-thumb.png
+THUMBNAIL LAYOUT: split - black headline band on top, tilted phone on the left with its tray out, SIM flying right inside a gold burst, green "NEW RULE · 1 JAN" pill lower right
+THUMBNAIL_TEXT: SIM OUT. / STILL ON? / NEW RULE · 1 JAN
+PERFORMANCE SNAPSHOT (25 Dec): last 5 uploads by view count: RBI rate 6% Short (T1, hot) 35 | Emergency Money long (W2) 11 | ₹30,000 budget long (W1) 14 | Salary gone by the 10th Short (D1, calendar) 14 | ₹40 LPA Short (pre-plan) 43. Iron Pillar benchmark (b4_qg5UhHBc): 1,263 views, 56.9% average watched. This is the first Iron Pillar style Short, so there is nothing to compare yet; Analytics has no rows yet for 23-24 Dec uploads (lag).
+LENGTH NOTE: 52.2 s (2 s over the 50 s target, under the 55 s cap)
+steps_completed: topic requests read, ledgers read, MY NOTE/MY VOICE check (none), double-post guard, analytics, research, title correction, script, advice check, voice (clone), word check, SFX, visuals, QA x4, self-review x2, GitHub hosting, YouTube (Windsor), thumbnail, Instagram, Facebook, playlist, sources comment, audio language check, GitHub commit of script/working/scenes, ledger, email
+steps_skipped: pinning the comment (API limitation)
+
+SCRIPT
+1. The SIM tray slides out. And WhatsApp keeps working.
+2. From 1 January, new accounts in India lose that trick.
+3. The app must find its own SIM inside the phone.
+4. Why? A number with no SIM behind it works like a mask.
+5. Someone signs up with an Indian SIM, then pulls it out.
+6. The account keeps working, from another city, or another country.
+7. To the person they call, it still looks Indian. Police. Bank. Delivery.
+8. Banking and UPI apps already check for their SIM.
+9. Chat apps checked only once, at sign-up.
+10. For 2024, the government put cyber fraud losses at nearly ₹23,000 crore.
+11. Older accounts get checked in stages, with app prompts first.
+12. The SIM inside is what ties a chat number to a real person.
+13. Do you use WhatsApp on the same phone as its SIM?
+
+WORKING: anim/videos/2026-12-25-short-whatsapp-sim-binding/working.md in the repo
+
+Sources:
+https://www.pib.gov.in/PressReleasePage.aspx?PRID=2197146
+https://www.business-standard.com/amp/india-news/whatsapp-telegram-to-enforce-sim-binding-for-new-accounts-from-jan-1-dot-126121200831_1.html
+https://theprint.in/tech/dot-eases-sim-binding-rule-messaging-app-users-registered-by-31-dec-can-continue-without-sim-in-phone/3123566/
+https://www.businesstoday.in/technology/photo/new-whatsapp-accounts-need-the-sim-in-the-phone-from-january-1-2027-the-rules-13-month-journey-573767-2026-12-16
+https://www.communicationstoday.co.in/dot-puts-messaging-apps-sim-binding-readiness-to-the-test-before-deadline/
+
+NEXT: T2 - Gold and Silver Prices Are Falling. What Happened? (26 Dec 2026, dated trending rows)
