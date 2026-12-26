@@ -1,0 +1,48 @@
+{
+ "emi_7_5": 24167.8,
+ "emi_8": 25093.2,
+ "emi_rise": 925.41,
+ "interest_7_5": 2800270.99,
+ "interest_loud": 3022368.5,
+ "extra_loud": 222097.5,
+ "months_silent": 264.52,
+ "extra_months": 24.52,
+ "interest_silent": 3392935.34,
+ "extra_silent": 592664.34,
+ "first_interest_8": 20000.0,
+ "first_principal_silent": 4167.8,
+ "first_principal_loud": 5093.2,
+ "first_principal_7_5": 5417.8,
+ "break_rate": 9.67,
+ "months_silent_8.5": 299.53,
+ "emi_8.5": 26034.7,
+ "months_silent_9.0": 357.8,
+ "emi_9.0": 26991.78,
+ "months_silent_9.5": 514.59,
+ "emi_9.5": 27963.94,
+ "bal_after_5y": 2607062.95,
+ "mid_emi_8": 24914.45,
+ "mid_emi_rise": 746.66,
+ "mid_months_silent": 191.13,
+ "mid_extra_months": 11.13,
+ "mid_extra_loud": 134398.02,
+ "mid_extra_silent": 268933.41,
+ "benchmarks": {
+  "SBI EBLR": [
+   8.15,
+   8.65
+  ],
+  "Bank of Baroda RLLR": [
+   8.15,
+   8.65
+  ],
+  "ICICI Bank I-EBLR": [
+   8.65,
+   9.15
+  ],
+  "Union Bank EBLR": [
+   8.25,
+   8.75
+  ]
+ }
+}

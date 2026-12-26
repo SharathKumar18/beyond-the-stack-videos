@@ -1,0 +1,156 @@
+0 0 True [] True 0.000 107 | Nothing changed at home, same job, same flat, same loan.
+0 1 True [] True 0.000 111 | Nothing changed at home. Same job, same flat, same loan.
+0 2 True [] True 0.000 106 | Nothing changed at home, same job, same flat, same loan.
+1 0 True [] True 0.000 105 | But one decision in Mumbai just made that loan more expensive.
+1 1 True [] True 0.000 105 | But one decision in Mumbai just made that loan more expensive.
+1 2 True [] True 0.000 110 | But one decision in Mumbai just made that loan more expensive.
+2 0 True [] True 0.056 107 | And if your bank does it the quiet way, your EMI won't move at all.
+2 1 True [] True 0.000 110 | And if your bank does it the quiet way, your EMI won't move at all.
+2 2 False ['emi'] False 0.000 104 | And if your bank does it the quiet way, your EEMI won't move at all.
+2 3 False [] True 0.074 110 | And if you bank does it the quiet way your EMI won't move at all.
+2 4 False [] True 0.070 113 | And if your bank does it the quiet way your EMI won't move at all.
+2 5 False [] True 0.091 110 | And if your bank does it the quiet way your EMI won't move at all.
+3 0 False ['fourth', 'repo', 'rate', 'six', 'percent'] True 0.023 113 | On 4th of December RBI raised its reporett to 6%
+3 1 False ['fourth', 'six', 'percent'] True 0.028 110 | On the 4th of December RBI raised its repo rate to 6%.
+3 2 False ['fourth', 'repo', 'rate', 'six', 'percent'] True 0.250 109 | On 4th of December, RBI raised its repurate to 6%.
+3 3 False ['fourth', 'six', 'percent'] True 0.000 112 | On the 4th of December RBI raised its repo rate to 6%.
+3 4 False ['fourth', 'six', 'percent'] True 0.006 106 | On the 4th of December RBI, raised its repo rate to 6%.
+3 5 False ['fourth', 'repo', 'rate', 'six', 'percent'] True 0.102 107 | On 4th of December, RBI raised its repurrate to 6%.
+4 0 False ['banks'] True 0.000 111 | That's the rate bank's pay when they borrow from RBI.
+4 1 False ['banks'] True 0.000 108 | That's the rate bank's pay when they borrow from RBI.
+4 2 False ['banks'] True 0.021 106 | That's the rate bank's pay when they borrow from RBI.
+4 3 False ['rate', 'banks', 'rbi'] False 0.000 110 | That's the Red Bangs pay when they borrow from Ribi.
+4 4 False ['rate', 'banks', 'rbi'] False 0.000 105 | That's the Red Bank's pay when they borrow from RBA.
+4 5 False ['rbi'] False 0.000 107 | That's the rate banks pay when they borrow from R or B.I.
+5 0 True [] True 0.000 122 | Many home loans are tied to it. So when it climbs they climb
+6 0 False ['why', 'cost'] True 0.000 108 | By the end, one thing will be clear, where the quiet way can cause far more than the loud one.
+6 1 False ['way', 'can'] True 0.000 109 | By the end, one thing will be clear why the quiet vacant cost far more than the loud one.
+6 2 True [] True 0.000 115 | By the end, one thing will be clear, why the quiet way can cost far more than the loud one.
+7 0 False ['thirty', 'twenty'] True 0.000 109 | Let's take one loan, 30 lakh rupees for 20 years.
+7 1 False ['thirty', 'twenty'] True 0.000 104 | Let's take one loan, 30 lakh rupees for 20 years.
+7 2 False ['loan', 'thirty', 'twenty'] True 0.000 108 | Let's take one lone 30 lakh rupees for 20 years.
+8 0 False ['seven', 'half', 'percent', 'twenty', 'four', 'thousand'] True 0.044 108 | At 7.5% the EMI is about 24,000 rupees.
+8 1 False ['seven', 'half', 'percent', 'twenty', 'four', 'thousand'] True 0.066 111 | At 7.5% the EMI is about 20 or 4000 rupees.
+8 2 False ['seven', 'half', 'percent', 'twenty', 'four', 'thousand'] True 0.048 109 | At 7.5% the EMI is about 20,000 or 4000 rupees.
+8 3 False ['seven', 'half', 'percent', 'twenty', 'four', 'thousand'] True 0.000 113 | At 7.5%, the EMI is about 24,000 rupees.
+8 4 False ['seven', 'half', 'percent', 'twenty', 'four', 'thousand'] True 0.016 110 | At 7.5% the EMI is about 24,000 rupees.
+8 0 True [] True 0.031 107 | At 7.5%, the EMI is about 24,000 rupees.
+8 1 False [] True 0.100 113 | At 7.5% the EMI is about 24,000 rupees.
+8 2 True [] True 0.031 112 | At 7.5% the EMI is about 20-4,000 rupees.
+8 3 True [] True 0.017 104 | At 7.5% the EMI is about 24,000 rupees.
+9 0 True [] True 0.000 110 | At 8% the bank has two ways to collect more.
+10 0 False ['emi'] False 0.042 110 | The first way is loud, the EM i goes up by about 925 rupees.
+10 1 False [] True 0.173 105 | The first way is loud, the EMI goes up by about 925 rupees.
+10 2 False ['emi'] False 0.114 111 | The first way is loud, the EM goes up by about 925 rupees.
+10 3 False [] True 0.088 106 | The first way is loud, the EMI goes up by about 925 rupees.
+10 4 False ['emi'] False 0.023 107 | The first way is loud, the E-ME goes up by about 925 rupees.
+10 5 False [] True 0.061 111 | The first way is loud, the EMI goes up by about 925 rupees.
+11 0 False [] True 0.094 108 | The second way is silent, the EMI stays the same and the loan gets 2 years longer.
+11 1 False [] True 0.126 107 | The second way is silent, the EMI stays the same and the loan gets two years longer.
+11 2 False [] True 0.090 111 | The second way is silent, the EMI stays the same and the loan gets two years longer.
+11 0 True [] True 0.009 106 | The second way is silent, the EMI stays the same and the loan gets two years longer.
+11 1 False [] True 0.086 109 | The second way is silent. The EMI stays the same and the loan gets two years longer.
+11 2 False ['emi'] False 0.000 114 | The second way is silent, the EME stays the same and the loan gets two years longer.
+11 3 True [] True 0.000 113 | The second way is silent. The EMI stays the same and the loan gets two years longer.
+11 4 False ['way'] True 0.046 112 | The second waves is silent, the EMI stays the same and the loan gets 2 years longer.
+11 5 False [] True 0.110 111 | The second way is silent, the EMI stays the same and the loan gets two years longer.
+12 0 True [] True 0.000 110 | The loud way costs about 2.2 lakh rupees more in interest.
+13 0 True [] True 0.000 111 | The silent way costs almost 6 lakh rupees.
+13 1 True [] True 0.000 109 | The silent way costs almost 6 lakh rupees.
+13 2 True [] True 0.000 115 | The Silent Way costs almost 6 lakh rupees.
+14 0 True [] True 0.000 110 | So why does the silent way cost more than double?
+14 1 True [] True 0.000 107 | So why does this silent way cost more than double?
+14 2 True [] True 0.000 111 | So, why does the silent way cost more than double?
+15 0 True [] True 0.000 111 | Let's open one EMI and look inside
+15 1 True [] True 0.000 108 | Let's open one EMI and look inside
+15 2 True [] True 0.000 107 | Let's open one EMI and look inside.
+16 0 True [] True 0.000 109 | At 8%, the first month's interest alone is 20,000 rupees.
+16 1 True [] True 0.000 113 | At 8% the first month's interest alone is 20,000 rupees.
+16 2 True [] True 0.000 111 | At 8% the first month's interest alone is 20,000 rupees.
+17 0 True [] True 0.000 110 | Interest is the bank's rent on the money still owed.
+18 0 True [] True 0.000 108 | In the loud way 5,093 rupees is left over to cut the loan.
+19 0 True [] True 0.000 109 | In the silent way only 4168 rupees is left.
+19 1 True [] True 0.000 114 | In the silent way, only 4,168 rupees is left.
+19 2 True [] True 0.000 108 | In the silent way only 4,168 rupees is left.
+20 0 True [] True 0.000 107 | That gap looks small, about 900 rupees a month.
+21 0 True [] True 0.000 112 | But the loan shrinks slower, so next month there's more left to charge interest on.
+22 0 True [] True 0.000 110 | Slow months make more slow months. A snowball rolling the wrong way.
+23 0 True [] True 0.000 113 | Now draw the balance as I slope from 30, lag down to 0.
+24 0 True [] True 0.000 111 | In the loud way it reaches zero in 20 years as planned.
+25 0 True [] True 0.000 107 | In the silent way, the slope is flatter and it runs about 25 months longer.
+26 0 True [] True 0.000 118 | Each extra month is a full payment of 24,168 rupees.
+27 0 True [] True 0.000 106 | 25 of them add up to almost 6 lakhs that's the whole gap.
+27 1 True [] True 0.000 107 | 25 of them add up to almost 6 lakhs. That's the whole gap.
+27 2 True [] True 0.000 109 | 25 of them add up to almost 6 lakh. That's the whole gap.
+28 0 False ['loan'] True 0.000 112 | So can a bank stretch alone forever? That question has an answer in writing.
+28 1 False ['loan'] True 0.000 109 | So, can a bank stretch alone forever? That question has an answer in writing.
+28 2 False ['loan'] True 0.000 106 | So, can our bank stretch alone forever? That question has an answer in writing.
+29 0 True [] True 0.000 108 | In August 2023 RBI sent banks a circular on resetting floating rates.
+29 1 True [] True 0.000 122 | In August 2023 RBI sent banks I circular on resetting floating rates.
+29 2 False [] True 0.092 107 | In August 2012, a 3 RBI sent banks as a circular on resetting floating rates.
+29 3 True [] True 0.027 107 | In August to 1923, RBI sent banks a circular on resetting floating rates.
+30 0 False ['mix'] True 0.021 109 | At a reset, the borrower can pick a higher EMI, a longer loan or a mixed
+30 1 True [] True 0.000 105 | At a reset, the borrower can pick a higher EMI, a longer loan or a mix.
+30 2 False ['emi', 'longer', 'loan'] False 0.000 107 | At a reset, the borrower can pick a higher EMY along alone or a mix.
+30 3 True [] True 0.005 115 | At a reset, the borrower can pick a higher EMI, a longer loan or a mix.
+30 4 True [] True 0.000 105 | At a reset, the borrower can pick a higher EMI, a longer loan or a mix.
+31 0 False ['paying', 'off'] True 0.000 107 | Faying of part or all of it is allowed at any point too.
+31 1 True [] True 0.000 102 | paying off part or all of it is allowed at any point too.
+32 0 True [] True 0.000 111 | Every quarter a statement shows how many payments are left.
+33 0 True [] True 0.000 105 | And one line puts a hard stop on stretching.
+34 0 False ['longer', 'loan'] True 0.000 108 | A long alone must not cause negative amortization.
+34 1 True [] True 0.000 110 | A longer loan must not cause negative amortization.
+35 0 True [] True 0.000 108 | That means the amount owed can't grow even when every payment is made.
+36 0 False ['loan'] True 0.000 113 | So, how far can I learn stretch before that line is hit? This can be tested.
+36 1 False ['loan'] True 0.000 112 | So, how far can I learn stretch before that line is hit? This can be tested.
+36 2 False ['loan'] True 0.000 113 | So, how far can I alone stretch before that line is hit? This can be tested.
+37 0 True [] True 0.000 107 | keep the monthly payment at 20-4068 rupees and push the rate up
+38 0 True [] True 0.000 109 | at 8% 2 extra years
+39 0 True [] True 0.000 108 | at 8 and a half about 5.
+40 0 True [] True 0.000 104 | At 9 almost 10
+41 0 True [] True 0.000 109 | at 9 and a half nearly 23 extra years.
+41 1 True [] True 0.000 108 | at 9 and a half nearly 23 extra years.
+41 2 True [] True 0.000 111 | At 9.5, nearly 23 extra years.
+42 0 True [] True 0.000 111 | At about 9.67% the old payment only covers the interest, the loan would never end.
+42 1 True [] True 0.000 118 | At about 9.67% the old payment only covers the interest the loan would never end.
+42 2 True [] True 0.000 113 | At about 9.67%, the old payment only covers the interest the loan would never end.
+43 0 True [] True 0.000 107 | At that point the rule leaves one way a higher payment.
+44 0 False ['repo', 'rate'] True 0.000 108 | Does the repurate really reach the loan? The bank's own notices answer that.
+44 1 False ['repo', 'rate'] True 0.000 109 | Does the repurate really reach the loan? The bank's own notices answer that
+44 2 False ['repo', 'rate'] True 0.000 107 | Does the repurate really reach the loan? The bank's own notices answer that.
+45 0 False ['b', 'i'] True 0.000 114 | After the 4th of December, SCB raised its external benchmark from 8.15 to 8.65%.
+45 1 False ['b', 'i'] True 0.000 109 | After the 4th of December, SEBI raised its external benchmark from 8.15 to 8.65%.
+45 2 False ['b', 'i'] True 0.000 109 | After the 4th of December, SBI raised its external benchmark from 8.15 to 8.65%.
+46 0 False ['i', 'c', 'i', 'c', 'i'] True 0.000 106 | Bank of Baroda, Aisir, Sei Bank and Union Bank moved theirs up by the same half point.
+46 1 False ['i', 'c', 'i', 'c', 'i'] True 0.000 109 | Bank of Baroda, ICICI Bank and Union Bank moved theirs up by the same half point.
+46 2 False ['i', 'c', 'i', 'c', 'i', 'moved'] True 0.000 107 | Bank of Baroda, IC, IC, Bank and Union Bank move theirs up by the same half point.
+47 0 False ['called'] True 0.000 109 | A loan rate is that benchmark plus I fixed extra call the spread.
+47 1 False ['called'] True 0.000 116 | A loan rate is that benchmark plus a fixed extra call the spread.
+47 2 True [] True 0.000 111 | A loan rate is that benchmark plus a fixed extra called the spread.
+48 0 True [] True 0.000 105 | The spread stays put so the half point lands on the loan
+49 0 False ['linked'] True 0.000 111 | It doesn't land on the same day. A repo link loan is reset at least once every three months.
+49 1 False ['linked'] True 0.000 109 | It doesn't land on the same day. A repo link loan is reset at least once every 3 months.
+49 2 False ['loan', 'reset'] True 0.000 108 | It doesn't land on the same day. A repo linked alone is set at least once every three months.
+50 0 True [] True 0.000 105 | A fixed rate loan doesn't move at all.
+51 0 True [] True 0.000 109 | Why push the rate up in the first place? Prices.
+52 0 True [] True 0.000 114 | Retail inflation was 6.1% in October above the central bank's upper limit of 6%.
+53 0 False ['dearer'] True 0.000 113 | Deere loans mean people and companies borrow and spend a little less
+53 1 False ['dearer'] True 0.000 112 | Dera loans mean people and companies borrow and spend a little less
+53 2 False ['dearer', 'loans'] True 0.000 108 | Deer alones mean people and companies borrow and spend a little less
+54 0 True [] True 0.000 107 | less spending is meant to cool prices. The home loan is one of the pipes that carries it.
+55 0 True [] True 0.000 119 | And most loans aren't brand new. Take this one after 5 years of payments.
+56 0 False ['adds'] True 0.000 109 | about 26 lakh rupees is still owed. Now the loud way as about 747 rupees a month.
+56 1 True [] True 0.000 114 | About 26 lakh rupees is still owed. Now the loud way adds about 747 rupees a month.
+57 0 True [] True 0.000 106 | The silent way adds about 11 months instead.
+58 0 True [] True 0.000 108 | Over the rest of the loan, that's about 1.3 lakh, more of the loud way and 2.7 lakh the silent way.
+58 1 True [] True 0.000 111 | Over the rest of the loan, that's about 1.3 lakh more the loud way and 2.7 lakh the silent way.
+58 2 True [] True 0.000 108 | over the rest of the loan, that's about 1.3 lakh more the loud way and 2.7 lakh the silent way.
+59 0 True [] True 0.000 112 | put the clues together.
+60 0 True [] True 0.000 111 | The silent way isn't free, it moves the cost to the end where it keeps growing.
+60 1 True [] True 0.000 111 | The silent way isn't free, it moves the cost to the end where it keeps growing.
+60 2 True [] True 0.000 114 | The silent way isn't free, it moves the cost to the end where it keeps growing.
+61 0 True [] True 0.000 111 | A half point rise cost this loan 2 years, a full point would cost about 5.
+62 0 True [] True 0.000 111 | It works out differently if the loan is older, if rates fall again or if part is paid off early.
+63 0 False ['rate', 'in', 'it', 'emi'] False 0.001 110 | One rating Mumbai, two ways to pay a bigger EME now or more of them later.
+63 1 False ['emi', 'or'] False 0.000 106 | One rate in Mumbai, two ways to pay it, a bigger AMM I now have more of them later.
+63 2 False ['or'] True 0.000 110 | One rate in Mumbai, two ways to pay it. A bigger EMI now, more of them later.

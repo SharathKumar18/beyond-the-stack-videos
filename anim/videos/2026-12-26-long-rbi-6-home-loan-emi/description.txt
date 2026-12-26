@@ -1,0 +1,46 @@
+If a bank keeps your home loan EMI exactly the same after a rate hike, who pays for it?
+
+On 4 December 2026, RBI raised its repo rate from 5.5% to 6%. This video follows one example loan, ₹30 lakh for 20 years, as its rate moves from 7.5% to 8%, and investigates why the "silent" way of passing on the hike (same EMI, longer loan) can cost more than double the "loud" way (higher EMI).
+
+What the numbers show (our own calculation, example loan):
+• EMI at 7.5%: ₹24,168. At 8%: ₹25,093, about ₹925 more a month.
+• Loud way (higher EMI): about ₹2.2 lakh more interest over the loan.
+• Silent way (same EMI): about 25 more payments, about ₹5.9 lakh more.
+• First EMI at 8%: ₹20,000 is interest. Only ₹5,093 (loud) or ₹4,168 (silent) cuts the loan.
+• Same EMI, higher rates: 8.5% adds about 5 years, 9% about 10, 9.5% about 23. At about 9.67% the old EMI only covers interest.
+• A loan reset after 5 years (about ₹26 lakh owed): about ₹747 more a month, or about 11 more months.
+
+What the rules say: RBI's circular of 18 August 2023 on resetting floating rates lets borrowers choose a higher EMI, a longer tenure or a mix, allows part or full prepayment, requires quarterly statements, and says a longer tenure must not cause negative amortisation. Repo-linked loans are reset at least once every three months (RBI, 4 September 2019). Fixed-rate loans don't change.
+
+Bank benchmark rates after the hike (checked 26 Dec 2026): SBI EBLR 8.15% → 8.65%, Bank of Baroda RLLR 8.15% → 8.65%, ICICI Bank I-EBLR 8.65% → 9.15%, Union Bank EBLR 8.25% → 8.75%.
+
+The result changes with the loan's age, its spread, a later rate cut, or any prepayment. Rates and rules change; dates are given where they matter.
+
+Chapters
+0:00 Nothing changed at home
+0:14 Repo rate 6%
+0:34 One example loan
+1:05 Why the silent way costs more
+1:09 Inside one EMI
+1:45 The slope of the loan
+2:10 What RBI's rule says
+2:46 How far can a loan stretch?
+3:18 From RBI to the banks
+3:58 Why the rate went up
+4:18 A loan that's five years old
+4:42 What the clues show
+
+Narrated by Sharath, a software engineer learning and explaining money in simple words. General education only, not financial advice.
+
+Sources:
+- RBI Monetary Policy Statement, 4 Dec 2026: https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116
+- RBI circular on reset of floating interest rate on EMI-based loans (18 Aug 2023): https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12529&Mode=0
+- RBI FAQs on the reset of floating interest rates: https://rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQRFIR10012025.pdf
+- RBI circular on external benchmark lending rates (4 Sep 2019): https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=11677
+- RBI raises repo rate to 6% (Moneylife): https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html
+- Repo rate was 5.5%, October hike (Deccan Herald): https://www.deccanherald.com/business/rbi-hikes-repo-rate-by-50-bps-home-loan-emis-may-rise-4241880
+- October 2026 hike to 5.5% (Deccan Herald): https://www.deccanherald.com/business/rbi-hikes-policy-rates-by-25-bps-to-55-growth-inflation-projections-revised-up-4173569
+- SBI EBLR and RLLR revision (Free Press Journal): https://freepressjournal.in/business/sbi-hikes-lending-fd-interest-after-rbi-repo-rate-increase
+- Bank benchmark rates after the hike (Univest): https://univest.in/blogs/bank-lending-rates-after-the-rbi-repo-rate-hike-sbi-icici-bank-and-bank-of-baroda-raise-eblr-and-rllr
+
+#personalfinance #money #india #didyouknow #homeloan #emi #reporate #rbi
