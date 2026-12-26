@@ -1,0 +1,10 @@
+rate 0.08: EMI 62,733 total interest 7,555,921
+rate 0.085: EMI 65,087 total interest 8,120,818
+upfront 3,130,000 -> grows alone 12,112,112
+first diff 40,087 last diff 1,913 last rent 63,174 total monthly invested 5,701,032
+renter portfolio after 20y 26,321,965
+total rent paid 9,919,786
+flat at 0.03: 18,061,112
+flat at 0.05: 26,532,977
+flat at 0.07: 38,696,845
+renter at 8% loan: 25,127,358
