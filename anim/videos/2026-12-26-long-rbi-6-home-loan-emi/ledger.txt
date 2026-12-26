@@ -1,0 +1,102 @@
+STATUS: PARTIAL. Video finished and hosted on GitHub; YouTube upload failed on all three routes (exact errors below). Sharath to upload manually.
+SKILL VERSION: 6.0
+
+TOPIC CODE: N1
+FORMAT: 2. Investigation (question at 1:05 "why does the silent way cost more than double?", then clues: inside one EMI, the slope of the loan, RBI's 2023 reset circular, a stretch test, banks' benchmark notices, a 5-year-old loan). Opening 64 s re-uses the approved sample's scenes and wording (N1 exception), re-voiced and re-timed in one palette.
+OPENING LINE: Nothing changed at home. Same job, same flat, same loan.
+CLOSING LINE: After the December hike, did a home loan in your family get a higher monthly payment, or extra months at the end?
+MAIN OBJECT: the ₹30 lakh example loan, followed as a pile of notes, an EMI box, a road with a finish flag and a balance slope
+LEAD METAPHOR: the loan as a road: the silent way makes the road longer while the EMI stays the same
+MOTIONS: sample opening (house, lever, loan weight, phone meter, repo dial, bank-to-bank notes, tied lifts, door drop, megaphone, growing road, piles, EMI lid). New: tilting scale loud vs quiet; EMI box opening into interest/principal bars; rent coins flying from the owed pile to the bank; principal slice flying off the pile (loud and silent); gap bracket; month counter with growing paid-off stacks; snowball rolling downhill; balance-slope chart drawn live with a moving dot and a second flatter curve; calendar tiles for months 241+; counter to ₹5,93,000; stretching road to "FOREVER?"; circular dropping in; three option cards dropping; crane lifting part of the pile (prepay); quarterly statement tiles; highlighter + barrier arm drop; "owed" balloon capped by a lid; check marks; locked payment and rising rate dial; road growing at 8/8.5/9/9.5%; tank where interest in = payment out (9.67%); higher-payment arrow; RBI pipes to four banks; SBI benchmark counter 8.15→8.65; four bars rising +0.50; benchmark + spread blocks lifting; quarterly reset calendar; floating vs fixed line; rising price tags; inflation thermometer past the 6% line; slowing cart; pipes from RBI to homes; years-paid counter; 1.3 vs 2.7 lakh piles; evidence board with string; cost block sliding to the end and growing; two roads compared; three switches; recap fork.
+LOOK: fullframe-wide|navy|₹30 lakh example loan (road/pile/EMI box)
+ORIGINAL WORK: own amortisation calculation (working.py, working.json): ₹30 lakh, 20 years, 7.5%→8%: EMI ₹24,168→₹25,093; loud way +₹2,22,098 interest; silent way +24.5 months, +₹5,92,664; first EMI at 8% is ₹20,000 interest; stretch test at the same EMI: 8.5% +59.5 months, 9% +117.8, 9.5% +274.6; breaking point 9.67%; a loan reset after 5 years (₹26.07 lakh owed): +₹747/month or +11.1 months (₹1.34 lakh vs ₹2.69 lakh extra). Plus RBI circular of 18 Aug 2023 (para 2.3, 2.5, 2.6) read in the original, and benchmark changes at 4 banks (SBI, Bank of Baroda, ICICI Bank, Union Bank), checked 26 Dec 2026.
+KEY FINDING: In this example, keeping the EMI the same after a half-point rise costs about ₹5.9 lakh more, against ₹2.2 lakh for a higher EMI, because ₹20,000 of the first EMI is interest and the smaller principal part leaves more owed every month after. Each further half point adds more years than the one before; at about 9.67% the old EMI only covers interest, which RBI's 2023 rule on negative amortisation does not allow. It differs for an older loan (about +11 months), a rate cut, or prepayment.
+SELF-REVIEW: 1 NO (built on this loan, this hike and this rule) | 2 YES (investigation format, navy full-frame look, loan road/EMI box vs last videos' race, live calculation, beige honeycomb/light grid) | 3 The same EMI after a hike is not free: it stretches the loan and costs over twice the interest, and RBI's rule stops the stretch at the point where the EMI only covers interest | 4 YES | 5 NO advice left (script read once for advice, closing changed to a question) | 6 YES (63 pictures, about 45 different animations, navy + cream only, no presenter, no people) | 7 YES for RBI and EMI in the chosen takes (transcript shows them in one piece; gap check applied). Lines 63-64 were reworded to "monthly payment" after EMI takes failed.
+SHORT FORMS: RBI = plain "RBI" (worked); EMI = "eeyem-eye" (worked; line 10 needed 4 takes); SBI = "S-B-I"; ICICI = "eye-see-eye-see-eye" (worked; "I-C-I-C-I" failed)
+SCENES WITH A PERSON: none
+PLAYLIST: not added (not uploaded); intended Personal finance (PLc0EICOjlQNE)
+youtube_video_id: none
+AUDIO LANGUAGE: not set (not uploaded); set defaultAudioLanguage "en" after the manual upload
+SOURCES COMMENT: not posted (no video). Text ready below.
+HOSTING: GitHub OK (HTTP 200, 27,255,975 bytes), plus a 14.7 MB -cdn copy
+video URL: https://raw.githubusercontent.com/SharathKumar18/beyond-the-stack-videos/main/videos/2026-12-26-long-rbi-6-home-loan-emi.mp4
+UPLOAD ATTEMPTS (exact errors):
+ 1. Zapier youtube_upload_video (GitHub URL): ('The server returned 429 (Too Many Requests)', 60)
+ 2. Zapier youtube_upload_video (jsDelivr -cdn URL, 14.7 MB): ('The server returned 429 (Too Many Requests)', 60)
+ 3. Windsor execute_action upload_video: "You reached the daily YouTube upload limit for this team: 1 upload a day. 0 uploads remain today. The count resets at midnight Pacific Time."
+UPLOAD QUALITY: 1920x1080, 30 fps, H.264 high CRF 18 preset slow tune animation, AAC-LC 256k 48 kHz stereo, 5:20, 27.3 MB, -13.0 LUFS
+VISUALS: 63 full-frame pictures in Python/pycairo (engine/fullframe.py v6.0), the first 14 adapted from the approved sample
+PALETTE: navy ground only (2C6FA8/1B3F73/101F42) + cream for number screens; amber lead, red for losses, green for principal
+THUMBNAIL: videos/2026-12-26-long-rbi-6-home-loan-emi-thumb.png (1280x720)
+THUMBNAIL LAYOUT: cream background, text top-centre (dark "SAME EMI", red "+2 YEARS"), full-width road at the bottom with a red extra stretch past "year 20", house on the left, flag on the right
+THUMBNAIL_TEXT: SAME EMI / +2 YEARS
+VOICE: ZipVoice full clone (Sharath), sherpa-onnx 1.12.30, full model, 16 steps, guidance 1.0, enhanced prompt; about 150 takes, whisper base.en word check, highest-pitch passing take kept; lines 8, 10, 23, 28, 29, 36, 37, 45, 46, 63-65 re-voiced or re-picked
+SFX: 11 (lever click, weight thud, door whoosh x2, coins x2, paper, barrier clack, thud, whoosh, click) at 0.12; finished mix -13.0 LUFS
+PERFORMANCE SNAPSHOT (last 5 uploads): best 64 (WhatsApp SIM Short), worst 17 (salary Short), average 33
+steps_completed: topic, research, original calculation, script, advice check, voice + word check, join + master, SFX, 63 scenes + contact-sheet QA, encode, thumbnail, GitHub hosting, repo commit, self-review
+steps_skipped: YouTube upload (3 routes refused), playlist, sources comment, audio language, thumbnail upload
+DURATION NOTE: 5:20 (about 810 words). The topic was finished there, so nothing was padded.
+
+TITLE: RBI Hiked to 6%: What Happens to a ₹30 Lakh Home Loan EMI
+TAGS: personal finance, money, india, did you know, home loan, home loan EMI, repo rate, RBI repo rate 6%, EMI calculation, floating rate reset, loan tenure, EBLR
+CATEGORY: 27 (Education) | made for kids: no | public | audio language: English
+
+SOURCES COMMENT (paste as a comment, then pin):
+Sources:
+- RBI Monetary Policy Statement, 4 Dec 2026: https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116
+- RBI circular, reset of floating rate on EMI loans (18 Aug 2023): https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12529&Mode=0
+- RBI FAQs, reset of floating rates: https://rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQRFIR10012025.pdf
+- RBI circular, external benchmark lending (4 Sep 2019): https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=11677
+- Moneylife: https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html
+- Deccan Herald (Dec): https://www.deccanherald.com/business/rbi-hikes-repo-rate-by-50-bps-home-loan-emis-may-rise-4241880
+- Deccan Herald (Oct): https://www.deccanherald.com/business/rbi-hikes-policy-rates-by-25-bps-to-55-growth-inflation-projections-revised-up-4173569
+- Free Press Journal (SBI EBLR/RLLR): https://freepressjournal.in/business/sbi-hikes-lending-fd-interest-after-rbi-repo-rate-increase
+- Univest (bank benchmark rates): https://univest.in/blogs/bank-lending-rates-after-the-rbi-repo-rate-hike-sbi-icici-bank-and-bank-of-baroda-raise-eblr-and-rllr
+
+DESCRIPTION:
+If a bank keeps your home loan EMI exactly the same after a rate hike, who pays for it?
+
+On 4 December 2026, RBI raised its repo rate from 5.5% to 6%. This video follows one example loan, ₹30 lakh for 20 years, as its rate moves from 7.5% to 8%, and investigates why the "silent" way of passing on the hike (same EMI, longer loan) can cost more than double the "loud" way (higher EMI).
+
+What the numbers show (our own calculation, example loan):
+• EMI at 7.5%: ₹24,168. At 8%: ₹25,093, about ₹925 more a month.
+• Loud way (higher EMI): about ₹2.2 lakh more interest over the loan.
+• Silent way (same EMI): about 25 more payments, about ₹5.9 lakh more.
+• First EMI at 8%: ₹20,000 is interest. Only ₹5,093 (loud) or ₹4,168 (silent) cuts the loan.
+• Same EMI, higher rates: 8.5% adds about 5 years, 9% about 10, 9.5% about 23. At about 9.67% the old EMI only covers interest.
+• A loan reset after 5 years (about ₹26 lakh owed): about ₹747 more a month, or about 11 more months.
+
+What the rules say: RBI's circular of 18 August 2023 on resetting floating rates lets borrowers choose a higher EMI, a longer tenure or a mix, allows part or full prepayment, requires quarterly statements, and says a longer tenure must not cause negative amortisation. Repo-linked loans are reset at least once every three months (RBI, 4 September 2019). Fixed-rate loans don't change.
+
+Bank benchmark rates after the hike (checked 26 Dec 2026): SBI EBLR 8.15% → 8.65%, Bank of Baroda RLLR 8.15% → 8.65%, ICICI Bank I-EBLR 8.65% → 9.15%, Union Bank EBLR 8.25% → 8.75%.
+
+The result changes with the loan's age, its spread, a later rate cut, or any prepayment. Rates and rules change; dates are given where they matter.
+
+Chapters
+0:00 Nothing changed at home
+0:14 Repo rate 6%
+0:34 One example loan
+1:05 Why the silent way costs more
+1:09 Inside one EMI
+1:45 The slope of the loan
+2:10 What RBI's rule says
+2:46 How far can a loan stretch?
+3:18 From RBI to the banks
+3:58 Why the rate went up
+4:18 A loan that's five years old
+4:42 What the clues show
+
+Narrated by Sharath, a software engineer learning and explaining money in simple words. General education only, not financial advice.
+
+Sources:
+- RBI Monetary Policy Statement, 4 Dec 2026: https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116
+- RBI circular on reset of floating interest rate on EMI-based loans (18 Aug 2023): https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12529&Mode=0
+- RBI FAQs on the reset of floating interest rates: https://rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQRFIR10012025.pdf
+- RBI circular on external benchmark lending rates (4 Sep 2019): https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=11677
+- RBI raises repo rate to 6% (Moneylife): https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html
+- Repo rate was 5.5%, October hike (Deccan Herald): https://www.deccanherald.com/business/rbi-hikes-repo-rate-by-50-bps-home-loan-emis-may-rise-4241880
+- October 2026 hike to 5.5% (Deccan Herald): https://www.deccanherald.com/business/rbi-hikes-policy-rates-by-25-bps-to-55-growth-inflation-projections-revised-up-4173569
+- SBI EBLR and RLLR revision (Free Press Journal): https://freepressjournal.in/business/sbi-hikes-lending-fd-interest-after-rbi-repo-rate-increase
+- Bank benchmark rates after the hike (Univest): https://univest.in/blogs/bank-lending-rates-after-the-rbi-repo-rate-hike-sbi-icici-bank-and-bank-of-baroda-raise-eblr-and-rllr
+
+#personalfinance #money #india #didyouknow #homeloan #emi #reporate #rbi
