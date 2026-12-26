@@ -1,0 +1,71 @@
+SHORT-011 - DONE
+
+Date: 2026-12-26
+SKILL VERSION: 6.0
+TOPIC CODE: S12 (TOPIC REQUEST - SHORT - NEXT 20 simple finance, version 10, row 2026-12-26)
+TITLE: ₹1 Crore Flat: Buy It, or Rent It and Invest the Rest? #Shorts
+ORIGINAL TITLE: Rs 1 Crore Flat: Buy It, or Rent It and Invest the Rest? (unchanged, rupee sign written)
+STYLE: question, promise, reveal
+FORMAT: Tiny scene with a twist (family debate at home, then one money plant on a balcony vs the flat, settled by a hot-air balloon race at three growth rates)
+OPENING LINE: Buy a one crore flat, or rent it? Which one leaves you richer?
+PROMISE LINE: I'll tell you at the end. (3.6 s)
+SUBSCRIBE LINE: Subscribe to follow this money series, because twenty years changes everything. (23.0 s - 27.8 s; small white bell + small "subscribe" caption, no button)
+REVEAL: And the flat? If its price grows three percent a year, the renter is ahead. At five percent, it's almost a tie. At seven percent, the owner wins. The common mistake is forgetting to ask how fast that area grows. (37.6 s)
+CLOSING LINE: So which side is your family on?
+FULL SCRIPT:
+1. Buy a one crore flat, or rent it? Which one leaves you richer?
+2. I'll tell you at the end.
+3. Your parents say rent is money wasted.
+4. Your friend says a home loan is a trap.
+5. Buy it, and the bank lends you at most seventy-five lakh.
+6. So your EMI is about sixty-five thousand a month.
+7. Rent the same flat, and you pay around twenty-five thousand.
+8. Subscribe to follow this money series, because twenty years changes everything.
+9. Say the renter invests the down payment, the fees, and the monthly difference, at seven percent.
+10. That could grow to about two point six crore.
+11. And the flat? If its price grows three percent a year, the renter is ahead.
+12. At five percent, it's almost a tie. At seven percent, the owner wins.
+13. The common mistake is forgetting to ask how fast that area grows.
+14. So which side is your family on?
+LINES CHANGED FROM THE TOPIC FILE (and why): loan ₹80 lakh -> ₹75 lakh, because RBI's LTV limit for loans above ₹75 lakh is 75% of the value (new line 5); EMI "about sixty-nine thousand" -> "about sixty-five thousand" (₹65,087 on ₹75 lakh at 8.5%, 20 years); "Invest the down payment, and the monthly difference... you could have about two point seven crore" -> "Say the renter invests the down payment, the fees, and the monthly difference... That could grow to about two point six crore" (recalculated ₹2.63 crore, and reworded so it is not an instruction); "Buy it, and your EMI is..." split into lines 5-6.
+LENGTH: 55.0 s
+MAIN OBJECT: the renter's money plant on a balcony (grows from a sprout to a giant plant with note-leaves, then rides in the green balloon), against the flat (apartment block, then the little flat in the red balloon)
+LEAD VISUAL: 4-storey apartment block with a swinging "₹1 CRORE" price tag, hook "BUY OR RENT?"
+MOTIONS: new - price_tag_swing, coin_flip_buy_rent, gift_box_shake_lid_bounce, notes_fly_out_window, mousetrap_snap_on_house, bank_counter_stamp_max75, calculator_keys_roll_counter, rent_stack_drop_with_gap_line, day_night_sun_arc (subscribe/20 years), notes_into_pot_soil, watering_can_pours_notes, money_plant_growth_note_leaves, balloon_race_altitude (3%/5%/7%), map_pins_grow_at_three_speeds, chai_steam_family_table; engine stack() note bundles; camera push throughout
+LOOK: fullframe|clay+sky|money plant
+PALETTE: clay (C9826B/9A5547/5C2F30) + sky (8FC3D8/BFDDDA/F1E8CF) grounds, CREAM for number screens; amber numbers, red only for MONEY WASTED / A TRAP / MISTAKE
+ORIGINAL INSIGHT: RBI's LTV rule caps a loan above ₹75 lakh at 75% of the value, so a ₹1 crore flat needs at least ₹25 lakh upfront plus ₹6.3 lakh Mumbai stamp duty and registration; that ₹31.3 lakh, invested at the example 7%, becomes ₹1.21 crore, almost half of the renter's ₹2.63 crore.
+KEY FINDING: At 3% yearly price growth the renter (₹2.63 crore) is ahead of the flat (₹1.81 crore); at 5% it is almost a tie (₹2.65 crore); at 7% the owner wins (₹3.87 crore). Before tax and costs.
+SELF-REVIEW (script and finished video): 1 NO (LTV cap, EMI vs rent gap and the three growth rates only fit this title) | 2 YES (clay/sky palette, apartment price tag, coin flip, money plant and balloons vs dark-blueprint phone, light-blueprint train, green paper-cut salary pile; no scene from the approved sample: no tower, TO LET board, scale, bin, cage, calendar, jar, tug of war, door, key or envelope) | 3 The bank can lend only 75% on this flat, and that forced upfront money is almost half of what the renter ends with | 4 YES (swinging ₹1 CRORE tag on a building, "BUY OR RENT?" on frame 1) | 5 NO (examples and conditionals only; "Say the renter invests" replaces the imperative) | 6 YES (21 full-screen pictures, cuts every 1-3 s, 15+ animations, one palette, calm lettering, no presenter) | 7 YES (question + promise, subscribe at 23 s with a small bell, reveal at 37.6 s, 55.0 s) | 8 YES | 9 YES (EMI heard as one word, no gap inside; RBI not voiced)
+SHORT FORMS: EMI - "eeyem-eye" failed 3/3 (EM, I / AMI / E-Amai); "ee em-eye" take 3 passed ("EMI" in the transcript, no silent gap inside); RBI only on screen
+SCENES WITH A PERSON: parents on the sofa (line 3), friend at a café (line 4), family at the table (line 14); example people, never speaking to camera
+PLAYLIST: Personal finance (PLc0EICOjlQNE) - added (UExjMEVJQ09qbFFORS45ODRDNTg0QjA4NkFBNkQy)
+youtube_video_id: 5NRhsfxa2JQ
+youtube_video_url: https://www.youtube.com/watch?v=5NRhsfxa2JQ
+AUDIO LANGUAGE: was "hi" after processing; set to "en" (defaultLanguage en); title, description and 11 tags checked unchanged
+SOURCES COMMENT: posted (Ugw1MLfJ9dIWvRkeqIV4AaABAg); pin link https://www.youtube.com/watch?v=5NRhsfxa2JQ&lc=Ugw1MLfJ9dIWvRkeqIV4AaABAg (API has no pin action)
+instagram_media_id: 18139744129893258
+facebook_post_id: 1492644480599559_122115327069569324 (video 1901151421204866)
+HOSTING: GitHub (push to main OK)
+VIDEO URL: https://raw.githubusercontent.com/SharathKumar18/beyond-the-stack-videos/main/videos/2026-12-26-short-1-crore-flat-buy-or-rent.mp4
+UPLOAD QUALITY: 1080x1920, 30 fps, 55.0 s, 9.4 MB, libx264 slow / tune animation / CRF 18 / high / yuv420p, AAC-LC 256k 48 kHz stereo, faststart
+VISUALS: 21 pictures, Python engine/fullframe.py v6.0 (pycairo) + looks.py characters; 1 chart scene (balloon altitude), 0 tables; QA: 3 contact-sheet rounds (fixed: objects too small and empty lower halves, parents overlapping, family crowding, subscribe captions low contrast on cream, bank paper over caption) + start/middle/end frames of the final file
+VOICE: clone - full ZipVoice (sherpa-onnx 1.12.30, text_encoder/fm_decoder int8 of the full model), 16 steps, guidance 1.0, speed 1.0, 2 threads, lexicon from distill folder, vocos 24 kHz; 3 takes per line, whisper base.en word check, highest median pitch among correct takes; line 6 re-voiced (EMI spelling); trim 0.02/0.05 s, fades 0.01/0.04 s, RMS 0.13, meaning-based gaps 0.22-0.62 s with -60 dB pink room tone; mastering chain as specified; narration -13.0 LUFS, final -13.0 LUFS
+VOICE SOURCE: private Drive
+SFX: 5 synthetic at 0.12 (coin whoosh, trap snap, stamp thud, balloon whoosh, soft chime on OWNER WINS), then final level again
+THUMBNAIL: uploaded (Windsor update_video_thumbnail); https://raw.githubusercontent.com/SharathKumar18/beyond-the-stack-videos/main/videos/2026-12-26-short-1-crore-flat-buy-or-rent-thumb.png
+THUMBNAIL LAYOUT: dark green headline band on top, two hot-air balloons (green renter low-left with leaves, terracotta owner high-right with a small flat), big amber "₹1 CRORE FLAT" low, amber pill below
+THUMBNAIL_TEXT: BUY OR RENT? / ₹1 CRORE FLAT / WHO ENDS UP RICHER?
+PERFORMANCE SNAPSHOT (26 Dec): last 5 uploads - RBI 6% long (today) 3 views | WhatsApp SIM Short 67 | RBI rate 6% Short 47 | Emergency Money long 25 | ₹30,000 budget long 22. Analytics (1 Nov-26 Dec, lags ~2 days): Iron Pillar b4_qg5UhHBc 1,263 views, 783 engaged, 56.9% watched; next best Uxw2MEVu1Uo 308 views, 39.5%, +1 sub; lx5ReaAcSJo 117 views, +4 subs; recent Shorts from 23-25 Dec not yet in analytics except Salary-by-the-10th (8 views, 44.7% watched).
+steps_completed: topic files read (main v10, skill v6.0, voice files moved, dated, hot batch 2 listing), ledgers read, MY NOTE/MY VOICE check (none), double-post guard, analytics, research, recalculation, script, advice check, voice (clone) + word check, SFX, visuals, QA x3, self-review x2, GitHub hosting, YouTube (Windsor), thumbnail, Instagram, Facebook, playlist, sources comment, audio language set to en, GitHub commit of script/working/scenes, ledger, email
+steps_skipped: pinning the comment (API limitation)
+
+WORKING: anim/videos/2026-12-26-short-1-crore-flat-buy-or-rent/working.md in the repo
+
+Sources:
+https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=10063
+https://www.paisabazaar.com/sbi-bank/home-loan-interest-rate/
+https://dailyfinancial.in/home-loan-rates-december-2026-why-from-7-40-is-already-out-of-date-and-what-24-banks-and-hfcs-charge-after-the-repo-hike/
+https://www.bajajfinserv.in/stamp-duty-and-property-registration-charges-mumbai
+
+NEXT: S5 - Rs 10,000 a Month for 20 Years: Does It Reach Rs 1 Crore? (27 Dec 2026, main file)
