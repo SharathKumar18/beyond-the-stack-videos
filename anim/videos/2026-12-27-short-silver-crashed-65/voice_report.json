@@ -1,0 +1,278 @@
+{
+ "0": {
+  "takes": [
+   {
+    "file": "l00_t0.wav",
+    "text": " Silver hit 4.2 lakh group is a kilo in January. Now it's under 1.5 lakh what went wrong?",
+    "ratio": 0.78,
+    "pitch": 124.7
+   },
+   {
+    "file": "l00_t1.wav",
+    "text": " Silver hit 4.2 lakh, rupees a kilo in January. Now it's under 1.5 lakh, what went wrong?",
+    "ratio": 0.85,
+    "pitch": 121.8
+   },
+   {
+    "file": "l00_t2.wav",
+    "text": " Silver hit 4.2 lakh rupees a kilo in January. Now it's under 1.5 lakh. What went wrong?",
+    "ratio": 0.85,
+    "pitch": 120.0
+   }
+  ],
+  "chosen": null
+ },
+ "1": {
+  "takes": [
+   {
+    "file": "l01_t0.wav",
+    "text": " The real answer comes at the end",
+    "ratio": 1.0,
+    "pitch": 114.8
+   },
+   {
+    "file": "l01_t1.wav",
+    "text": " The real answer comes at the end.",
+    "ratio": 1.0,
+    "pitch": 120.0
+   },
+   {
+    "file": "l01_t2.wav",
+    "text": " The real answer comes at the end.",
+    "ratio": 1.0,
+    "pitch": 117.1
+   }
+  ],
+  "chosen": "l01_t1.wav"
+ },
+ "2": {
+  "takes": [
+   {
+    "file": "l02_t0.wav",
+    "text": " Say your aunt bought silver coins worth one lakh rupees at the January peak.",
+    "ratio": 1.0,
+    "pitch": 123.1
+   },
+   {
+    "file": "l02_t1.wav",
+    "text": " Say your aunt bought silver coins worth one lakh rupees at the January peak.",
+    "ratio": 1.0,
+    "pitch": 123.1
+   },
+   {
+    "file": "l02_t2.wav",
+    "text": " Say you're on board Silver Coins worth 1 lakh rupees at the January peak.",
+    "ratio": 0.759,
+    "pitch": 123.1
+   }
+  ],
+  "chosen": "l02_t0.wav"
+ },
+ "3": {
+  "takes": [
+   {
+    "file": "l03_t0.wav",
+    "text": " Today those same coins are worth about 35,000.",
+    "ratio": 0.824,
+    "pitch": 127.7
+   },
+   {
+    "file": "l03_t1.wav",
+    "text": " Today those same coins are worth about 35,000.",
+    "ratio": 0.824,
+    "pitch": 114.8
+   },
+   {
+    "file": "l03_t2.wav",
+    "text": " Today those same coins are worth about 35,000.",
+    "ratio": 0.824,
+    "pitch": 120.6
+   }
+  ],
+  "chosen": null
+ },
+ "4": {
+  "takes": [
+   {
+    "file": "l04_t0.wav",
+    "text": " Then America raised interest rates, money parked there, earns more and silver earns nothing.",
+    "ratio": 1.0,
+    "pitch": 123.1
+   },
+   {
+    "file": "l04_t1.wav",
+    "text": " Then America raised interest rates, money parked there on Smore and Silver on nothing.",
+    "ratio": 0.786,
+    "pitch": 121.8
+   },
+   {
+    "file": "l04_t2.wav",
+    "text": " Then America raised interest rates, Money Park there earns more and Silver earns nothing.",
+    "ratio": 0.929,
+    "pitch": 125.7
+   }
+  ],
+  "chosen": "l04_t2.wav"
+ },
+ "5": {
+  "takes": [
+   {
+    "file": "l05_t0.wav",
+    "text": " and a stronger dollar made silver more more expensive everywhere else",
+    "ratio": 0.952,
+    "pitch": 118.8
+   },
+   {
+    "file": "l05_t1.wav",
+    "text": " and I strong a dollar made silver more expensive everywhere else.",
+    "ratio": 0.857,
+    "pitch": 129.7
+   },
+   {
+    "file": "l05_t2.wav",
+    "text": " and a stronger dollar made silver more expensive everywhere else.",
+    "ratio": 1.0,
+    "pitch": 127.7
+   }
+  ],
+  "chosen": "l05_t2.wav"
+ },
+ "6": {
+  "takes": [
+   {
+    "file": "l06_t0.wav",
+    "text": " Follow this money series because the next number is the strangest.",
+    "ratio": 1.0,
+    "pitch": 115.7
+   },
+   {
+    "file": "l06_t1.wav",
+    "text": " Follow this money series because the next number is the strangest.",
+    "ratio": 1.0,
+    "pitch": 113.2
+   },
+   {
+    "file": "l06_t2.wav",
+    "text": " Follow this money series because the next number is the strangest.",
+    "ratio": 1.0,
+    "pitch": 131.5
+   }
+  ],
+  "chosen": "l06_t2.wav"
+ },
+ "7": {
+  "takes": [
+   {
+    "file": "l07_t0.wav",
+    "text": " In January alone, Silver had jumped 74% pushed by fast buying some with borrowed money.",
+    "ratio": 0.938,
+    "pitch": 127.7
+   },
+   {
+    "file": "l07_t1.wav",
+    "text": " In January alone, silver had jumped 74% pushed by fast buying some with borrowed money.",
+    "ratio": 0.938,
+    "pitch": 119.4
+   },
+   {
+    "file": "l07_t2.wav",
+    "text": " In January alone, Silver had jumped 74% pushed by fast buying some with borrowed money.",
+    "ratio": 0.938,
+    "pitch": 123.7
+   }
+  ],
+  "chosen": "l07_t0.wav"
+ },
+ "8": {
+  "takes": [
+   {
+    "file": "l08_t0.wav",
+    "text": " When prices slipped, those borrowers were forced to sell.",
+    "ratio": 1.0,
+    "pitch": 126.3
+   },
+   {
+    "file": "l08_t1.wav",
+    "text": " When prices slipped those borrowers were forced to sell.",
+    "ratio": 1.0,
+    "pitch": 122.4
+   },
+   {
+    "file": "l08_t2.wav",
+    "text": " When prices slipped, those borrowers were forced to sell.",
+    "ratio": 1.0,
+    "pitch": 121.2
+   }
+  ],
+  "chosen": "l08_t0.wav"
+ },
+ "9": {
+  "takes": [
+   {
+    "file": "l09_t0.wav",
+    "text": " So what went wrong? The January price had run far ahead.",
+    "ratio": 1.0,
+    "pitch": 123.1
+   },
+   {
+    "file": "l09_t1.wav",
+    "text": " So what went wrong the January price had run far ahead.",
+    "ratio": 1.0,
+    "pitch": 117.1
+   },
+   {
+    "file": "l09_t2.wav",
+    "text": " So what went wrong? The January price had run far ahead.",
+    "ratio": 1.0,
+    "pitch": 134.1
+   }
+  ],
+  "chosen": "l09_t2.wav"
+ },
+ "10": {
+  "takes": [
+   {
+    "file": "l10_t0.wav",
+    "text": " What people miss is the climb back. Silver must now almost triple just to reach that top again.",
+    "ratio": 1.0,
+    "pitch": 117.1
+   },
+   {
+    "file": "l10_t1.wav",
+    "text": " What people miss is the climb back. Silver must now almost triple just to reach that top again.",
+    "ratio": 1.0,
+    "pitch": 118.2
+   },
+   {
+    "file": "l10_t2.wav",
+    "text": " What people miss is the climb back. Silver must now almost triple just to reach that top again.",
+    "ratio": 1.0,
+    "pitch": 124.0
+   }
+  ],
+  "chosen": "l10_t2.wav"
+ },
+ "11": {
+  "takes": [
+   {
+    "file": "l11_t0.wav",
+    "text": " Do you keep any silver at home coins or jewelry?",
+    "ratio": 0.9,
+    "pitch": 123.7
+   },
+   {
+    "file": "l11_t1.wav",
+    "text": " Do you keep any silver at home, coins or jewelry?",
+    "ratio": 0.9,
+    "pitch": 131.9
+   },
+   {
+    "file": "l11_t2.wav",
+    "text": " Do you keep any silver at home coins or jewelry?",
+    "ratio": 0.9,
+    "pitch": 125.7
+   }
+  ],
+  "chosen": null
+ }
+}
