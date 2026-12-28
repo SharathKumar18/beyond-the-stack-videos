@@ -1,0 +1,43 @@
+STATUS: PARTIAL. Video finished and hosted on GitHub; YouTube upload refused on all three routes (exact errors below). Sharath to upload manually.
+
+TOPIC CODE: LF19
+SKILL VERSION: 6.0
+FORMAT: 6. Myth on trial ("gold never really falls"): the case for (centuries, central banks 675 t, record $5,500+), the case against (rebuilt price, which floor fell, why), then risks, published scenarios and the verdict.
+OPENING LINE: Ten grams of gold. In January, about ₹1.81 lakh.
+CLOSING LINE: When your family last bought gold, did anyone look at the world price, or only the price board in the shop?
+MAIN OBJECT: one 10 g gold bar (999.9), followed through the film, sitting on its three-floor price tower
+LEAD METAPHOR: India's gold price as a three-floor tower: world price in dollars (ground), the rupee (middle), tax (top: import duty + GST)
+MOTIONS: bar dropping onto the price and a slice breaking off (−₹50,000+); calendar flipping eleven months; family locker opening with glow; scales of justice + gavel slam; laptop with price formula and rising coins; three "?" floors lighting; scale tipping for/against; centuries coin line vs note press printing; vault filling with bars to 675 t; record line crossing $5,500; safe door closing; tower floors dropping in one by one; globe + ounce balance; ₹/$ see-saw; customs barrier lifting + "3% GST" stamp; floors multiplied into a price tag; live calculators to ₹1,80,686 and ₹1,29,022 with ticks; wobbling tower + magnifier; ground floor cracking −35%; counter $5,595→$3,643 with shrinking bar; bond paper + rate dial; bond vs gold scale with coins; opportunity-cost fork; yield thermometer + growing $ block; price tag swelling as buyers walk off; fear/excitement mood dial; crowd piling in then leaving through a door; steep climb with coins cashed in; three-icon recap; world vs India bar race; ₹92→₹93 counter; MAY 13 calendar + duty dial 6→15%; cargo ship at customs + dollar reserve vault; bar landing on a duty cushion (₹1.19 lakh); duty slice of the bar ₹9,900 → ₹16,300; three risk lanterns; down-29/up-40 staircases; ₹500 notes shrinking ₹1,00,000→₹71,400; +40% climb gauge; pendulum bar + swing wave vs 2008 line; darts missing a board; J.P. Morgan dashed line to $6,300 vs real red line, "42% BELOW"; 2024 duty cut dial; outlook report dropping in; three scenario papers + NOT FORECASTS stamp; three roads (flat ±5%, falling with weights −10 to 15%, rising +10 to 20%); range bar ₹1.10L–₹1.55L around today; vault vs 700 t average line; import-rules page + gate; verdict gavel; IT FALLS bars; tower restacking; bottom shrinking/top growing; day-of-buying timeline; recap tower; rate board vs globe "?"; closing bar.
+LOOK: fullframe-wide|plum|10 g gold bar on a three-floor price tower
+ORIGINAL WORK: own rebuild of India's gold price per 10 g (working.py, working.json): price = spot $/oz ÷ 31.1035 × 10 × ₹/$ × (1 + import duty) × 1.03 GST. 29 Jan 2026 ($5,595.02, ₹92, 6%) = ₹1,80,686 (reported ~₹1.81 lakh; Delhi Sarafa ₹1,83,000). 24 Dec 2026 ($3,642.95, ₹93, 15%) = ₹1,29,022 (Delhi reported ₹1,28,800). World price −34.9%, India −28.6%, rupee +1.1%, duty effect +8.5%; at 6% duty today = ₹1,18,924. Duty per 10 g ₹9,930 → ₹16,339. ₹1 lakh at peak = ₹71,407 now; +40% to recover. WGC 2027 scenarios applied to today's price (rupee and duty unchanged, illustration only): base ₹1,22,570–1,35,473; down ₹1,09,668–1,16,119; up ₹1,41,924–1,54,826. J.P. Morgan's Feb 2026 $6,300 call vs $3,643 = 42% below.
+KEY FINDING: The world price of gold fell about 35% from its January record, but in India the fall was about 29%, because import duty went from 6% to 15% on 13 May 2026 and the rupee weakened slightly. Without the duty change, 10 g would be about ₹1.19 lakh, and the duty on 10 g rose from about ₹9,900 to about ₹16,300 while the price fell. It would look different for anyone who bought before the 2026 rally, and a future duty cut would pull the Indian price down by itself.
+SELF-REVIEW: 1 NO (built on this fall, these three floors and this duty change) | 2 YES (myth-on-trial format vs investigation, race, live calculation, story; plum palette vs navy/beige/light grid; gold bar + tower vs loan road, tin/FD, tiffin) | 3 India's gold price fell less than the world price because the May duty rise to 15% cushioned it, adding about ₹10,000 per 10 g | 4 YES | 5 NO (script read once for advice; titles kept; scenarios attributed to WGC, labelled not forecasts) | 6 YES (65 pictures, about 60 different animations, plum + cream only, no presenter, no people) | 7 YES (no RBI/EMI used; GST worked as plain "GST", gap 0.012 s; J.P. Morgan as "jay-pee Morgan"; pauses 0.26–0.72 s by meaning with room tone)
+SHORT FORMS: GST = plain "GST" (worked, take 1 of line 16); J.P. Morgan = "jay-pee Morgan" (worked, line 45). RBI and EMI not used.
+SCENES WITH A PERSON: none (crowds shown as simple shapes only)
+PLAYLIST: not added (not uploaded)
+youtube_video_id: none
+AUDIO LANGUAGE: not set (not uploaded); set defaultAudioLanguage "en" after the manual upload
+SOURCES COMMENT: not posted (no video). Text = the Sources list in description.txt
+HOSTING: GitHub OK (HTTP 200, 20,762,106 bytes) + 12.3 MB -cdn copy
+video URL: https://raw.githubusercontent.com/SharathKumar18/beyond-the-stack-videos/main/videos/2026-12-28-long-gold-prices-fell-sharply.mp4
+UPLOAD ATTEMPTS (exact errors):
+ 1. Zapier youtube_upload_video (GitHub URL): ('The server returned 429 (Too Many Requests)', 60)
+ 2. Zapier youtube_upload_video (jsDelivr -cdn URL, 12.3 MB): ('The server returned 429 (Too Many Requests)', 60)
+ 3. Windsor execute_action upload_video: "You reached the daily YouTube upload limit for this team: 1 upload a day. 0 uploads remain today. The count resets at midnight Pacific Time."
+UPLOAD QUALITY: 1920x1080, 30 fps, H.264 High CRF 18 preset slow tune animation, AAC-LC 256k 48 kHz stereo, 5:16, 20.8 MB, -13.0 LUFS
+VISUALS: 65 full-frame pictures in Python/pycairo (engine/fullframe.py v6.0), all drawn new for this video; contact-sheet QA x2 + finished-video frame sheet
+PALETTE: plum ground only (6A4C86/463266/2B1F45) + cream for number screens; gold/amber lead, green/violet/orange for the three floors, red only for losses
+THUMBNAIL: videos/2026-12-28-long-gold-prices-fell-sharply-thumb.png (1280x720)
+THUMBNAIL LAYOUT: plum night background with warm glow, tilted 10 g bar on the left with a cracked-off slice falling, text block on the right (white "GOLD", red "−29%", amber "WHY IT FELL")
+THUMBNAIL_TEXT: GOLD / −29% / WHY IT FELL
+VOICE: clone (ZipVoice full model, sherpa-onnx 1.12.30, 16 steps, guidance 1.0, speed 1.07, LIVELY B prompt unprocessed); about 110 takes, whisper base.en word check; lines 0, 1, 19, 27, 28, 33, 36, 46, 47, 54, 59, 63 re-voiced, re-worded or re-picked. VOICE SOURCE: private Drive, LIVELY B
+SFX: 11 (thud x4, clack x2, coin, whoosh x2, click, paper) at 0.12; finished mix -13.0 LUFS
+PERFORMANCE SNAPSHOT (last 5 uploads): best 158 (Silver Crashed 65% Short), worst 49 (RBI 6% EMI Short), average 89; last long (RBI hiked to 6%, manual upload) 69
+steps_completed: topic, research, original calculation, script, advice check, voice + word check, join + master, SFX, 65 scenes + QA, encode, thumbnail, GitHub hosting, repo commit, self-review
+steps_skipped: YouTube upload (3 routes refused), playlist, sources comment, audio language, thumbnail upload
+DURATION NOTE: 5:16 (about 870 words); the topic was finished there, nothing padded.
+
+TITLE: Gold Prices Fell Sharply: Understanding the Causes, Risks and Potential Scenarios
+TAGS: personal finance, money, india, did you know, gold price, gold price india, gold rate fall, import duty on gold, world gold council, gold outlook 2027, gold price explained, rupee dollar gold
+CATEGORY: 27 (Education) | made for kids: no | public | audio language: English
+DESCRIPTION: see description.txt (same folder)
