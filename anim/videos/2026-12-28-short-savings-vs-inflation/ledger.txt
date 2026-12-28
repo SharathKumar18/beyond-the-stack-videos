@@ -1,0 +1,82 @@
+SHORT-013 - DONE - Why Your Savings Account Is Losing Money to Inflation - 2026-12-28
+
+Date: 2026-12-28
+TOPIC CODE: SF25 (SHORT TOPICS - Sharath's 70 topics, row 2026-12-28)
+TITLE: Why Your Savings Account Is Losing Money to Inflation #Shorts
+ORIGINAL TITLE: Why Your Savings Account Is Losing Money to Inflation (unchanged; still true)
+SKILL VERSION: 6.0
+STYLE: iron pillar pattern
+FORMAT: Myth caught in the act ("money in the bank never loses": the passbook shows nothing lost, then the shop shows it buys less)
+
+OPENING LINE: How can one lakh in your savings account earn interest all year, and still buy less?
+HOOKS CONSIDERED:
+ 1. How can one lakh in your savings account earn interest all year, and still buy less? (chosen)
+ 2. Why does one lakh in your savings account shrink, even though the bank adds interest every year?
+ 3. Your bank adds two and a half thousand rupees a year. So why can you buy less?
+ 4. What if the money you never touch is quietly losing three thousand six hundred rupees a year?
+ 5. Where does three thousand six hundred rupees vanish from an account nobody touched?
+REPEATED QUESTION: So why does it buy less? (14.9 s)
+ANSWER LINE: The answer is one word. Inflation. (16.6 s of 41.6 s = 40%)
+SUBSCRIBE LINE: Follow this money series, because food is even worse. (31.5 s; small white bell + small "subscribe" caption while the grocery bag rolls through a market lane)
+LATE SURPRISE: Food prices rose nine percent, more than three times what your savings account earns. (34.3 s)
+CLOSING LINE: So what rate does your savings account pay you? (38.9 s; ends on the passbook, the hook's main object)
+
+FULL SCRIPT:
+1. How can one lakh in your savings account earn interest all year, and still buy less?
+2. You never touched it, and the bank kept adding interest.
+3. Most big banks pay two and a half percent. So one lakh becomes one lakh, two thousand five hundred.
+4. Not one rupee was lost.
+5. So why does it buy less?
+6. The answer is one word. Inflation.
+7. In November, prices in India were six point one seven percent higher than a year earlier.
+8. So what cost one lakh now costs about one lakh, six thousand.
+9. The bank added two and a half thousand. Prices took more than six thousand.
+10. Follow this money series, because food is even worse.
+11. Food prices rose nine percent, more than three times what your savings account earns.
+12. So what rate does your savings account pay you?
+
+LENGTH: 41.6 s (shorter than the 45-57 s aim; timings scaled in proportion)
+MAIN OBJECT: blue savings passbook (balance ₹1,00,000 -> ₹1,02,500, locked in a safe, plank across the gap, rate line at the end) + the family's jute "HOME" grocery bag (items fly out, half-empty at the shop, price tag ₹1,06,170, across the gap, rolling through the market)
+LEAD VISUAL: open passbook with balance rolling ₹1,00,000 -> ₹1,02,500, coins dropping, green arrow, hook "EARNS MORE." then "BUYS LESS?" as items fly out of the bag
+MOTIONS (all new): passbook_balance_roll_coin_drop, bag_items_fly_out, safe_coin_drip_cobweb, bank_sign_flip_x3, note_drop_counter_roll, magnifier_sweep_stamp_ALL_THERE, question_mark_swing_shop_counter, price_tags_inflate_balloons, shelf_tag_flip_cascade, bicycle_pump_tag_inflate_counter (6.17%), bag_price_tag_roll (₹1,06,170), two_stacks_grow_bank_vs_prices, plank_falls_short_gap (₹3,670 SHORT), market_lane_scroll_bag_bounce (subscribe), veg_cart_tags_pop (FOOD +9.04%), snail_vs_auto_rickshaw (3.6x), pen_hover_blinking_rate; camera push in every picture
+LOOK: fullframe|teal+dusk|savings passbook
+PALETTE: teal (2A7F78/134A4B/0A2A30) + dusk (E9A15B/C96F45/7D3B34) grounds, CREAM for number screens; amber numbers, red only for the loss (₹1,06,170, ₹3,670, FOOD +9.04%)
+ORIGINAL INSIGHT: own calculation: ₹1,02,500 a year later buys what about ₹96,543 bought before (real return -3.46%); the bank added ₹2,500 while prices took ₹6,170, so prices grew 2.47x faster than the interest, and food (9.04%) 3.6x faster. Quarterly crediting changes almost nothing (2.524%, still ₹3,646 short).
+KEY FINDING: With big-bank savings rates at 2.5% and CPI at 6.17% (Nov 2026), money left in a savings account loses about 3.5% of its buying power in a year even though the balance rises.
+
+SELF-REVIEW (script and finished video): 1 NO (passbook rate, CPI 6.17% and food 9.04% only fit this title) | 2 YES (teal/dusk passbook and grocery bag vs plum/navy silver bar, clay/sky flat, dark-blueprint phone, light-blueprint train; no approved-sample scenes) | 3 ₹1,02,500 a year later buys only what ₹96,543 bought before; prices took 2.5x what the bank paid | 4 YES ("EARNS MORE." over a rising passbook balance on frame 1) | 5 NO (facts only; no tip, no product, no verdict) | 6 YES (17 full-screen pictures in 41.6 s, cuts every 1.2-3.2 s, 17 animations, one palette, calm lettering, no presenter; one shopkeeper in a scene) | 7 YES (true question, no background run before the answer, question repeated 35% and answered 40%, subscribe once at 76% with a small bell, late food surprise, closing question back to the passbook, 41.6 s) | 8 YES | 9 YES (no short forms spoken; pauses 0.24-0.50 s)
+SHORT FORMS: none spoken (CPI, MoSPI only in the description)
+SCENES WITH A PERSON: picture 7 only - a shopkeeper behind the counter (example), never speaking to camera
+
+PLAYLIST: Personal finance (PLc0EICOjlQNE) - added (UExjMEVJQ09qbFFORS5EQUE1NTFDRjcwMDg0NEMz)
+youtube_video_id: -YSB-4vsP4I
+youtube_video_url: https://www.youtube.com/watch?v=-YSB-4vsP4I
+AUDIO LANGUAGE: en (defaultAudioLanguage and defaultLanguage already "en" after processing; checked, no change needed)
+SOURCES COMMENT: posted (Ugx0knafNzQjKkAQBTd4AaABAg); pin link https://www.youtube.com/watch?v=-YSB-4vsP4I&lc=Ugx0knafNzQjKkAQBTd4AaABAg (API has no pin action)
+instagram_media_id: 18074889356685374
+facebook_post_id: 1492644480599559_122116017453569324 (video 1197949769806476)
+HOSTING: GitHub (push to main OK)
+VIDEO URL: https://raw.githubusercontent.com/SharathKumar18/beyond-the-stack-videos/main/videos/2026-12-28-short-savings-vs-inflation.mp4
+UPLOAD QUALITY: 1080x1920, 30 fps, 41.8 s, 6.5 MB, libx264 slow / tune animation / CRF 18 / high / yuv420p, AAC-LC 256k 48 kHz stereo, faststart
+VISUALS: 17 pictures, engine/fullframe.py v6.0 (pycairo) + looks.py character; 0 tables, 1 comparison scene (two stacks); QA: 3 contact-sheet rounds (fixed: quarterly interest rows removed, objects enlarged, arrow glyphs that rendered as "1" replaced, low-contrast NOTHING LOST caption, tag overlap in the snail scene) + start/middle/end frames of the final file
+VOICE: clone - full ZipVoice (sherpa-onnx 1.12.30, int8 text_encoder/fm_decoder of the full model), 16 steps, guidance 1.0, speed 1.07, 2 threads, lexicon from distill folder, vocos 24 kHz, prompt_lively_B.wav as-is (290444 bytes, sha256 checked); 3 takes per line, whisper base.en word check, livelier correct take within 110-132 Hz (line 4 "Not one rupee was lost" heard as "But one rupee..." in 2 of 3 takes: the correct take used); trim 0.02/0.05 s, fades 0.01/0.04 s, RMS 0.13, gaps 0.24-0.50 s with -60 dB pink room tone; mastering chain as specified; narration -13.0 LUFS, final -13.0 LUFS
+VOICE SOURCE: private Drive, LIVELY B
+SFX: 5 synthetic at 0.12 (coin chime on the balance, whoosh as items fly out, snap on INFLATION, thud as the plank falls, whoosh as the auto-rickshaw passes), then final level again
+THUMBNAIL: uploaded (Windsor update_video_thumbnail); https://raw.githubusercontent.com/SharathKumar18/beyond-the-stack-videos/main/videos/2026-12-28-short-savings-vs-inflation-thumb.png
+THUMBNAIL LAYOUT: dark teal band near the top with white "YOUR SAVINGS" over amber "BUY LESS", tilted passbook lower left, grocery bag lower right with rice/oil/milk flying out upward, huge red "-₹3,670" at the bottom
+THUMBNAIL_TEXT: YOUR SAVINGS / BUY LESS / -₹3,670
+
+PERFORMANCE SNAPSHOT (28 Dec): last 5 uploads - Gold long (today) 1 view | Silver 65% Short 160 | ₹1 Crore Flat Short 88 | RBI 6% long 72 | WhatsApp SIM Short 81. Analytics (1 Nov-28 Dec, lags about 2 days): Iron Pillar b4_qg5UhHBc 1,267 views, 786 engaged, 56.9% watched; Uxw2MEVu1Uo 310 views, 39.1%, 1 comment, +1 sub; JYSRjE6vdVA 138 views, 45.7%, 1 comment; Dec Shorts not yet in analytics. Silver 65% (first day 160 views) is the best recent Short so far.
+
+steps_completed: topic file read, last 4 ledgers read, MY NOTE/MY VOICE check (none), research, recalculation in code, 5 hooks, script, advice check, voice (clone LIVELY B) + word check, SFX, visuals, QA x3, self-review x2, GitHub hosting, double-post guard, YouTube (Windsor), thumbnail, Instagram, Facebook, playlist, sources comment, audio language check, analytics, GitHub commit of script/working/scenes, Drive ledger, email
+steps_skipped: pinning the comment (API limitation)
+
+WORKING: anim/videos/2026-12-28-short-savings-vs-inflation/calc.py + calc_output.txt in the repo
+
+Sources:
+https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf
+https://www.outlookmoney.com/banking/banking-year-ender-2026-atm-charges-minimum-balance-rules-savings-account-interest-and-fd-rates
+https://www.caclubindia.com/articles/sbi-savings-account-interest-rate-2026-56148.asp
+https://visionias.in/current-affairs/upsc-daily-news-summary/article/2026-12-11/the-indian-express/economy/banks-hike-deposit-rates-why-this-may-not-protect-your-savings-from-inflation
+
+NEXT: SF35 - Why Is Gold Falling Even When Inflation Is High? (29 Dec 2026)
