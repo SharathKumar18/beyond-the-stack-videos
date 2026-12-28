@@ -1,0 +1,392 @@
+[
+ {
+  "text": "Ten grams of gold. In January, about ₹1.81 lakh.",
+  "tts": "Ten grams of gold. In January, about one lakh eighty-one thousand rupees.",
+  "gap": 0.3,
+  "key": 1
+ },
+ {
+  "text": "On Christmas Eve, about ₹1.29 lakh. Over ₹50,000 gone from one small bar.",
+  "tts": "On Christmas Eve, about one lakh twenty-nine thousand. Over fifty thousand rupees, gone from one small bar!",
+  "gap": 0.34,
+  "key": 1
+ },
+ {
+  "text": "That's a fall of about 29%, in eleven months.",
+  "tts": "That's a fall of about twenty-nine percent, in eleven months.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "And many homes in India grew up hearing one line. Gold never really falls.",
+  "tts": "And many homes in India grew up hearing one line. Gold never really falls.",
+  "gap": 0.36,
+  "key": 0
+ },
+ {
+  "text": "Today, that line goes on trial.",
+  "tts": "Today, that line goes on trial.",
+  "gap": 0.7,
+  "key": 0
+ },
+ {
+  "text": "I write software for a living, and I'm learning money with numbers, one question at a time.",
+  "tts": "I write software for a living, and I'm learning money with numbers, one question at a time.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "By the end, you'll see the three things that set gold's price in India, and which one moved.",
+  "tts": "By the end, you'll see the three things that set gold's price in India, and which one moved.",
+  "gap": 0.65,
+  "key": 0
+ },
+ {
+  "text": "First, the case for the line. It isn't silly.",
+  "tts": "First, the case for the line. It isn't silly.",
+  "gap": 0.26,
+  "key": 0
+ },
+ {
+  "text": "Gold has been bought for centuries, and nobody can print more of it like money.",
+  "tts": "Gold has been bought for centuries, and nobody can print more of it like money.",
+  "gap": 0.28,
+  "key": 0
+ },
+ {
+  "text": "Central banks still buy it. 675 tonnes by September this year, says the World Gold Council.",
+  "tts": "Central banks still buy it. Six hundred and seventy-five tonnes by September this year, says the World Gold Council.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "In late January, gold crossed $5,500 an ounce for the first time.",
+  "tts": "In late January, gold crossed five thousand five hundred dollars an ounce, for the first time!",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "That's why so many people see it as a safe place to keep value.",
+  "tts": "That's why so many people see it as a safe place to keep value.",
+  "gap": 0.7,
+  "key": 0
+ },
+ {
+  "text": "Now the case against. To test it, I rebuilt the price of ten grams from scratch.",
+  "tts": "Now the case against. To test it, I rebuilt the price of ten grams from scratch.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "Think of it as a small tower with three floors.",
+  "tts": "Think of it as a small tower, with three floors.",
+  "gap": 0.28,
+  "key": 0
+ },
+ {
+  "text": "The ground floor is the world price, in dollars, for one ounce. That's about 31 grams.",
+  "tts": "The ground floor is the world price, in dollars, for one ounce. That's about thirty-one grams.",
+  "gap": 0.26,
+  "key": 0
+ },
+ {
+  "text": "The second floor is the rupee. How many rupees one dollar costs.",
+  "tts": "The second floor is the rupee. How many rupees one dollar costs.",
+  "gap": 0.26,
+  "key": 0
+ },
+ {
+  "text": "The top floor is tax. Import duty when gold enters India, then 3% GST.",
+  "tts": "The top floor is tax. Import duty when gold enters India, then three percent GST.",
+  "gap": 0.3,
+  "key": 1
+ },
+ {
+  "text": "Multiply the floors together, and you get India's price.",
+  "tts": "Multiply the floors together, and you get India's price.",
+  "gap": 0.36,
+  "key": 0
+ },
+ {
+  "text": "With January's numbers, my tower gives ₹1,80,686. Reported prices were about ₹1.81 lakh.",
+  "tts": "With January's numbers, my tower gives one lakh, eighty thousand, six hundred and eighty-six. Reported prices were about one lakh eighty-one thousand.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "With Christmas Eve's numbers, it gives ₹1,29,022. Delhi's reported price was ₹1,28,800.",
+  "tts": "With Christmas Eve's numbers, it gives one lakh, twenty-nine thousand and twenty-two rupees. Delhi's reported price was one lakh, twenty-eight thousand, eight hundred.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "Close enough to trust the tower. So which floor fell?",
+  "tts": "Close enough to trust the tower. So, which floor fell?",
+  "gap": 0.7,
+  "key": 0
+ },
+ {
+  "text": "The ground floor crashed. The world price fell about 35%.",
+  "tts": "The ground floor crashed. The world price fell about thirty-five percent!",
+  "gap": 0.28,
+  "key": 0
+ },
+ {
+  "text": "From about $5,595 an ounce to about $3,643.",
+  "tts": "From about five thousand, five hundred and ninety-five dollars an ounce, to about three thousand, six hundred and forty-three.",
+  "gap": 0.32,
+  "key": 0
+ },
+ {
+  "text": "Why? Start with interest rates in America.",
+  "tts": "Why? Start with interest rates in America.",
+  "gap": 0.26,
+  "key": 0
+ },
+ {
+  "text": "When American bonds pay more, gold looks worse. Gold pays nothing while you hold it.",
+  "tts": "When American bonds pay more, gold looks worse. Gold pays nothing while you hold it.",
+  "gap": 0.28,
+  "key": 0
+ },
+ {
+  "text": "That's called opportunity cost. It's what you give up by choosing gold.",
+  "tts": "That's called opportunity cost. It's what you give up by choosing gold.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "This year, US bond yields rose, and the dollar got stronger.",
+  "tts": "This year, American bond yields rose, and the dollar got stronger.",
+  "gap": 0.26,
+  "key": 0
+ },
+ {
+  "text": "A strong dollar makes gold cost more for everyone else, so fewer people buy.",
+  "tts": "A strong dollar makes gold cost more for everyone else, so fewer people buy.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "But the World Gold Council says the biggest driver was how investors felt.",
+  "tts": "But the World Gold Council says the biggest driver was how investors felt.",
+  "gap": 0.28,
+  "key": 0
+ },
+ {
+  "text": "Investors piled in while prices rose. When the rise stopped, many sold together.",
+  "tts": "Investors piled in while prices rose. When the rise stopped, many sold together.",
+  "gap": 0.28,
+  "key": 0
+ },
+ {
+  "text": "And after a very fast climb, there's a lot of profit to cash in.",
+  "tts": "And after a very fast climb, there's a lot of profit to cash in.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "Rates, the dollar, and a crowd heading for the door.",
+  "tts": "Rates, the dollar, and a crowd heading for the door.",
+  "gap": 0.72,
+  "key": 0
+ },
+ {
+  "text": "Now the odd part. In India, the fall was smaller. 29%, not 35.",
+  "tts": "Now the odd part. In India, the fall was smaller. Twenty-nine percent, not thirty-five.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "The rupee floor rose a little. One dollar went from about ₹92 to ₹93.",
+  "tts": "The rupee floor rose a little. One dollar went from about ninety-two rupees, to ninety-three.",
+  "gap": 0.28,
+  "key": 0
+ },
+ {
+  "text": "And the tax floor jumped. On 13 May, import duty went from 6% to 15%.",
+  "tts": "And the tax floor jumped. On the thirteenth of May, import duty went from six percent, to fifteen.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "The government did it to cut gold imports and protect its dollar reserves.",
+  "tts": "The government did it to cut gold imports, and protect its dollar reserves.",
+  "gap": 0.5,
+  "key": 0
+ },
+ {
+  "text": "So the duty softened the fall. Without that change, ten grams would cost about ₹1.19 lakh today.",
+  "tts": "So the duty softened the fall. Without that change, ten grams would cost about one lakh nineteen thousand today!",
+  "gap": 0.32,
+  "key": 1
+ },
+ {
+  "text": "At the peak, the duty on ten grams was about ₹9,900.",
+  "tts": "At the peak, the duty on ten grams was about nine thousand nine hundred rupees.",
+  "gap": 0.26,
+  "key": 0
+ },
+ {
+  "text": "Today it's about ₹16,300. The price fell, and the tax still went up.",
+  "tts": "Today it's about sixteen thousand three hundred. The price fell, and the tax still went up.",
+  "gap": 0.7,
+  "key": 0
+ },
+ {
+  "text": "So what does the old line leave out? Three risks show up in the numbers.",
+  "tts": "So what does the old line leave out? Three risks show up in the numbers.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "One. A fall needs a bigger rise to undo it.",
+  "tts": "One. A fall needs a bigger rise to undo it.",
+  "gap": 0.26,
+  "key": 0
+ },
+ {
+  "text": "₹1 lakh of gold bought at January's top is worth about ₹71,400 now.",
+  "tts": "One lakh rupees of gold, bought at January's top, is worth about seventy-one thousand four hundred now.",
+  "gap": 0.28,
+  "key": 0
+ },
+ {
+  "text": "To get back to ₹1 lakh, the price has to rise about 40%, not 29.",
+  "tts": "To get back to one lakh, the price has to rise about forty percent, not twenty-nine!",
+  "gap": 0.36,
+  "key": 0
+ },
+ {
+  "text": "Two. Gold can swing hard. This year's swings came close to the 2008 record, the Council says.",
+  "tts": "Two. Gold can swing hard. This year's swings came close to the two thousand eight record, the Council says.",
+  "gap": 0.32,
+  "key": 0
+ },
+ {
+  "text": "Three. Forecasts can miss by a mile.",
+  "tts": "Three. Forecasts can miss by a mile.",
+  "gap": 0.26,
+  "key": 0
+ },
+ {
+  "text": "In February, J.P. Morgan said gold could reach $6,300 by the end of 2026.",
+  "tts": "In February, jay-pee Morgan said gold could reach six thousand three hundred dollars, by the end of twenty twenty-six.",
+  "gap": 0.28,
+  "key": 1
+ },
+ {
+  "text": "Gold is near $3,643. That's about 42% below that call.",
+  "tts": "Gold is near three thousand, six hundred and forty-three dollars. That's about forty-two percent below that call.",
+  "gap": 0.32,
+  "key": 0
+ },
+ {
+  "text": "And taxes move both ways. In 2024, duty was cut from 15% to 6%, and that top floor shrank.",
+  "tts": "And taxes move both ways. In twenty twenty-four, duty was cut from fifteen percent to six, and that top floor shrank.",
+  "gap": 0.72,
+  "key": 0
+ },
+ {
+  "text": "So what could happen next? I'm not guessing. Here's what one research group published.",
+  "tts": "So what could happen next? I'm not guessing. Here's what one research group published.",
+  "gap": 0.28,
+  "key": 0
+ },
+ {
+  "text": "On 10 December, the World Gold Council set out three scenarios for 2027. It says they aren't forecasts.",
+  "tts": "On the tenth of December, the World Gold Council set out three scenarios for twenty twenty-seven. It says they aren't forecasts.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "Baseline: gold stays within 5% of today, if conditions hold.",
+  "tts": "Baseline. Gold stays within five percent of today, if conditions hold.",
+  "gap": 0.26,
+  "key": 0
+ },
+ {
+  "text": "Downside: inflation stays stubborn, rates stay high, or the dollar stays strong. Gold falls another 10 to 15%.",
+  "tts": "Downside. Inflation stays stubborn, rates stay high, or the dollar stays strong. Gold falls another ten to fifteen percent.",
+  "gap": 0.26,
+  "key": 0
+ },
+ {
+  "text": "Upside: the economy slows or markets fall. Gold rises 10 to 20%, or more under severe stress.",
+  "tts": "Upside. The economy slows, or markets fall. Gold rises ten to twenty percent, or more under severe stress.",
+  "gap": 0.32,
+  "key": 0
+ },
+ {
+  "text": "On India's price today, with the rupee and tax unchanged, those numbers make a range.",
+  "tts": "On India's price today, with the rupee and tax unchanged, those numbers make a range.",
+  "gap": 0.4,
+  "key": 0
+ },
+ {
+  "text": "From about ₹1.10 lakh at the low end to about ₹1.55 lakh at the high end.",
+  "tts": "From about one lakh ten thousand at the low end, to about one lakh fifty-five thousand at the high end.",
+  "gap": 0.32,
+  "key": 0
+ },
+ {
+  "text": "The Council also expects central banks to keep buying, above their ten-year average of about 700 tonnes.",
+  "tts": "The Council also expects central banks to keep buying, above their ten-year average of about seven hundred tonnes.",
+  "gap": 0.26,
+  "key": 0
+ },
+ {
+  "text": "And it says India's tax and import rules will keep shaping demand here.",
+  "tts": "And it says India's tax and import rules will keep shaping demand here.",
+  "gap": 0.72,
+  "key": 0
+ },
+ {
+  "text": "So, the verdict on 'gold never really falls'.",
+  "tts": "So, the verdict on, gold never really falls.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "The facts say it does fall. This year, by more than a quarter in India, and a third worldwide.",
+  "tts": "The facts say it does fall. This year, by more than a quarter in India, and a third worldwide.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "And they show why. Gold's price here is a world price, a currency and a tax, stacked up.",
+  "tts": "And they show why. Gold's price here is a world price, a currency, and a tax, stacked up.",
+  "gap": 0.28,
+  "key": 0
+ },
+ {
+  "text": "Any floor can move. This year the bottom one fell, and the top one rose and softened it.",
+  "tts": "Any floor can move. This year the bottom one fell, and the top one rose, and softened it.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "The picture also changes with the day of buying. Someone who bought years earlier sees this year very differently.",
+  "tts": "The picture also changes with the day of buying. Someone who bought years earlier, sees this year very differently.",
+  "gap": 0.7,
+  "key": 0
+ },
+ {
+  "text": "In one line: three floors, and this year the world floor fell hardest.",
+  "tts": "In one line. Three floors, and this year, the world floor fell hardest.",
+  "gap": 0.55,
+  "key": 0
+ },
+ {
+  "text": "When your family last bought gold, did anyone look at the world price, or only the price board in the shop?",
+  "tts": "When your family last bought gold, did anyone look at the world price, or only the price board in the shop?",
+  "gap": 0.6,
+  "key": 1
+ },
+ {
+  "text": "If you'd like more of these, subscribe to Beyond The Stack.",
+  "tts": "If you'd like more of these, subscribe to Beyond The Stack.",
+  "gap": 0.0,
+  "key": 0
+ }
+]

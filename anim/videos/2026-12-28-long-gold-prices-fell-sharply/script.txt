@@ -1,0 +1,65 @@
+Ten grams of gold. In January, about ₹1.81 lakh.
+On Christmas Eve, about ₹1.29 lakh. Over ₹50,000 gone from one small bar.
+That's a fall of about 29%, in eleven months.
+And many homes in India grew up hearing one line. Gold never really falls.
+Today, that line goes on trial.
+I write software for a living, and I'm learning money with numbers, one question at a time.
+By the end, you'll see the three things that set gold's price in India, and which one moved.
+First, the case for the line. It isn't silly.
+Gold has been bought for centuries, and nobody can print more of it like money.
+Central banks still buy it. 675 tonnes by September this year, says the World Gold Council.
+In late January, gold crossed $5,500 an ounce for the first time.
+That's why so many people see it as a safe place to keep value.
+Now the case against. To test it, I rebuilt the price of ten grams from scratch.
+Think of it as a small tower with three floors.
+The ground floor is the world price, in dollars, for one ounce. That's about 31 grams.
+The second floor is the rupee. How many rupees one dollar costs.
+The top floor is tax. Import duty when gold enters India, then 3% GST.
+Multiply the floors together, and you get India's price.
+With January's numbers, my tower gives ₹1,80,686. Reported prices were about ₹1.81 lakh.
+With Christmas Eve's numbers, it gives ₹1,29,022. Delhi's reported price was ₹1,28,800.
+Close enough to trust the tower. So which floor fell?
+The ground floor crashed. The world price fell about 35%.
+From about $5,595 an ounce to about $3,643.
+Why? Start with interest rates in America.
+When American bonds pay more, gold looks worse. Gold pays nothing while you hold it.
+That's called opportunity cost. It's what you give up by choosing gold.
+This year, US bond yields rose, and the dollar got stronger.
+A strong dollar makes gold cost more for everyone else, so fewer people buy.
+But the World Gold Council says the biggest driver was how investors felt.
+Investors piled in while prices rose. When the rise stopped, many sold together.
+And after a very fast climb, there's a lot of profit to cash in.
+Rates, the dollar, and a crowd heading for the door.
+Now the odd part. In India, the fall was smaller. 29%, not 35.
+The rupee floor rose a little. One dollar went from about ₹92 to ₹93.
+And the tax floor jumped. On 13 May, import duty went from 6% to 15%.
+The government did it to cut gold imports and protect its dollar reserves.
+So the duty softened the fall. Without that change, ten grams would cost about ₹1.19 lakh today.
+At the peak, the duty on ten grams was about ₹9,900.
+Today it's about ₹16,300. The price fell, and the tax still went up.
+So what does the old line leave out? Three risks show up in the numbers.
+One. A fall needs a bigger rise to undo it.
+₹1 lakh of gold bought at January's top is worth about ₹71,400 now.
+To get back to ₹1 lakh, the price has to rise about 40%, not 29.
+Two. Gold can swing hard. This year's swings came close to the 2008 record, the Council says.
+Three. Forecasts can miss by a mile.
+In February, J.P. Morgan said gold could reach $6,300 by the end of 2026.
+Gold is near $3,643. That's about 42% below that call.
+And taxes move both ways. In 2024, duty was cut from 15% to 6%, and that top floor shrank.
+So what could happen next? I'm not guessing. Here's what one research group published.
+On 10 December, the World Gold Council set out three scenarios for 2027. It says they aren't forecasts.
+Baseline: gold stays within 5% of today, if conditions hold.
+Downside: inflation stays stubborn, rates stay high, or the dollar stays strong. Gold falls another 10 to 15%.
+Upside: the economy slows or markets fall. Gold rises 10 to 20%, or more under severe stress.
+On India's price today, with the rupee and tax unchanged, those numbers make a range.
+From about ₹1.10 lakh at the low end to about ₹1.55 lakh at the high end.
+The Council also expects central banks to keep buying, above their ten-year average of about 700 tonnes.
+And it says India's tax and import rules will keep shaping demand here.
+So, the verdict on 'gold never really falls'.
+The facts say it does fall. This year, by more than a quarter in India, and a third worldwide.
+And they show why. Gold's price here is a world price, a currency and a tax, stacked up.
+Any floor can move. This year the bottom one fell, and the top one rose and softened it.
+The picture also changes with the day of buying. Someone who bought years earlier sees this year very differently.
+In one line: three floors, and this year the world floor fell hardest.
+When your family last bought gold, did anyone look at the world price, or only the price board in the shop?
+If you'd like more of these, subscribe to Beyond The Stack.

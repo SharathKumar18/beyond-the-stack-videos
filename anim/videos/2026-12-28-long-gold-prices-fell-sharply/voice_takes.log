@@ -1,0 +1,144 @@
+0 0 True [] True 0.000 0.26 126 | 10 grams of gold. In January about 1 lakh 80 1000 rupees.
+0 1 True [] True 0.000 0.17 118 | 10 grams of gold in January about 1 lakh 81,000 rupees.
+0 2 True [] True 0.000 0.18 126 | 10 grams of gold in January about 1 lakh 80 1000 rupees
+1 0 False ['gone'] True 0.000 0.17 126 | On Christmas Eve about 1 lakh 29,000 over 50,000 rupees come from one small bar
+1 1 True [] True 0.000 0.37 121 | On Christmas Eve, about $1,29,000, over $50,000 rupees gone from one small bar...
+1 2 True [] True 0.000 0.18 133 | On Christmas Eve about 1 lakh 29,000. Over 50,000 rupees gone from one small bar.
+1 3 True [] True 0.000 0.16 125 | On Christmas Eve about $1,29,000. Over 50,000 rupees gone from one small bar.
+2 0 True [] True 0.000 0.07 118 | That's our fall of about 29% in 11 months.
+3 0 False ['hearing', 'up'] True 0.000 0.16 130 | and many homes in India grew appearing one line. Gold never really falls.
+3 1 True [] True 0.000 0.04 125 | and many homes in India grew up hearing one line, gold never really falls.
+4 0 True [] True 0.000 0.00 118 | Today that line goes on trial
+5 0 True [] True 0.000 0.31 113 | I write software for a living and I'm learning money with numbers one question at a time.
+6 0 True [] True 0.000 0.15 126 | By the end you'll see the three things that set gold's price in India and which one moved.
+7 0 False ['isnt'] True 0.000 0.20 115 | First, the case for the line, it is not silly.
+7 1 True [] True 0.000 0.30 117 | First, the case for the line, it isn't silly.
+8 0 True [] True 0.000 0.43 119 | Gold has been bought for centuries and nobody can print more of it like money.
+9 0 False ['tonnes'] True 0.000 0.42 116 | Central Banks still buy it, 675 tons by September this year, says the World Gold Council.
+9 1 False ['buy', 'it', 'tonnes'] True 0.000 0.29 126 | Central Banks still bite 675 tons by September this year, says the World Gold Council.
+9 2 False ['says', 'tonnes'] True 0.000 0.19 116 | Central banks still buy it. 675 tons by September this year, such as the World Gold Council.
+9 3 False ['banks', 'it', 'still', 'tonnes'] True 0.000 0.35 125 | Central Bank Steel buy at 675 tons by September this year. Says the World Gold Council.
+10 0 True [] True 0.000 0.19 122 | In late January, Gold crossed $5,500 an ounce for the first time.
+11 0 True [] True 0.000 0.18 119 | That's why so many people see it as a safe place to keep value.
+12 0 True [] True 0.000 0.40 122 | Now the case against to test it, I rebuilt the price of 10 grams from scratch.
+13 0 True [] True 0.000 0.09 128 | Think of it as a small tower with three floors.
+14 0 False ['ounce', 'world'] True 0.000 0.32 117 | The ground floor is the work price in dollars for 1 oz. That's about 31 grams.
+14 1 False ['ounce'] True 0.000 0.49 119 | The ground floor is the world price in dollars for 1 oz. That's about 31 grams.
+14 0 True [] True 0.000 0.19 121 | The ground floor is the world price in dollars for one ounce. That's about 31 grams
+15 0 True [] True 0.000 0.27 129 | The second floor is the rupee. How many rupees one dollar costs?
+16 0 True [] True 0.012 0.20 122 | The top floor is tax. Import duty when gold enters India, then 3% GST.
+16 1 False ['gst'] False 0.066 0.16 125 | The top floor is tax import duty when gold enters India then 3% GSST.
+16 2 False ['tax'] True 0.084 0.26 116 | The top floor is taxed. Import duty when gold enters India, then 3% GST.
+16 3 False ['gst', 'is', 'tax'] False 0.133 0.15 121 | The top floor stacks import duty when gold enters India then 3% GS50.
+16 4 False ['tax', 'then'] True 0.090 0.23 116 | The top floor is taxed. Import duty when gold enters India than 3% GST.
+16 5 False [] True 0.074 0.32 128 | The top floor is tax import duty when gold enters India then 3% GST.
+17 0 True [] True 0.000 0.09 126 | Multiply the floors together and you get India's price.
+18 0 True [] True 0.000 0.26 116 | With January's numbers, my tower gives 1 lakh 80,686. Reported prices were about 1 lakh 81,000.
+19 0 True [] True 0.000 0.14 124 | With Christmas Eve's numbers, it gives 1 lakhed 2009,022. Delhi's reported price was 1 lakhed 28,800
+20 0 True [] True 0.000 0.13 133 | Close enough to trust the tower. So which floor fell?
+21 0 True [] True 0.000 0.12 119 | The ground floor crashed, the world price fell about 35%.
+22 0 True [] True 0.000 0.30 121 | From about $5,595 an ounce to about $3,643.
+23 0 True [] True 0.000 0.09 128 | Why, start with interest rates in America.
+24 0 True [] True 0.000 0.19 118 | When American bonds pay more gold looks worse, gold pays nothing while you hold it.
+25 0 True [] True 0.000 0.09 118 | That's called opportunity cost. It's what you give up by choosing gold.
+26 0 False ['us'] True 0.000 0.49 119 | This year American bond yields rose and the dollar got stronger.
+26 1 False ['us'] True 0.000 0.18 119 | This year, American bond yields rose and the dollar got stronger.
+26 2 False ['us', 'yields'] True 0.000 0.32 114 | This year American bond eels rose and the dollar got stronger.
+26 3 False ['us'] True 0.000 0.25 121 | This year American bond yields rose and the dollar got stronger.
+27 0 False ['buy', 'dearer', 'fewer', 'strong'] True 0.000 0.21 114 | Ace, Trong dollar makes gold dealer for everyone else, so few people bye.
+27 1 False ['dearer', 'fewer', 'gold'] True 0.000 0.11 118 | A strong dollar makes cold deer for everyone else, so few of people will buy.
+27 2 False ['dearer', 'gold'] True 0.000 0.41 119 | A strong dollar makes cold dares for everyone else, so fewer people buy.
+27 3 False ['dearer', 'gold'] True 0.000 0.19 123 | A strong dollar makes cold data for everyone else so fewer people buy
+28 0 False ['mood'] True 0.000 0.23 124 | But the world gold council says the biggest driver was moved.
+28 1 False ['mood'] True 0.000 0.19 124 | But the World Gold Council says the biggest driver was moved.
+28 2 False ['mood'] True 0.000 0.19 118 | But the World Gold Council says the biggest driver was moved.
+28 3 False ['mood'] True 0.000 0.21 121 | But the world gold council says the biggest driver was moved.
+29 0 False ['while'] True 0.000 0.14 118 | Investors piled in wild prices rose when the rise stopped many sold together.
+29 1 False ['sold', 'while'] True 0.000 0.23 114 | Investors piled in wild prices rose when the rise stopped many soot together.
+29 2 True [] True 0.000 0.46 118 | Investors piled in while prices rose when the rise stopped many sold together.
+30 0 True [] True 0.000 0.12 128 | And after a very fast climb there's a lot of profit to cash in.
+31 0 True [] True 0.000 0.07 115 | rates the dollar in a crowd heading for the door
+32 0 True [] True 0.000 0.08 126 | Now the odd part in India the fall was smaller, 29% not 35%
+33 0 True [] True 0.000 0.08 114 | The rupee floor rose a little, 8 dollar went from about 92 rupees to 93.
+34 0 True [] True 0.000 0.15 117 | and the tax floor jumped on the 13th of May import duty went from 6% to 15%
+35 0 False ['did', 'it'] True 0.000 0.53 126 | The government needed to cut gold imports and protect its dollar reserves.
+35 1 True [] True 0.000 0.18 121 | The government did it to cut gold imports and protect its dollar reserves.
+36 0 False ['softened', 'tax'] True 0.000 0.22 136 | So, attacks soften the fall. Without that change, 10 grams would cost about 1 lakh 19,000 today.
+36 1 False ['softened', 'tax'] True 0.000 0.18 127 | So attacks soften the fall without that change 10 grams would cost about 1 lakh 19,000 today
+36 2 False ['softened', 'tax'] True 0.000 0.35 127 | So, attacks soften the fall. Without that change, 10 grams would cost about 1 lakh 19,000 today.
+36 3 False ['softened', 'tax'] True 0.000 0.42 122 | So attacks soften the fall. Without that change, 10 grams would cost about 1,19,000 today.
+37 0 True [] True 0.000 0.08 117 | At the peak, the duty on 10 grams was about 9,900 rupees.
+38 0 True [] True 0.000 0.16 132 | Today it's about 16,300. The price fell and the tax still went up.
+39 0 True [] True 0.000 0.17 121 | So what does the old line leave out? 3 risks show up in the numbers.
+40 0 False ['fall'] True 0.000 0.07 115 | One, if all needs a bigger rise to undo it.
+40 1 False ['fall'] True 0.000 0.05 119 | One A4 needs a bigger rise to undo it.
+40 2 True [] True 0.000 0.03 113 | One A fall needs a bigger rise to undo it.
+41 0 False ['januarys', 'top'] True 0.000 0.44 114 | One lakh rupees of gold bought at January stop is worth about 71400 now.
+41 1 False ['januarys', 'top'] True 0.000 0.24 118 | One lakh rupees of gold bought at January stop is worth about 71,400 now.
+41 2 False ['januarys', 'top'] True 0.000 0.10 118 | One lakh rupees of gold bought at January stop is worth about $71,400 now.
+41 3 True [] True 0.000 0.28 120 | One lakh rupees of gold bought at January's top is worth about $71,400 now.
+42 0 True [] True 0.000 0.10 140 | To get back to one lakh, the price has to rise about 40% not 29.
+43 0 True [] True 0.000 0.24 116 | Two gold can swing hard. This year's swings came close to the 2008 record the council says.
+44 0 False ['forecasts'] True 0.000 0.07 140 | 3 focus can miss by a mile
+44 1 False ['forecasts'] True 0.000 0.17 122 | 3. 4. Cass can miss by a mile.
+44 2 False ['can', 'forecasts', 'mile'] True 0.000 0.02 128 | 3. 4. Casc and miss by
+44 3 True [] True 0.000 0.14 127 | 3 forecasts can miss by a mile
+45 0 True [] True 0.000 0.14 126 | In February, J.P. Morgan said Gold could reach $6,300 by the end of 2026.
+45 1 False ['gold', 'j', 'p'] True 0.000 0.25 126 | In February, JP Morgan said court could reach $6,300 by the end of 2026.
+45 2 False ['j', 'p'] True 0.000 0.22 125 | In February, JP Morgan said Gold could reach $6,300 by the end of 2026.
+45 3 False ['j', 'p'] True 0.000 0.30 128 | In February, JP Morgan said Gold could reach $6,300 by the end of 2026.
+45 4 False ['j', 'p'] True 0.000 0.27 117 | In February, JP Morgan said gold could reach $6,300 by the end of 2026.
+45 5 False ['could', 'j', 'p', 'reach', 'said'] True 0.000 0.18 118 | In February, JP Morgan set Gold Court breach $6,300 by the end of 2026.
+46 0 True [] True 0.000 0.20 129 | Gold is near 360 or 3. That's about 42% below that call.
+47 0 False ['floor'] True 0.000 0.12 134 | and taxes move both ways. In 2024 duty was cut from 15% to 6 and the tax flow shrank
+47 1 False ['floor'] True 0.000 0.18 122 | and taxes move both ways. In 2024, duty was cut from 15% to 6 and the tax flow shrank
+47 2 False ['floor'] True 0.000 0.33 121 | and taxes move both ways. In 2024 duty was cut from 15% to 6% and the tax flow shrank.
+47 3 False ['floor'] True 0.000 0.42 126 | and taxes move both ways. In 2024, duty was cut from 15% to 6 and the tax flow shrank
+48 0 True [] True 0.000 0.15 132 | So, what could happen next? I'm not guessing. Here's what one research group published.
+49 0 False ['forecasts'] True 0.000 0.20 117 | On the 10th of December, World Gold Council set out 3 scenarios for 2027. It says they aren't forecast.
+49 1 True [] True 0.000 0.16 118 | On the 10th of December, the World Gold Council set out three scenarios for 2027. It says they aren't forecasts.
+50 0 True [] True 0.000 0.20 124 | baseline, gold stays within 5% of today if conditions hold.
+51 0 False ['gold', 'to'] True 0.000 0.09 118 | Downside inflation stays stubborn, rates stay high or the dollar stays strong. Cold falls another 10-15%.
+51 1 False ['to'] True 0.000 0.10 118 | Downside, inflation stays stubborn, rates stay high or the dollar stays strong. Gold falls another 10-15%.
+51 2 True [] True 0.000 0.35 121 | Downside inflation stays stubborn rates stay high or the dollar stays strong gold falls another 10 to 15 percent
+52 0 False ['markets', 'to'] True 0.000 0.21 121 | Upside the economy slows or mark is fall, gold rises 10-20% or more under severe stress.
+52 1 False ['to'] True 0.000 0.27 120 | Upside the economy slows or markets fall, gold rises 10-20% or more under severe stress.
+52 2 False ['gold', 'to'] True 0.000 0.29 118 | Upside the economy slows or markets fall, goal rises 10-20% or more under severe stress.
+52 3 False ['to'] True 0.000 0.28 115 | Upside the economy slows or markets fall, gold rises 10-20% or more under severe stress.
+53 0 True [] True 0.000 0.08 118 | On India's price today with the rupee and tax unchanged, those numbers make a range.
+54 0 True [] True 0.000 0.21 115 | From about 1 lakh 10,000 at the low end to about 1 lakh 50-5,000 at the high end
+55 0 True [] True 0.000 0.13 119 | The council also expects central banks to keep buying above their 10-year average of about 700 tons.
+56 0 True [] True 0.000 0.09 120 | and it says India's tax and import rules will keep shaping demand here.
+57 0 True [] True 0.000 0.13 114 | So the verdict on gold never really falls.
+58 0 False ['facts'] True 0.000 0.16 110 | The fact say it does fall this year by more than a quarter in India and a third worldwide.
+58 1 True [] True 0.000 0.25 112 | The facts say it does fall. This year by more than a quarter in India and a third worldwide.
+59 0 False ['golds', 'world'] True 0.000 0.11 130 | and they show why gold price here is a war price, a currency and a tax stacked up
+59 1 False ['golds', 'tax'] True 0.000 0.44 126 | And they show why. Goals price here is a world price, a currency and attacks stacked up.
+59 2 False ['golds'] True 0.000 0.30 122 | And they show why gold price here is a world price, a currency and our tax stacked up
+59 3 False ['golds'] True 0.000 0.10 113 | and they show why gold price here is a world price, a currency and a tax stacked up.
+60 0 True [] True 0.000 0.41 121 | Any floor can move. This year the bottom one fell and the top one rose and softened it.
+61 0 True [] True 0.000 0.21 124 | The picture also changes with the day of buying. Someone who bought years earlier sees this year very differently.
+62 0 True [] True 0.000 0.09 129 | In one line, three floors and this year the world floor fell hardest.
+63 0 False ['did'] True 0.000 0.43 126 | When your family last bought gold, anyone look at the world price or only the shops rate board.
+63 1 False ['board', 'rate', 'shops'] True 0.000 0.20 122 | When your family last bought gold, did anyone look at the world price or only the shop straightboard?
+63 2 False ['rate', 'shops'] True 0.000 0.20 125 | When your family last bought gold, did anyone look at the world price or only the shop straight board?
+63 3 False ['board', 'rate'] True 0.000 0.26 126 | When your family last bought gold, did anyone look at the world price or only the shops, redboard?
+64 0 False ['beyond'] True 0.000 0.25 124 | If you'd like more of these, subscribe to be on the stack.
+64 1 True [] True 0.000 0.10 133 | If you'd like more of these, subscribe to Beyond the Stack.
+28 0 True [] True 0.000 0.30 122 | But the world gold council says the biggest driver was how investors felt.
+33 0 False ['dollar'] True 0.000 0.15 116 | The rupee floor rose a little. $1 went from about 92 rupees to 93.
+33 1 True [] True 0.000 0.08 123 | The rupee floor rose a little. One dollar went from about 92 rupees to 93.
+36 0 True [] True 0.000 0.17 119 | So the duty softened to fall. Without that change, 10 grams would cost about 1 lakh, 19,000 today.
+36 1 True [] True 0.000 0.39 126 | So the duty softened the fall. Without that change, 10 grams would cost about 1 lakh 19,000 today.
+36 2 False ['duty'] True 0.000 0.19 122 | So the duties softened the fall without that change 10 grams would cost about 1,19,000 today.
+36 3 False ['cost'] True 0.000 0.15 136 | So the duty softened the fall. Without that change, 10 grams would cause us about 1 lakh 19,000 today.
+46 0 True [] True 0.000 0.17 119 | Gold is near $3643. That's about 42% below that call.
+47 0 False ['move'] True 0.000 0.19 122 | and taxes moved both ways in 2024 duty was cut from 15% to 6 and that top floor shrank
+47 1 True [] True 0.000 0.26 124 | and taxes move both ways. In 2024 duty was cut from 15% to 6 and that top floor shrank.
+54 0 True [] True 0.000 0.15 116 | from about 1 lakh 10,000 at the low end to about 1 lakh 55,000 at the high end.
+63 0 False ['board'] True 0.000 0.22 118 | When your family last bought gold, did anyone look at the world price or only the price bought in the shop?
+63 1 True [] True 0.000 0.12 126 | When your family last bought gold, did anyone look at the world price or only the price board in the shop?
+63 2 False ['board'] True 0.000 0.09 120 | When your family last bought gold, did anyone look at the world price or only the price bought in the shop?
+63 3 True [] True 0.000 0.46 116 | When your family last bought gold, did anyone look at the world price or only the price board in the shop?
+19 0 True [] True 0.000 0.12 117 | With Christmas Eve's numbers, it gives 1 lakh 29,022 rupees. Delhi's reported price was 1 lakh 28,800
+27 0 True [] True 0.000 0.28 121 | A strong dollar makes gold cost more for everyone else so fewer people buy
