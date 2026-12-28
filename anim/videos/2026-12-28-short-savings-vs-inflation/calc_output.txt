@@ -1,0 +1,8 @@
+balance after 1 year (simple 2.5%): Rs 102,500
+cost of the same basket after prices rise 6.17%: Rs 106,170
+shortfall: Rs 3,670
+interest added Rs 2,500 vs price rise Rs 6,170 -> prices grew 2.47x faster
+real return: -3.46%  (buying power of Rs 1,02,500 in today's money: Rs 96,543)
+food: Rs 1,00,000 of food now Rs 109,040; 9.04/2.5 = 3.62x
+if interest credited quarterly: 2.524% -> Rs 102,524 (still Rs 3,646 short)
+rate needed just to keep pace: 6.17% = 2.5 times the savings rate

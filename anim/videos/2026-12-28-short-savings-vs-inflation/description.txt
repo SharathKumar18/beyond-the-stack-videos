@@ -1,0 +1,15 @@
+How can ₹1 lakh in a savings account earn interest all year and still buy less?
+
+Most big banks (SBI, HDFC Bank, ICICI Bank) pay 2.5% a year on regular savings balances (Dec 2026). That turns ₹1,00,000 into ₹1,02,500.
+But retail prices in India (CPI) were 6.17% higher in November 2026 than a year earlier (MoSPI, released 14 Dec 2026). The same things that cost ₹1,00,000 now cost about ₹1,06,170 — ₹3,670 more than the account holds. Food prices rose 9.04%.
+
+My own working: ₹1,02,500 a year later buys what about ₹96,543 bought before — a real return of about -3.5%.
+Example figures before tax. Rates and inflation change over time. General education, not financial advice. I'm Sharath, a software engineer learning money and explaining it simply.
+
+Sources:
+https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf
+https://www.outlookmoney.com/banking/banking-year-ender-2026-atm-charges-minimum-balance-rules-savings-account-interest-and-fd-rates
+https://www.caclubindia.com/articles/sbi-savings-account-interest-rate-2026-56148.asp
+https://visionias.in/current-affairs/upsc-daily-news-summary/article/2026-12-11/the-indian-express/economy/banks-hike-deposit-rates-why-this-may-not-protect-your-savings-from-inflation
+
+#didyouknow #personalfinance #money #india #inflation #savingsaccount #shorts

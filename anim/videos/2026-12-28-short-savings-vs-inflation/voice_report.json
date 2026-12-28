@@ -1,0 +1,278 @@
+{
+ "0": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l00_t0.wav",
+    "text": " How can one lack in your savings account earned into the early year and still by less?",
+    "ratio": 0.667,
+    "pitch": 130.4
+   },
+   {
+    "file": "/root/work/short/voice/l00_t1.wav",
+    "text": " How can one lack in your savings account earn interest all year and still by less?",
+    "ratio": 0.875,
+    "pitch": 118.8
+   },
+   {
+    "file": "/root/work/short/voice/l00_t2.wav",
+    "text": " How can one lack in your savings account earn interest all year and still buy less?",
+    "ratio": 0.938,
+    "pitch": 124.4
+   }
+  ],
+  "chosen": "/root/work/short/voice/l00_t2.wav"
+ },
+ "1": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l01_t0.wav",
+    "text": " You never touched it and the bank kept adding interest.",
+    "ratio": 1.0,
+    "pitch": 115.9
+   },
+   {
+    "file": "/root/work/short/voice/l01_t1.wav",
+    "text": " You never touched it and the bank kept adding interest.",
+    "ratio": 1.0,
+    "pitch": 127.7
+   },
+   {
+    "file": "/root/work/short/voice/l01_t2.wav",
+    "text": " You never touched it and the bank kept adding interest.",
+    "ratio": 1.0,
+    "pitch": 111.9
+   }
+  ],
+  "chosen": "/root/work/short/voice/l01_t1.wav"
+ },
+ "2": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l02_t0.wav",
+    "text": " Most big banks pay 2.5% so one lakh becomes 1 lakh 2500",
+    "ratio": 0.733,
+    "pitch": 120.6
+   },
+   {
+    "file": "/root/work/short/voice/l02_t1.wav",
+    "text": " Most big banks pay two and a half percent. So one lakh becomes one lakh to 500",
+    "ratio": 0.857,
+    "pitch": 125.7
+   },
+   {
+    "file": "/root/work/short/voice/l02_t2.wav",
+    "text": " Most big banks pay 2.5% so 1 lakh becomes 1 lakh 2500",
+    "ratio": 0.733,
+    "pitch": 123.1
+   }
+  ],
+  "chosen": null
+ },
+ "3": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l03_t0.wav",
+    "text": " but one rupee was lost",
+    "ratio": 0.8,
+    "pitch": 125.7
+   },
+   {
+    "file": "/root/work/short/voice/l03_t1.wav",
+    "text": " But one rupee is lost.",
+    "ratio": 0.6,
+    "pitch": 125.7
+   },
+   {
+    "file": "/root/work/short/voice/l03_t2.wav",
+    "text": " Not one rupee was lost.",
+    "ratio": 1.0,
+    "pitch": 118.2
+   }
+  ],
+  "chosen": "/root/work/short/voice/l03_t2.wav"
+ },
+ "4": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l04_t0.wav",
+    "text": " So, why does it buy less",
+    "ratio": 1.0,
+    "pitch": 141.2
+   },
+   {
+    "file": "/root/work/short/voice/l04_t1.wav",
+    "text": " So why does it buy less?",
+    "ratio": 1.0,
+    "pitch": 120.3
+   },
+   {
+    "file": "/root/work/short/voice/l04_t2.wav",
+    "text": " So why does it buy less?",
+    "ratio": 1.0,
+    "pitch": 111.6
+   }
+  ],
+  "chosen": "/root/work/short/voice/l04_t0.wav"
+ },
+ "5": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l05_t0.wav",
+    "text": " The answer is one word inflation",
+    "ratio": 1.0,
+    "pitch": 122.1
+   },
+   {
+    "file": "/root/work/short/voice/l05_t1.wav",
+    "text": " Tans is one word inflation.",
+    "ratio": 0.727,
+    "pitch": 126.3
+   },
+   {
+    "file": "/root/work/short/voice/l05_t2.wav",
+    "text": " The answer is one word inflation.",
+    "ratio": 1.0,
+    "pitch": 131.1
+   }
+  ],
+  "chosen": "/root/work/short/voice/l05_t2.wav"
+ },
+ "6": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l06_t0.wav",
+    "text": " In November, prices in India were 6.17% higher than a year earlier.",
+    "ratio": 0.857,
+    "pitch": 128.7
+   },
+   {
+    "file": "/root/work/short/voice/l06_t1.wav",
+    "text": " In November prices in India was 6.17% higher than I year earlier.",
+    "ratio": 0.714,
+    "pitch": 139.5
+   },
+   {
+    "file": "/root/work/short/voice/l06_t2.wav",
+    "text": " In November, prices in India were 6.17% higher than a year earlier.",
+    "ratio": 0.857,
+    "pitch": 126.3
+   }
+  ],
+  "chosen": null
+ },
+ "7": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l07_t0.wav",
+    "text": " So, what cost 1 lakh now costs about 1 lakh 6000?",
+    "ratio": 0.909,
+    "pitch": 122.1
+   },
+   {
+    "file": "/root/work/short/voice/l07_t1.wav",
+    "text": " So, what cost 1 lakh now costs about 1 lakh 6000?",
+    "ratio": 0.909,
+    "pitch": 125.7
+   },
+   {
+    "file": "/root/work/short/voice/l07_t2.wav",
+    "text": " So, what cost? One lakh now costs about one lakh six thousand.",
+    "ratio": 1.0,
+    "pitch": 113.2
+   }
+  ],
+  "chosen": "/root/work/short/voice/l07_t2.wav"
+ },
+ "8": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l08_t0.wav",
+    "text": " The bank added 2,500 prices took more than 6,000.",
+    "ratio": 0.667,
+    "pitch": 117.6
+   },
+   {
+    "file": "/root/work/short/voice/l08_t1.wav",
+    "text": " The bank added 2,500 prices took more than 6,000.",
+    "ratio": 0.667,
+    "pitch": 122.4
+   },
+   {
+    "file": "/root/work/short/voice/l08_t2.wav",
+    "text": " The bank added 2,500 prices took more than 6,000.",
+    "ratio": 0.667,
+    "pitch": 129.7
+   }
+  ],
+  "chosen": null
+ },
+ "9": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l09_t0.wav",
+    "text": " Follow this money series because food is even worse.",
+    "ratio": 1.0,
+    "pitch": 119.4
+   },
+   {
+    "file": "/root/work/short/voice/l09_t1.wav",
+    "text": " Follow this money series because food is even worse.",
+    "ratio": 1.0,
+    "pitch": 114.3
+   },
+   {
+    "file": "/root/work/short/voice/l09_t2.wav",
+    "text": " Follow this money series because food is even worse.",
+    "ratio": 1.0,
+    "pitch": 124.0
+   }
+  ],
+  "chosen": "/root/work/short/voice/l09_t2.wav"
+ },
+ "10": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l10_t0.wav",
+    "text": " Food prices rose 9% more than 3 times what your savings account earns.",
+    "ratio": 0.963,
+    "pitch": 117.6
+   },
+   {
+    "file": "/root/work/short/voice/l10_t1.wav",
+    "text": " Food prices rose 9% more than 3 times what your savings account earns.",
+    "ratio": 0.963,
+    "pitch": 120.0
+   },
+   {
+    "file": "/root/work/short/voice/l10_t2.wav",
+    "text": " Food prices rose 9% more than 3 times for your savings account",
+    "ratio": 0.846,
+    "pitch": 120.0
+   }
+  ],
+  "chosen": "/root/work/short/voice/l10_t1.wav"
+ },
+ "11": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l11_t0.wav",
+    "text": " So, what rate does your savings account pay you?",
+    "ratio": 1.0,
+    "pitch": 134.1
+   },
+   {
+    "file": "/root/work/short/voice/l11_t1.wav",
+    "text": " So what rate does your savings account pay you?",
+    "ratio": 1.0,
+    "pitch": 126.3
+   },
+   {
+    "file": "/root/work/short/voice/l11_t2.wav",
+    "text": " So, what rate does your savings account pay you?",
+    "ratio": 1.0,
+    "pitch": 137.9
+   }
+  ],
+  "chosen": "/root/work/short/voice/l11_t2.wav"
+ }
+}
