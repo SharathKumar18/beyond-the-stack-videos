@@ -182,7 +182,7 @@ def s5(c,t,k):   # one decision: track every rupee
     u=eo(seg(t,w(5,-5),w(5,-4)))
     if u>0: c.save(); c.translate(1500,560+300*(1-u)); box(c,-260,-300,520,600,PAP,12,u); box(c,-260,-300,520,80,OFFD,12,u); txt(c,'OFFICIAL PRICES',0,-246,38,(1,1,1),'Inter Display',True,a=u); [txt(c,s,-220,-150+q*70,40,DK,'Inter Display',True,al=0,a=u) for q,s in enumerate(('food  +','rent  +','travel +','bills  +'))]; c.restore()
     word(c,'ONE DECISION',CX,120,90,t,w(5,4))
-def s6(c,t,k):   # I'm Sharath, plain numbers
+def s6(c,t,k):   # narrator line, plain numbers
     bg(c,k); box(c,360,250,900,560,(.06,.06,.09),26); box(c,390,280,840,500,hexc('1A1D2A'),12); box(c,280,810,1060,40,hexc('8A8A96'),12)
     for q in range(8):
         u=seg(k,q*.25,q*.25+.25); s=('price = total / count','  for item in bag:','    old = item / (1+rate)','    extra += item - old','₹14,000 → ₹12,887','₹7,000  → ₹6,322','₹22,000 → ₹21,461','= plain numbers')[q]

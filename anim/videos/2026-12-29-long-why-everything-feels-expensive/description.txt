@@ -23,7 +23,7 @@ Chapters
 3:17 Clue 4: a home
 3:53 What the notebook shows
 
-Narrated by Sharath, a software engineer learning and explaining money in simple words. General education only, not financial advice. Prices and rates change; dates are given where they matter.
+Narrated by a software engineer learning and explaining money in simple words. General education only, not financial advice. Prices and rates change; dates are given where they matter.
 
 Sources:
 - MoSPI, Press Release of CPI for November 2026 (released 14 Dec 2026; base 2024=100; division rates, weights, index values, rent sub-index): https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf

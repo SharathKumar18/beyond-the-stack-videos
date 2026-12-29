@@ -20,7 +20,7 @@ Assumptions: the couple, their income and their spending split are an illustrati
 Chapters
 """ + '\n'.join(f'{ts(L[i]) if i else "0:00"} {n}' for i,n in ch) + """
 
-Narrated by Sharath, a software engineer learning and explaining money in simple words. General education only, not financial advice. Prices and rates change; dates are given where they matter.
+Narrated by a software engineer learning and explaining money in simple words. General education only, not financial advice. Prices and rates change; dates are given where they matter.
 
 """ + open('sources.txt').read().strip() + """
 
