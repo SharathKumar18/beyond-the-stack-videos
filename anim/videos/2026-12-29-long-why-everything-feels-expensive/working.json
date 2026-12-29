@@ -1,0 +1,71 @@
+{
+ "rates": {
+  "food": 8.64,
+  "restaurants": 10.73,
+  "rent": 2.51,
+  "transport": 5.98,
+  "clothing": 5.7,
+  "personal": 6.87,
+  "furnish": 4.6,
+  "health": 2.47,
+  "comm": 3.42,
+  "recreation": 2.98,
+  "education": 3.86,
+  "utilities": 4.36
+ },
+ "spend": {
+  "food": 14000,
+  "restaurants": 7000,
+  "rent": 22000,
+  "utilities": 3000,
+  "transport": 6000,
+  "comm": 1500,
+  "health": 2000,
+  "clothing": 3000,
+  "personal": 4500,
+  "furnish": 1500,
+  "recreation": 2000,
+  "education": 1500
+ },
+ "result": {
+  "spend": 68000,
+  "last_year": 64477,
+  "extra": 3523,
+  "personal_inflation": 5.46,
+  "utilities_rate": 4.36,
+  "extra_by_item": {
+   "food": 1113,
+   "restaurants": 678,
+   "rent": 539,
+   "transport": 339,
+   "personal": 289,
+   "clothing": 162,
+   "utilities": 125,
+   "furnish": 66,
+   "recreation": 58,
+   "education": 56,
+   "comm": 50,
+   "health": 48
+  },
+  "food_share_spend": 30.9,
+  "food_share_extra": 50.8,
+  "rent_share_spend": 32.4,
+  "rent_share_extra": 15.3,
+  "no_rent_inflation": 6.94,
+  "raise_9pct_takehome": 8100,
+  "savings_now": 22000,
+  "savings_if_no_raise": 18092,
+  "level_since_2024": 10.43,
+  "rs1000_2024_now": 1104,
+  "yoy_check": 6.17,
+  "level_path_6_3_0": [
+   1000,
+   1060,
+   1092,
+   1092
+  ],
+  "emi_1cr_850": 86782,
+  "emi_1cr_925": 91587,
+  "emi_diff": 4805
+ }
+}

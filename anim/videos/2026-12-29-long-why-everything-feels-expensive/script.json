@@ -1,0 +1,380 @@
+[
+ {
+  "text": "Same list. Same shop. Same month, one year later.",
+  "tts": "Same list. Same shop. Same month, one year later.",
+  "gap": 0.32,
+  "key": 1
+ },
+ {
+  "text": "Kavya's grocery bill is more than ₹1,100 higher, and she bought nothing new.",
+  "tts": "Kavya's grocery bill is more than eleven hundred rupees higher. And she bought nothing new!",
+  "gap": 0.34,
+  "key": 1
+ },
+ {
+  "text": "The official number says prices rose about six percent. Her kitchen feels louder than that.",
+  "tts": "The official number says prices rose about six percent. Her kitchen feels louder than that.",
+  "gap": 0.36,
+  "key": 0
+ },
+ {
+  "text": "Kavya tests software. Rohan works at an insurance office. They rent a flat in Pune.",
+  "tts": "Kavya tests software. Rohan works at an insurance office. They rent a flat in Pune.",
+  "gap": 0.28,
+  "key": 0
+ },
+ {
+  "text": "Together, they bring home ₹90,000 a month.",
+  "tts": "Together, they bring home ninety thousand rupees a month.",
+  "gap": 0.34,
+  "key": 0
+ },
+ {
+  "text": "In December, they make one decision. Track every rupee for a month, and set it against the official price numbers.",
+  "tts": "In December, they make one decision. Track every rupee for a month, and set it against the official price numbers.",
+  "gap": 0.62,
+  "key": 0
+ },
+ {
+  "text": "I'm Sharath. I build software, and I explain money the way I'm learning it, in plain numbers.",
+  "tts": "I'm Sharath. I build software, and I explain money the way I'm learning it, in plain numbers.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "By the end, you'll see why prices can feel faster than the official number, even when that number is true.",
+  "tts": "By the end, you'll see why prices can feel faster than the official number, even when that number is true.",
+  "gap": 0.7,
+  "key": 0
+ },
+ {
+  "text": "First, let's look at the official number.",
+  "tts": "First, let's look at the official number.",
+  "gap": 0.26,
+  "key": 0
+ },
+ {
+  "text": "Every month, the statistics ministry checks prices in over 1,400 markets and over 1,400 villages.",
+  "tts": "Every month, the statistics ministry checks prices in over fourteen hundred markets, and over fourteen hundred villages.",
+  "gap": 0.26,
+  "key": 0
+ },
+ {
+  "text": "It puts them in one basket, the consumer price index. Think of it as an average family's shopping bag.",
+  "tts": "It puts them in one basket, the consumer price index. Think of it as an average family's shopping bag.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "In November 2026, that bag cost 6.17% more than a year before.",
+  "tts": "In November twenty twenty-six, that bag cost six point one seven percent more than a year before.",
+  "gap": 0.32,
+  "key": 0
+ },
+ {
+  "text": "Food alone rose 9.04%. Onions more than doubled.",
+  "tts": "Food alone rose nine point oh four percent. Onions more than doubled!",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "And it crept up every month this year, from 2.74% in January.",
+  "tts": "And it crept up every month this year, from two point seven four percent in January.",
+  "gap": 0.28,
+  "key": 0
+ },
+ {
+  "text": "That's above six percent, the top of the central bank's comfort band.",
+  "tts": "That's above six percent, the top of the central bank's comfort band.",
+  "gap": 0.72,
+  "key": 0
+ },
+ {
+  "text": "Now, let's open Kavya's notebook.",
+  "tts": "Now, let's open Kavya's notebook.",
+  "gap": 0.26,
+  "key": 0
+ },
+ {
+  "text": "Groceries, ₹14,000. Eating out and delivery, ₹7,000. Rent, ₹22,000.",
+  "tts": "Groceries, fourteen thousand. Eating out and delivery, seven thousand. Rent, twenty-two thousand.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "Then travel, the phone, clothes and the rest. The month comes to ₹68,000.",
+  "tts": "Then travel, the phone, clothes and the rest. The month comes to sixty-eight thousand rupees.",
+  "gap": 0.32,
+  "key": 0
+ },
+ {
+  "text": "Each line in her notebook has its own official price change.",
+  "tts": "Each line in her notebook has its own official price change.",
+  "gap": 0.24,
+  "key": 0
+ },
+ {
+  "text": "So we can rebuild what the same month would have cost last December.",
+  "tts": "So we can rebuild what the same month would have cost last December.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "Groceries went up 8.64%. Eating out, 10.73%.",
+  "tts": "Groceries went up eight point six four percent. Eating out, ten point seven three!",
+  "gap": 0.28,
+  "key": 0
+ },
+ {
+  "text": "Rent, the biggest line, rose only 2.51%.",
+  "tts": "Rent, the biggest line, rose only two point five one percent.",
+  "gap": 0.36,
+  "key": 0
+ },
+ {
+  "text": "Run every line, and the same month cost ₹64,477 a year ago.",
+  "tts": "Run every line, and the same month cost sixty-four thousand, four hundred and seventy-seven rupees a year ago.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "That's ₹3,523 more, for exactly the same life.",
+  "tts": "That's three thousand, five hundred and twenty-three rupees more, for exactly the same life.",
+  "gap": 0.5,
+  "key": 0
+ },
+ {
+  "text": "Their own inflation? 5.46%.",
+  "tts": "Their own inflation? Five point four six percent.",
+  "gap": 0.34,
+  "key": 1
+ },
+ {
+  "text": "Lower than the official six. So why does it feel so much worse?",
+  "tts": "Lower than the official six. So why does it feel so much worse?",
+  "gap": 0.7,
+  "key": 0
+ },
+ {
+  "text": "Look at where the extra rupees came from.",
+  "tts": "Look at where the extra rupees came from.",
+  "gap": 0.28,
+  "key": 0
+ },
+ {
+  "text": "Food and eating out are under a third of their spending.",
+  "tts": "Food and eating out are under a third of their spending.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "But they made half of the extra money. ₹1,791 of it.",
+  "tts": "But they made half of the extra money. One thousand, seven hundred and ninety-one rupees of it!",
+  "gap": 0.32,
+  "key": 0
+ },
+ {
+  "text": "Rent is a third of their spending, and made only ₹539 of the rise.",
+  "tts": "Rent is a third of their spending, and made only five hundred and thirty-nine rupees of the rise.",
+  "gap": 0.32,
+  "key": 0
+ },
+ {
+  "text": "Rent leaves once a month, by bank transfer.",
+  "tts": "Rent leaves once a month, by bank transfer.",
+  "gap": 0.24,
+  "key": 0
+ },
+ {
+  "text": "Groceries happen every few days, at a counter, with the price right in front of you.",
+  "tts": "Groceries happen every few days, at a counter, with the price right in front of you.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "So the fastest rising prices are the ones they see most often.",
+  "tts": "So the fastest rising prices are the ones they see most often.",
+  "gap": 0.7,
+  "key": 0
+ },
+ {
+  "text": "Second clue. The bag never gets cheaper.",
+  "tts": "Second clue. The bag never gets cheaper.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "Six percent inflation doesn't mean prices go up six, then come back.",
+  "tts": "Six percent inflation doesn't mean prices go up six, then come back.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "Picture a staircase. Inflation is only the height of each step.",
+  "tts": "Picture a staircase. Inflation is only the height of each step.",
+  "gap": 0.28,
+  "key": 0
+ },
+ {
+  "text": "If it falls to three percent, the steps get shorter. You still go up.",
+  "tts": "If it falls to three percent, the steps get shorter. You still go up.",
+  "gap": 0.26,
+  "key": 0
+ },
+ {
+  "text": "Even at zero, you stay on the top step. You don't walk back down.",
+  "tts": "Even at zero, you stay on the top step. You don't walk back down.",
+  "gap": 0.32,
+  "key": 0
+ },
+ {
+  "text": "On the official index, ₹1,000 of shopping in 2024 now costs about ₹1,104.",
+  "tts": "On the official index, one thousand rupees of shopping in twenty twenty-four now costs about one thousand, one hundred and four.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "So even a calm year starts from a higher step.",
+  "tts": "So even a calm year starts from a higher step.",
+  "gap": 0.7,
+  "key": 0
+ },
+ {
+  "text": "The third clue is the raise, and when it arrives.",
+  "tts": "The third clue is the raise, and when it arrives.",
+  "gap": 0.26,
+  "key": 0
+ },
+ {
+  "text": "A large pay survey by Aon says the average salary in India rose 9% in 2026.",
+  "tts": "A large pay survey by Aon says the average salary in India rose nine percent in twenty twenty-six.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "If their pay matched that, nine beats 5.46. On paper, they come out ahead.",
+  "tts": "If their pay matched that, nine beats five point four six. On paper, they come out ahead.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "But it's an average across companies. Some people got more, some got less.",
+  "tts": "But it's an average across companies. Some people got more, some got less.",
+  "gap": 0.28,
+  "key": 0
+ },
+ {
+  "text": "And a raise arrives once a year. Prices move every single month.",
+  "tts": "And a raise arrives once a year. Prices move every single month.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "So for most of the year, the raise is old news, and every bill is fresh.",
+  "tts": "So for most of the year, the raise is old news, and every bill is fresh.",
+  "gap": 0.72,
+  "key": 0
+ },
+ {
+  "text": "Fourth clue, the biggest bill a family can sign. A home of its own.",
+  "tts": "Fourth clue, the biggest bill a family can sign. A home of its own.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "In the price index, most of housing is rent. And rent rose slowly.",
+  "tts": "In the price index, most of housing is rent. And rent rose slowly.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "Buying is a different story. Knight Frank says the average home loan rate went from 8.5% to 9.25% this year.",
+  "tts": "Buying is a different story. Knight Frank says the average home loan rate went from eight point five, to nine point two five percent this year.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "On a ₹1 crore loan over twenty years, the monthly payment goes from about ₹86,800 to ₹91,600.",
+  "tts": "On a one crore loan over twenty years, the monthly payment goes from about eighty-six thousand eight hundred, to ninety-one thousand six hundred.",
+  "gap": 0.32,
+  "key": 0
+ },
+ {
+  "text": "In Mumbai, Knight Frank estimates that payment takes 70% of a household's income. In Pune, 28%.",
+  "tts": "In Mumbai, Knight Frank estimates that payment takes seventy percent of a household's income. In Pune, twenty-eight.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "So a family that rents and a family that's buying can live through very different years.",
+  "tts": "So a family that rents and a family that's buying can live through very different years.",
+  "gap": 0.7,
+  "key": 0
+ },
+ {
+  "text": "Back at Kavya's table, the notebook is full.",
+  "tts": "Back at Kavya's table, the notebook is full.",
+  "gap": 0.28,
+  "key": 0
+ },
+ {
+  "text": "Take rent out of the same notebook, and the rise becomes 6.94%.",
+  "tts": "Take rent out of the same notebook, and the rise becomes six point nine four percent.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "Every home has its own inflation. It depends on what fills its bag.",
+  "tts": "Every home has its own inflation. It depends on what fills its bag.",
+  "gap": 0.7,
+  "key": 0
+ },
+ {
+  "text": "What the notebook shows is simple.",
+  "tts": "What the notebook shows is simple.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "Their month rose 5.46%, less than the headline. Yet food and eating out made half the increase.",
+  "tts": "Their month rose five point four six percent, less than the headline. Yet food and eating out made half the increase.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "The things bought every week rose fastest. The biggest bill, rent, rose slowest.",
+  "tts": "The things bought every week rose fastest. The biggest bill, rent, rose slowest.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "And prices climb in steps. They don't come back down.",
+  "tts": "And prices climb in steps. They don't come back down.",
+  "gap": 0.3,
+  "key": 0
+ },
+ {
+  "text": "It looks different for a family buying a home, or one that spends more on food.",
+  "tts": "It looks different for a family buying a home, or one that spends more on food.",
+  "gap": 0.6,
+  "key": 0
+ },
+ {
+  "text": "So the bag grows every month, the raise comes once, and the weekly things lead the climb.",
+  "tts": "So the bag grows every month, the raise comes once, and the weekly things lead the climb.",
+  "gap": 0.55,
+  "key": 0
+ },
+ {
+  "text": "In your home, which single bill has grown the most since last December?",
+  "tts": "In your home, which single bill has grown the most since last December?",
+  "gap": 0.5,
+  "key": 1
+ },
+ {
+  "text": "Beyond The Stack explains one money question at a time. Subscribe if you'd like the next one.",
+  "tts": "Beyond The Stack explains one money question at a time. Subscribe if you'd like the next one.",
+  "gap": 0.3,
+  "key": 0
+ }
+]

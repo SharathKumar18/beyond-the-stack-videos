@@ -1,0 +1,157 @@
+model /root/.faceless-shorts/clone/sherpa-onnx-zipvoice-zh-en-emilia/text_encoder.onnx /root/.faceless-shorts/clone/sherpa-onnx-zipvoice-zh-en-emilia/fm_decoder.onnx
+0 0 PASS miss=[] ok=True gap=0.000 lg=0.21 f0=125 | Same list, same shop, same month, one year later.
+0 1 PASS miss=[] ok=True gap=0.000 lg=0.24 f0=120 | same list, same shop, same month, one year later.
+0 2 PASS miss=[] ok=True gap=0.000 lg=0.21 f0=125 | Same list, same shop, same month, one year later.
+1 0 PASS miss=[] ok=True gap=0.000 lg=0.25 f0=130 | Kavey's grocery bill is of 113 rupees higher and she bought nothing new
+1 1 PASS miss=[] ok=True gap=0.000 lg=0.07 f0=114 | Kavya's grocery bill is 113 rupees higher and she bought nothing new
+1 2 PASS miss=[] ok=True gap=0.000 lg=0.30 f0=120 | Kaviya's grocery bill is 113 rupees higher and she bought nothing new.
+2 0 fail miss=['number', 'prices', 'says'] ok=True gap=0.000 lg=0.15 f0=120 | The official numbers as price is rose about 6% her kitchen feels louder than that.
+2 1 fail miss=['prices'] ok=True gap=0.000 lg=0.39 f0=128 | The official number says price is rose about 6%, her kitchen feels louder than that.
+2 2 PASS miss=[] ok=True gap=0.000 lg=0.18 f0=122 | The official number says prices rose about 6 percent. Her kitchen feels louder than that.
+3 0 PASS miss=[] ok=True gap=0.000 lg=0.19 f0=119 | Kavya tests software Rohan works at an insurance office, they rent a flat in Poona.
+4 0 PASS miss=[] ok=True gap=0.000 lg=0.03 f0=128 | Together they bring home 90,000 rupees a month.
+5 0 PASS miss=[] ok=True gap=0.000 lg=0.21 f0=122 | In December they make one decision, track every rupee for our month and set it against the official price numbers.
+6 0 PASS miss=[] ok=True gap=0.000 lg=0.18 f0=113 | I'm Sharath, I build software and I explain money the way I'm learning it in plain numbers.
+7 0 PASS miss=[] ok=True gap=0.000 lg=0.30 f0=126 | By the end you'll see why prices can feel faster than the official number even when that number is true.
+8 0 PASS miss=[] ok=True gap=0.000 lg=0.02 f0=122 | First official number
+9 0 PASS miss=[] ok=True gap=0.000 lg=0.48 f0=118 | Every month, the statistics ministry checks prices in over 1400 markets and over 1400 villages.
+10 0 fail miss=['familys'] ok=True gap=0.000 lg=0.22 f0=124 | It puts them in one basket, the consumer price index. Think of it as an average family shopping bag.
+10 1 fail miss=['familys'] ok=True gap=0.000 lg=0.07 f0=119 | It puts them in one basket the consumer price index think of it as an average family shopping bag.
+10 2 fail miss=['familys'] ok=True gap=0.000 lg=0.23 f0=118 | It puts them in one basket, the consumer price index, think of it as an average family shopping bag.
+10 3 fail miss=['familys'] ok=True gap=0.000 lg=0.09 f0=113 | It puts them in one basket the consumer price index. Think of it as an average family shopping bag.
+11 0 PASS miss=[] ok=True gap=0.000 lg=0.18 f0=117 | In November 2026, that bag cost 6.1% more than a year before.
+12 0 fail miss=['onions'] ok=True gap=0.000 lg=0.20 f0=125 | Food alone rose 9.4% and is more than doubled.
+12 1 PASS miss=[] ok=True gap=0.000 lg=0.18 f0=119 | Food alone rose 9.4% onions more than doubled
+13 0 PASS miss=[] ok=True gap=0.000 lg=0.14 f0=126 | And it crept up every month this year from 2.74% in January.
+14 0 PASS miss=[] ok=True gap=0.000 lg=0.35 f0=113 | That's above 6% the top of the central bank's comfort band.
+15 0 fail miss=['notebook'] ok=True gap=0.000 lg=0.00 f0=125 | Now, Kav
+15 1 fail miss=['now'] ok=True gap=0.000 lg=0.03 f0=136 | A cowass notebook.
+15 2 fail miss=['notebook'] ok=True gap=0.000 lg=0.01 f0=129 | Now, Kavis notebook
+15 3 fail miss=['notebook', 'now'] ok=True gap=0.000 lg=0.07 f0=126 | No kavis notebook
+16 0 fail miss=['groceries'] ok=True gap=0.000 lg=0.18 f0=120 | Prostris 14,000, eating out and delivery 7,000, rent 22,000,
+16 1 fail miss=['groceries', 'rent'] ok=True gap=0.000 lg=0.09 f0=119 | Crocaries 14,000, eating out and delivery 7,000, and 22,000.
+16 2 PASS miss=[] ok=True gap=0.000 lg=0.17 f0=126 | groceries 14,000 eating out and delivery 7,000 rent 22,000
+17 0 fail miss=['add', 'bills', 'clothes'] ok=True gap=0.000 lg=0.12 f0=124 | At travel, builds the phone close and the rest of the month comes to 68,000 rupees.
+17 1 fail miss=['add', 'bills', 'clothes'] ok=True gap=0.000 lg=0.31 f0=120 | At travel builds the phone close and the rest the month comes to 68,000 rupees.
+17 2 fail miss=['add', 'clothes'] ok=True gap=0.000 lg=0.34 f0=126 | At travel bills, the phone close and the rest, the month comes to 68,000 rupees.
+17 3 fail miss=['add', 'bills', 'clothes'] ok=True gap=0.000 lg=0.50 f0=126 | At travel builds the phone close and the rest the month comes to 68,000 rupees.
+18 0 PASS miss=[] ok=True gap=0.000 lg=0.07 f0=128 | Each line in her notebook has its own official price change.
+19 0 PASS miss=[] ok=True gap=0.000 lg=0.23 f0=122 | So we can rebuild what the same month would have cost last December.
+20 0 PASS miss=[] ok=True gap=0.000 lg=0.19 f0=129 | groceries went up 8.64% eating out 10.73%
+21 0 PASS miss=[] ok=True gap=0.000 lg=0.13 f0=123 | Rent the biggest line rose only 2.51%.
+22 0 PASS miss=[] ok=True gap=0.000 lg=0.19 f0=130 | Run every line and the same month cost 64,477 rupees a year ago.
+23 0 PASS miss=[] ok=True gap=0.000 lg=0.23 f0=121 | That's 3.523 rupees more for exactly the same life.
+24 0 PASS miss=[] ok=True gap=0.000 lg=0.09 f0=124 | Their own inflation 5, 4, 6 percent
+24 1 PASS miss=[] ok=True gap=0.000 lg=0.12 f0=124 | their own inflation 5.46%
+24 2 PASS miss=[] ok=True gap=0.000 lg=0.38 f0=133 | their own inflation 5.46%.
+25 0 PASS miss=[] ok=True gap=0.000 lg=0.38 f0=128 | lower than the official 6. So why does it feel so much worse?
+26 0 PASS miss=[] ok=True gap=0.000 lg=0.06 f0=132 | Look at where the extra rupees came from.
+27 0 PASS miss=[] ok=True gap=0.000 lg=0.19 f0=113 | food and eating out are under a third of their spending.
+28 0 PASS miss=[] ok=True gap=0.000 lg=0.41 f0=122 | But they made half of the extra money, 1791 rupees of it.
+29 0 PASS miss=[] ok=True gap=0.000 lg=0.13 f0=122 | Rent is a third of their spending and made only 539 rupees of the rise.
+30 0 fail miss=['rent'] ok=True gap=0.000 lg=0.11 f0=117 | "Trent Leaves Once a Month" by bank transfer.
+30 1 PASS miss=[] ok=True gap=0.000 lg=0.04 f0=121 | Rent leaves once a month by bank transfer.
+31 0 fail miss=['groceries'] ok=True gap=0.000 lg=0.21 f0=116 | Crossroads happen every few days at a counter with the price right in front of you.
+31 1 PASS miss=[] ok=True gap=0.000 lg=0.39 f0=122 | groceries happen every few days at a counter with the price right in front of you
+32 0 PASS miss=[] ok=True gap=0.000 lg=0.15 f0=121 | So, the fastest rising prices are the ones they see most often.
+33 0 PASS miss=[] ok=True gap=0.000 lg=0.12 f0=119 | Second clue, the bag never gets cheaper.
+34 0 PASS miss=[] ok=True gap=0.000 lg=0.47 f0=121 | 6% inflation doesn't mean prices go up 6, then come back.
+35 0 PASS miss=[] ok=True gap=0.000 lg=0.11 f0=134 | Picture as staircase, inflation is only the height of each step.
+36 0 fail miss=['climb'] ok=True gap=0.000 lg=0.16 f0=128 | If it falls to 3% the steps get shorter, you still clap.
+36 1 fail miss=['climb'] ok=True gap=0.000 lg=0.16 f0=125 | If it falls to 3% the steps get shorter, you still clap.
+36 2 fail miss=['climb'] ok=True gap=0.000 lg=0.14 f0=130 | If it falls to 3% the steps get shorter, you still clap.
+36 3 fail miss=['climb', 'you'] ok=True gap=0.000 lg=0.19 f0=134 | If it falls to 3% the steps get shorter is still clamped.
+37 0 PASS miss=[] ok=True gap=0.000 lg=0.16 f0=131 | Even at zero you stay on the top step you don't walk back down
+38 0 PASS miss=[] ok=True gap=0.000 lg=0.21 f0=119 | On the official index, 1000 rupees of shopping in 2024 now costs about 1,104.
+39 0 PASS miss=[] ok=True gap=0.000 lg=0.04 f0=126 | So even our calm year starts from a higher step.
+40 0 fail miss=['raise', 'third'] ok=True gap=0.000 lg=0.00 f0=128 | Thir clue the
+40 1 fail miss=['raise', 'third'] ok=True gap=0.000 lg=0.01 f0=117 | Sir, clue the rays
+40 2 fail miss=['clue', 'raise', 'third'] ok=True gap=0.000 lg=0.04 f0=122 | SIRCLU
+40 3 fail miss=['clue', 'third'] ok=True gap=0.000 lg=0.01 f0=124 | Start with the raise.
+41 0 fail miss=['pay', 'says'] ok=True gap=0.000 lg=0.15 f0=113 | A large-paced survey by Ansas, the average salary in India, rose 9% in 2026.
+41 1 fail miss=['pay', 'survey'] ok=True gap=0.000 lg=0.18 f0=130 | A large-paser wave by Aeon says the average salary in India rose 9% in 2026.
+41 2 PASS miss=[] ok=True gap=0.000 lg=0.24 f0=116 | A large pay survey by Aeon says the average salary in India rose 9% in 2026.
+42 0 fail miss=['matched', 'their', 'theyre'] ok=True gap=0.000 lg=0.12 f0=121 | If they pay match that 9 beats 5.46 on paper they are ahead.
+42 1 fail miss=['matched', 'theyre'] ok=True gap=0.000 lg=0.16 f0=124 | If their pay match that 9 beats 5.46 on paper that ahead
+42 2 fail miss=['theyre'] ok=True gap=0.000 lg=0.18 f0=126 | If their pay matched that 9 beats 5.46 on paper there ahead.
+42 3 fail miss=['matched', 'their', 'theyre'] ok=True gap=0.000 lg=0.20 f0=130 | If they pay match that 9 beats 5.46 on paper they are ahead.
+43 0 PASS miss=[] ok=True gap=0.000 lg=0.10 f0=135 | But it's an average across companies, some people got more, some got less.
+44 0 fail miss=['arrives'] ok=True gap=0.000 lg=0.22 f0=122 | and I raise a rise once a year, prices move every single month
+44 1 fail miss=['arrives'] ok=True gap=0.000 lg=0.07 f0=118 | and I raise the rise once a year, prices move every single month.
+44 2 fail miss=['arrives', 'raise'] ok=True gap=0.000 lg=0.20 f0=127 | and arrays arrived once a year, prices move every single month.
+44 3 PASS miss=[] ok=True gap=0.000 lg=0.06 f0=122 | and I raise arrives once a year prices move every single month.
+45 0 fail miss=['raise'] ok=True gap=0.000 lg=0.20 f0=130 | So, for most of the year, the race is old news and every bill is fresh.
+45 1 fail miss=['raise'] ok=True gap=0.000 lg=0.20 f0=132 | So for most of the year the race is old news and every bill is fresh.
+45 2 fail miss=['raise'] ok=True gap=0.000 lg=0.18 f0=126 | So for most of the year, the race is old news and every bill is fresh.
+45 3 fail miss=['raise'] ok=True gap=0.000 lg=0.27 f0=132 | So for most of the year the race is old news and every bill is fresh.
+46 0 fail miss=['fourth', 'home'] ok=True gap=0.000 lg=0.24 f0=127 | Both Clue and the biggest bill our family can sign.
+46 1 fail miss=['fourth', 'home'] ok=True gap=0.000 lg=0.06 f0=117 | 4th clue and the biggest bill a family can sign
+46 2 fail miss=['fourth', 'home'] ok=True gap=0.000 lg=0.06 f0=117 | 4th clue and the biggest bill our family can sign
+46 3 fail miss=['fourth', 'home'] ok=True gap=0.000 lg=0.07 f0=127 | 4th clue and the biggest bill our family can sign
+47 0 PASS miss=[] ok=True gap=0.000 lg=0.27 f0=126 | In the price index, most of housing is rent and rent rose slowly.
+48 0 fail miss=['knight'] ok=True gap=0.000 lg=0.21 f0=121 | Buying is a different story. Night Frank says the average home loan rate went from 8.5 to 9.25% this year.
+48 1 fail miss=['knight'] ok=True gap=0.000 lg=0.26 f0=117 | Buying is a different story, Night Frank says the average home loan rate went from 8.5 to 9.25% this year.
+48 2 fail miss=['knight'] ok=True gap=0.000 lg=0.21 f0=117 | Buying is a different story. Night Frank says the average home loan rate went from 8.5 to 9.25% this year.
+48 3 fail miss=['knight'] ok=True gap=0.000 lg=0.19 f0=112 | Buying is a different story, Night Frank says the average home loan rate went from 8.5 to 9.25% this year.
+49 0 PASS miss=[] ok=True gap=0.000 lg=0.22 f0=121 | On our one crawl loan over 20 years, the monthly payment goes from about 86,800 to 91600.
+50 0 fail miss=['knight'] ok=True gap=0.000 lg=0.19 f0=123 | In Mumbai, Night Frank estimates that payment takes 70% of our household's income in Poona 28.
+50 1 fail miss=['knight'] ok=True gap=0.000 lg=0.10 f0=124 | In Mumbai, night frank estimates that payment takes 70% of our household's income in Pune 28.
+50 2 fail miss=['knight'] ok=True gap=0.000 lg=0.12 f0=117 | In Mumbai, Night Frank estimates that payment takes 70% of our households income in Puna 28.
+50 3 fail miss=['knight', 'mumbai'] ok=True gap=0.000 lg=0.19 f0=121 | In movie night Frank estimates that payment takes 70% of our households income in Purna 28.
+51 0 fail miss=['rents', 'that'] ok=True gap=0.000 lg=0.19 f0=118 | So our family, the trends in our family that's buying can live through very different years.
+51 1 PASS miss=[] ok=True gap=0.000 lg=0.24 f0=122 | So, a family that rents and a family that's buying can live through very different years.
+52 0 PASS miss=[] ok=True gap=0.000 lg=0.04 f0=129 | Back at Kavya's table the notebook is full
+53 0 PASS miss=[] ok=True gap=0.000 lg=0.23 f0=113 | Take rent out of the same notebook and the rise becomes 6.94%.
+54 0 PASS miss=[] ok=True gap=0.000 lg=0.15 f0=125 | Every home has its own inflation. It depends on what fills its bag.
+55 0 PASS miss=[] ok=True gap=0.000 lg=0.02 f0=132 | What the notebook shows is simple.
+56 0 PASS miss=[] ok=True gap=0.000 lg=0.17 f0=122 | Their month rose 5.4% less than the headline, yet food and eating out made half the increase.
+57 0 PASS miss=[] ok=True gap=0.000 lg=0.34 f0=132 | The things bought every week rose fastest, the biggest bill rent rose slowest.
+58 0 fail miss=['climb', 'in'] ok=True gap=0.000 lg=0.05 f0=121 | and prices climbing steps they don't come back down.
+58 1 PASS miss=[] ok=True gap=0.000 lg=0.10 f0=133 | And prices climb in steps, they don't come back down.
+59 0 PASS miss=[] ok=True gap=0.000 lg=0.38 f0=120 | It looks different for a family buying a home or one that spends more on food.
+60 0 fail miss=['raise'] ok=True gap=0.000 lg=0.27 f0=128 | So the bag grows every month the race comes once and the weekly things lead the climb
+60 1 fail miss=['raise'] ok=True gap=0.000 lg=0.20 f0=122 | So the bag grows every month, the race comes once and the weekly things lead the climb.
+60 2 fail miss=['raise'] ok=True gap=0.000 lg=0.18 f0=119 | So the bag grows every month, the race comes once and the weekly things lead the climb.
+60 3 fail miss=['bag', 'raise'] ok=True gap=0.000 lg=0.54 f0=121 | So the back grows every month, the race comes once and the weekly things lead the climb.
+61 0 PASS miss=[] ok=True gap=0.000 lg=0.12 f0=132 | In your home, which single bill has grown the most since last December.
+61 1 PASS miss=[] ok=True gap=0.000 lg=0.06 f0=119 | in your home which single bill has grown the most since last December.
+61 2 PASS miss=[] ok=True gap=0.000 lg=0.10 f0=116 | In your home which single bill has grown the most since last December.
+62 0 fail miss=['stack'] ok=True gap=0.000 lg=0.42 f0=124 | Beyond this tag explains one money question at our time. Subscribe if you'd like the next one.
+62 1 PASS miss=[] ok=True gap=0.000 lg=0.10 f0=118 | Beyond the stack explains one money question at time. Subscribe if you'd like the next one.
+ALLDONE
+model /root/.faceless-shorts/clone/sherpa-onnx-zipvoice-zh-en-emilia/text_encoder.onnx /root/.faceless-shorts/clone/sherpa-onnx-zipvoice-zh-en-emilia/fm_decoder.onnx
+1 10 fail miss=['bill', 'grocery', '1113'] ok=True gap=0.000 lg=0.19 f0=118 | Kavi S. Gross, Shribail is 1-13, Rupi is higher and she bought nothing new.
+1 11 fail miss=['1113'] ok=True gap=0.000 lg=0.22 f0=121 | Kavi's grocery bill is 113 rupees higher and she bought nothing new
+1 12 fail miss=['1113'] ok=True gap=0.000 lg=0.35 f0=124 | Kavesh Grocery Bill is 113 rupees higher and she bought nothing new.
+8 10 PASS miss=[] ok=True gap=0.000 lg=0.02 f0=134 | First, let's look at the official number.
+11 10 fail miss=['6.17'] ok=True gap=0.000 lg=0.20 f0=119 | In November 2026 that bag cost 6.1 7% more than a year before.
+11 11 fail miss=['cost'] ok=True gap=0.000 lg=0.22 f0=123 | In November 2026, that bag costs 6.17% more than a year before.
+11 12 fail miss=['bag'] ok=True gap=0.000 lg=0.14 f0=116 | In November 2026, that back cost 6.17% more than a year before.
+12 10 fail miss=['onions'] ok=True gap=0.000 lg=0.36 f0=119 | food alone rose 9.04% and is more than doubled.
+12 11 PASS miss=[] ok=True gap=0.000 lg=0.21 f0=121 | Food alone rose 9.04% onions more than doubled
+15 10 PASS miss=[] ok=True gap=0.000 lg=0.14 f0=121 | Now let's open Kavya's notebook.
+17 10 fail miss=['clothes'] ok=True gap=0.000 lg=0.26 f0=127 | Then travel the phone, close and the rest. The month comes to 68,000 rupees.
+17 11 fail miss=['clothes'] ok=True gap=0.000 lg=0.19 f0=115 | Then travel the phone close and the rest. The month comes to 68,000 rupees.
+17 12 fail miss=['clothes'] ok=True gap=0.000 lg=0.20 f0=120 | Then travel the phone, close and the rest the month comes to 68,000 rupees.
+24 10 fail miss=['5.46'] ok=True gap=0.000 lg=0.19 f0=124 | Their own inflation 5, 4, 6 percent
+24 11 PASS miss=[] ok=True gap=0.000 lg=0.17 f0=124 | Their own inflation 5.46%
+36 10 PASS miss=[] ok=True gap=0.000 lg=0.22 f0=134 | If it falls to 3% the steps get shorter, you still go up.
+40 10 fail miss=['clue', 'raise', 'third'] ok=True gap=0.000 lg=0.02 f0=114 | that grew the race.
+40 11 fail miss=['clue', 'raise', 'third'] ok=True gap=0.000 lg=0.01 f0=110 | Sir, through the rays
+40 12 fail miss=['raise', 'third'] ok=True gap=0.000 lg=0.03 f0=127 | Sir, clue the race
+42 10 fail miss=['matched', 'their'] ok=True gap=0.000 lg=0.22 f0=126 | If they pay match that 9 beats 5.46 on paper they come out ahead.
+42 11 fail miss=['matched', 'their'] ok=True gap=0.000 lg=0.38 f0=121 | If they pay match that 9 beats 5.46 on paper they come out ahead.
+42 12 fail miss=['matched', 'their'] ok=True gap=0.000 lg=0.21 f0=127 | If they pay match that 9 beats 5.46 on paper they come out ahead.
+46 10 PASS miss=[] ok=True gap=0.000 lg=0.16 f0=119 | Fourth clue, the biggest bill our family can sign, a home of its own.
+56 10 fail miss=['5.46'] ok=True gap=0.000 lg=0.19 f0=124 | Their month rose 5-4-6% less than the headline, yet food and eating out made half the increase.
+56 11 fail miss=['their'] ok=True gap=0.000 lg=0.32 f0=118 | The month rose 5.46% less than the headline, yet food and eating out made half the increase.
+56 12 fail miss=['their'] ok=True gap=0.000 lg=0.17 f0=124 | The month rose 5.46% less than the headline yet food and eating out made half the increase.
+ALLDONE
+model /root/.faceless-shorts/clone/sherpa-onnx-zipvoice-zh-en-emilia/text_encoder.onnx /root/.faceless-shorts/clone/sherpa-onnx-zipvoice-zh-en-emilia/fm_decoder.onnx
+1 10 PASS miss=[] ok=True gap=0.000 lg=0.17 f0=128 | Kavi's grocery bill is more than 1100 rupees higher and she bought nothing new.
+ALLDONE
+model /root/.faceless-shorts/clone/sherpa-onnx-zipvoice-zh-en-emilia/text_encoder.onnx /root/.faceless-shorts/clone/sherpa-onnx-zipvoice-zh-en-emilia/fm_decoder.onnx
+40 10 fail miss=['raise'] ok=True gap=0.000 lg=0.08 f0=114 | The third clue is the race and when it arrives.
+40 11 fail miss=['raise'] ok=True gap=0.000 lg=0.13 f0=117 | The third clue is the race and when it arrives.
+40 12 fail miss=['raise'] ok=True gap=0.000 lg=0.20 f0=115 | The third clue is the race and when it arrives.
+ALLDONE
