@@ -1,0 +1,92 @@
+STATUS: PARTIAL. Video finished and hosted on GitHub; YouTube upload refused on all three routes (exact errors below). Sharath to upload manually.
+
+TOPIC CODE: LF29
+SKILL VERSION: 6.0
+FORMAT: 1. One family's month: Kavya (software tester) and Rohan (insurance office), an example couple renting in Pune, ₹90,000 take-home; their one decision is to track every rupee of December and set each line against the official price numbers; what follows is four clues (where the extra rupees came from, the price staircase, the raise, buying a home).
+OPENING LINE: Same list. Same shop. Same month, one year later.
+CLOSING LINE: In your home, which single bill has grown the most since last December?
+MAIN OBJECT: the couple's cloth (jute) shopping bag, followed through the film (counter, scale, staircase, many bags), with Kavya's notebook as the second object
+LEAD METAPHOR: prices climb a staircase; inflation is only the height of each step, so a lower rate means shorter steps, not a way back down
+MOTIONS: kirana counter with SAME LIST/SHOP/MONTH and calendar pop; till counting ₹12,887→₹14,000 with receipt printing; pressure cooker steam growing vs "official ≈6%" sign; Pune flat with the couple walking in; two salary phones and ₹90,000; notebook writing "every rupee" + official price sheet sliding up; laptop typing code that turns into rupee lines; two speedometers (official vs how it feels); measuring ruler "official number"; 1,407 market stalls and 1,465 village huts filling the screen; groceries flying into one "average bag"; bag on cream with 6.17% counter; onion doubling in size; month-by-month line Jan 2.74%→Nov 6.17%; comfort-band dial tipping past 6%; notebook zoom with pen; rows writing in with bag/takeaway box/house icons; nine rows with official % tags sticking on; clock rewinding to a DEC 2025 calendar; groceries vs takeaway box with +8.64%/+10.73%; house and rent block with slow +2.51%; counter rolling ₹68,000→₹64,477; last-year vs this-year bars with the red ₹3,523 slice; magnifier over the bag then 5.46% reveal; 5.46 vs 6.17 bars with tilting "?"; coins flying from the notebook into four jars; spending split bar (31/32/37) vs extra split bar (51/15/34); rent jars; December grid with one transfer mark + phone transfer and flying note; grocery grid with 15 marks + flashing price board; blinking eye with weekly/eating-out/rent tags; staircase building with the bag on top; ball going up with the "back down" path crossed out; step-height bracket; steps shortening to 3%; flat landing at 0% with crossed down-arrow; two ₹500 notes becoming ₹1,104 with a ₹100 note and coins; new calm staircase starting on the top step; raise envelope with rising arrow; Aon clipboard and +9%; 9 vs 5.46 bars "on paper"; 16 uneven raise bars around a 9% average line; one raise step vs twelve monthly price steps; faded raise card vs fresh bill cards popping; house with agreement paper; housing bar split rent vs bills; loan-rate dial 8.50→9.25%; ₹1 crore note stack + payment phone ₹86,782→₹91,587; Mumbai 70% vs Pune 28% bars with 50% line; renting vs buying roads with two walkers; couple at the table with the full notebook; rent row struck through and 5.46→6.94% counter; four different bags with their own % tags; FINDINGS stamp; pie filling to half; bag racing a slow house along two lanes; recap staircase "no way down"; home buyer and big-food family; three recap icons; five bill cards with "?"; closing bag on the top step.
+LOOK: fullframe-wide|clay|cloth shopping bag on a price staircase
+ORIGINAL WORK: own personal-inflation calculation (working.py, working.json) for an example household, using MoSPI's official CPI division rates for November 2026 (released 14 Dec 2026, base 2024=100): spending ₹68,000 (groceries 14,000 at 8.64%, eating out 7,000 at 10.73%, rent 22,000 at 2.51%, bills 3,000 at 4.36% derived from MoSPI weights, travel 6,000 at 5.98%, phone 1,500 at 3.42%, health 2,000 at 2.47%, clothes 3,000 at 5.70%, personal care 4,500 at 6.87%, furnishings 1,500 at 4.60%, recreation 2,000 at 2.98%, education 1,500 at 3.86%). Same month at last year's prices ₹64,477; extra ₹3,523; personal inflation 5.46% vs headline 6.17%. Food + eating out 30.9% of spending but 50.8% of the extra (₹1,791); rent 32.4% of spending, 15.3% of the extra (₹539). Without rent: 6.94%. Price level 110.43 (2024=100): ₹1,000 → ₹1,104. EMI check on ₹1 crore, 20 years: 8.50% ₹86,782, 9.25% ₹91,587 (matches Knight Frank's ₹91,587).
+KEY FINDING: In this example the couple's month rose 5.46%, less than the 6.17% headline, because rent (a third of their spending) rose only 2.51%; yet food and eating out, under a third of the spending, made half of the extra ₹3,523. The prices seen every few days rose fastest and the biggest bill rose slowest, and price levels climb in steps without coming back. It is different for a home without rent (6.94%), a family buying a home (loan rates 8.50%→9.25%), or one that spends more on food.
+SELF-REVIEW: 1 NO (built on this couple's notebook, the November 2026 CPI divisions and the rent-vs-food split) | 2 YES (one-family-month story vs myth on trial, investigation, race, live calculation; clay palette vs plum/navy/beige/light grid; shopping bag + staircase vs gold bar, loan road, ₹500 bundle, tiffin) | 3 A household's own inflation can be below the headline while it feels worse, because the items bought every few days (food 8.64%, eating out 10.73%) make half the extra money while rent, the biggest bill, rose 2.51% | 4 YES | 5 NO (script read once for advice; title kept; comparisons stop at the numbers) | 6 YES (63 full-frame pictures, about 55 different animations, clay + cream only, no presenter; people only in the story scenes) | 7 YES (no RBI/EMI or other short form in the narration; "the central bank" and "monthly payment" used; pauses 0.24-0.72 s by meaning with room tone). Note: whisper heard "raise" as "race" in lines 40/45/60 and "clothes" as "close" in line 17 on every take (homophones); kept.
+SHORT FORMS: none spoken (RBI, EMI, CPI avoided in the narration; captions use plain words)
+SCENES WITH A PERSON: 3 (couple arriving at their Pune flat, introduces the example family); 51 (renting vs buying walkers, shows two paths); 52 (couple at the table with the full notebook, back to the story)
+PLAYLIST: not added (not uploaded); intended Personal finance (PLc0EICOjlQNE)
+youtube_video_id: none
+AUDIO LANGUAGE: not set (not uploaded); set defaultAudioLanguage "en" after the manual upload
+SOURCES COMMENT: not posted (no video). Text = the Sources list below
+HOSTING: GitHub OK (HTTP 200, 18,304,202 bytes) + 8.9 MB -cdn copy
+video URL: https://raw.githubusercontent.com/SharathKumar18/beyond-the-stack-videos/main/videos/2026-12-29-long-why-everything-feels-expensive.mp4
+UPLOAD ATTEMPTS (exact errors):
+ 1. Zapier youtube_upload_video (GitHub URL): ('The server returned 429 (Too Many Requests)', 60)
+ 2. Zapier youtube_upload_video (jsDelivr -cdn URL, 8.9 MB): ('The server returned 429 (Too Many Requests)', 60)
+ 3. Windsor execute_action upload_video: "No youtube accounts are configured for sharathbhat04gmailcom. Select your accounts at https://onboard.windsor.ai?datasource=youtube ..."
+UPLOAD QUALITY: 1920x1080, 30 fps, H.264 High CRF 18 preset slow tune animation, AAC-LC 256k 48 kHz stereo, 4:41, 18.3 MB, -13.0 LUFS
+VISUALS: 63 full-frame pictures in Python/pycairo (engine/fullframe.py v6.0), all drawn new for this video; contact-sheet QA x4 + finished-video frame sheet
+PALETTE: clay ground only (C9826B/9A5547/5C2F30) + cream for number screens; amber lead, teal for official numbers, green for pay, red only for rises/losses
+THUMBNAIL: videos/2026-12-29-long-why-everything-feels-expensive-thumb.png (1280x720)
+THUMBNAIL LAYOUT: clay background with warm glow, big text on the left (white "WHY SO", amber "EXPENSIVE?", small "same list · same shop"), staircase rising to the right with the shopping bag on the top step and a red "+₹3,523" tag
+THUMBNAIL_TEXT: WHY SO / EXPENSIVE?
+VOICE: clone (ZipVoice full model, sherpa-onnx 1.12.30, 16 steps, guidance 1.0, speed 1.07, LIVELY B prompt unprocessed); about 100 takes, whisper base.en word + number check; lines 1, 8, 11, 12, 15, 17, 24, 36, 40, 42, 46, 56 re-voiced, re-worded or re-picked. VOICE SOURCE: private Drive, LIVELY B
+SFX: 12 (coin x2, click x2, paper x2, thud x3, whoosh x2, clack) at 0.12; finished mix -13.0 LUFS
+PERFORMANCE SNAPSHOT (last 5 uploads): best 167 (Silver Crashed 65% Short), worst 9 (Gold Prices Fell Sharply, long, 1 day old), average 78; RBI 6% long 77
+steps_completed: topic, research, original calculation, script, advice check, voice + word/number check, join + master, SFX, 63 scenes + QA, encode, thumbnail, GitHub hosting, repo commit, self-review
+steps_skipped: YouTube upload (3 routes refused), playlist, sources comment, audio language, thumbnail upload
+DURATION NOTE: 4:41 (783 words); the topic was finished there, nothing padded.
+TIME NOTE: voicing on 2 CPU cores took about 100 minutes, so the run passed 130 minutes while the scenes (finished earlier) were waiting for the voice; no fallback visuals were used.
+
+TITLE: Why Everything Feels Expensive: Inflation, Housing, Salaries and the Indian Middle Class
+TAGS: personal finance, money, india, did you know, inflation, cpi inflation india, cost of living, middle class india, why prices rise, salary vs inflation, home loan rates, personal inflation
+CATEGORY: 27 (Education) | made for kids: no | public | audio language: English
+
+SOURCES COMMENT (paste as a comment, then pin):
+Sources:
+- MoSPI, Press Release of CPI for November 2026 (released 14 Dec 2026; base 2024=100; division rates, weights, index values, rent sub-index): https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf
+- PIB, CPI and retail inflation for November 2026 (monthly trend Jan-Nov 2026, 1,407 markets and 1,465 villages): https://pib.gov.in/PressReleasePage.aspx?PRID=2349348
+- Item-level price changes, November 2026 (onion +117.87%, garlic, tomato): https://www.oquilia.com/news/retail-inflation-rises-to-6-17-percent-november-food-inflation-9-04
+- Inflation above the 6% upper tolerance limit (Swarajya, Dec 2026): https://swarajyamag.com/economy/indias-retail-inflation-rises-marginally-to-617-per-cent-in-november-remains-above-rbis-upper-tolerance-limit
+- Aon salary increase survey, 9% in 2026, 9.1% projected for 2027 (14 Oct 2026): https://www.aon.com/apac/in-the-press/asia-newsroom/2026/aon-study-finds-salaries-in-india-projected-to-fise-9-1-in-2027-employers-balance-growth-and-cost-pressures
+- Knight Frank Affordability Index 2026: home loan rate 8.50% to 9.25%, Mumbai 70%, Pune 28%, Rs 1 crore EMI Rs 91,587 (Free Press Journal, 23 Dec 2026): https://freepressjournal.in/mumbai/mumbai-housing-affordability-worsens-in-2026-as-home-loan-rates-hit-925-mmrs-emi-burden-reaches-70-of-household-income
+- Knight Frank Affordability Index 2026, all eight cities (The Hans India, 26 Dec 2026): https://www.thehansindia.com/business/emi-squeeze-makes-dream-home-harder-to-reach-1155883
+
+DESCRIPTION:
+If official inflation is about 6%, why does every grocery bill feel so much bigger?
+
+Kavya and Rohan (an example couple in Pune, ₹90,000 take-home a month) track every rupee of one December and set each line against the government's own price numbers for November 2026. This video follows their month and looks at four reasons prices can feel faster than the official number, even when that number is true.
+
+Our own calculation (example household, official CPI division rates for November 2026, year on year):
+• Their month: ₹68,000. The same month at last year's prices: about ₹64,477. That's ₹3,523 more for the same things.
+• Their own inflation: about 5.46%, lower than the headline 6.17%, because rent is a third of their spending and rent rose only 2.51%.
+• Food and eating out are about 31% of their spending, but about 51% of the extra money (₹1,791 of ₹3,523). Food rose 8.64% and restaurants 10.73%.
+• Take rent out of the same notebook and the rise becomes about 6.94%.
+• Price level: the CPI stood at 110.43 in November 2026 (2024 = 100), so ₹1,000 of 2024 shopping costs about ₹1,104. A lower inflation rate means slower rises, not lower prices.
+• Pay: Aon's survey puts the average salary increase in India at 9% in 2026. That is an average across companies; individual raises differ.
+• Buying a home: Knight Frank says the average home loan rate rose from 8.50% to 9.25% in 2026. On ₹1 crore over 20 years, the monthly payment goes from about ₹86,782 to ₹91,587. Its 2026 index puts the loan payment at 70% of household income in Mumbai and 28% in Pune.
+
+Assumptions: the couple, their income and their spending split are an illustration, not survey data. "Bills" uses the housing division without rent (about 4.36%, derived from MoSPI's weights). Results change with a different spending mix, a home loan, or more spent on food.
+
+Chapters
+0:00 Same list, ₹1,113 more
+0:38 The official number
+1:11 Kavya's notebook, line by line
+1:57 Clue 1: where the extra rupees came from
+2:23 Clue 2: prices climb in steps
+2:52 Clue 3: the raise
+3:17 Clue 4: a home
+3:53 What the notebook shows
+
+Narrated by Sharath, a software engineer learning and explaining money in simple words. General education only, not financial advice. Prices and rates change; dates are given where they matter.
+
+Sources:
+- MoSPI, Press Release of CPI for November 2026 (released 14 Dec 2026; base 2024=100; division rates, weights, index values, rent sub-index): https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf
+- PIB, CPI and retail inflation for November 2026 (monthly trend Jan-Nov 2026, 1,407 markets and 1,465 villages): https://pib.gov.in/PressReleasePage.aspx?PRID=2349348
+- Item-level price changes, November 2026 (onion +117.87%, garlic, tomato): https://www.oquilia.com/news/retail-inflation-rises-to-6-17-percent-november-food-inflation-9-04
+- Inflation above the 6% upper tolerance limit (Swarajya, Dec 2026): https://swarajyamag.com/economy/indias-retail-inflation-rises-marginally-to-617-per-cent-in-november-remains-above-rbis-upper-tolerance-limit
+- Aon salary increase survey, 9% in 2026, 9.1% projected for 2027 (14 Oct 2026): https://www.aon.com/apac/in-the-press/asia-newsroom/2026/aon-study-finds-salaries-in-india-projected-to-fise-9-1-in-2027-employers-balance-growth-and-cost-pressures
+- Knight Frank Affordability Index 2026: home loan rate 8.50% to 9.25%, Mumbai 70%, Pune 28%, Rs 1 crore EMI Rs 91,587 (Free Press Journal, 23 Dec 2026): https://freepressjournal.in/mumbai/mumbai-housing-affordability-worsens-in-2026-as-home-loan-rates-hit-925-mmrs-emi-burden-reaches-70-of-household-income
+- Knight Frank Affordability Index 2026, all eight cities (The Hans India, 26 Dec 2026): https://www.thehansindia.com/business/emi-squeeze-makes-dream-home-harder-to-reach-1155883
+
+#personalfinance #money #india #didyouknow #inflation #cpi #costofliving #middleclass
