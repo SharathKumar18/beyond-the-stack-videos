@@ -1,0 +1,87 @@
+SHORT-014 - DONE - Why Is Gold Falling Even When Inflation Is High? - 2026-12-31
+
+Date: 2026-12-31 (Thursday)
+TOPIC CODE: SF35 (SHORT TOPICS - Sharath's 70 topics, row 2026-12-31)
+TITLE: Why Is Gold Falling Even When Inflation Is High? #Shorts
+ORIGINAL TITLE: Why Is Gold Falling Even When Inflation Is High? (unchanged; still true: CPI 6.17% in Nov 2026, gold about 30% below its January peak)
+SKILL VERSION: 6.0
+STYLE: iron pillar pattern
+FORMAT: Follow the money (from the family's velvet gold box to a fixed deposit), with a race (rope pulley: groceries up, gold down) as the opening picture
+
+OPENING LINE: Prices in India are up over 6%. So why did ten grams of gold get ₹55,000 cheaper? (fall is ₹55,700; the line understates it slightly, labels show ₹55,700)
+HOOKS CONSIDERED:
+ 1. Prices in India are up over six percent. So why did ten grams of gold get fifty-five thousand rupees cheaper? (chosen)
+ 2. Why did the metal your family buys to beat rising prices lose thirty percent while prices rose?
+ 3. What if the gold in your locker fell while everything in your kitchen got dearer?
+ 4. Where did fifty-five thousand rupees go from ten grams of gold in a year of high prices?
+ 5. Central banks bought six hundred seventy-five tonnes of gold. Why did it still fall?
+REPEATED QUESTION: So why is gold falling while prices climb? (16.7 s)
+ANSWER LINE: One word. Interest. (19.4 s of 46.5 s = 42%)
+SUBSCRIBE LINE: Follow this money series, because the next fact sounds impossible. (34.0 s; small white bell + small "subscribe" caption while the gold coin rolls past jewellers' shutters)
+LATE SURPRISE: Central banks bought 675 tonnes of gold in nine months, and the price still fell. (37.7 s)
+CLOSING LINE: So how much gold is sitting in your home right now? (43.4 s; ends on the velvet box hanging from the pulley, the hook's first picture)
+
+FULL SCRIPT:
+1. Prices in India are up over 6%. So why did ten grams of gold get ₹55,000 cheaper?
+2. In January, those ten grams cost about ₹1.83 lakh. Now, about ₹1.27 lakh.
+3. And it's not the rupee. In dollars, gold fell even more.
+4. So why is gold falling while prices climb?
+5. One word. Interest.
+6. Rising prices pushed the RBI to raise its rate to 6%, and America raised rates too.
+7. Now a big bank's one-year fixed deposit pays 6.5%. Gold in your locker pays nothing, so money moves out of gold.
+8. Follow this money series, because the next fact sounds impossible.
+9. Central banks bought 675 tonnes of gold in nine months, and the price still fell.
+10. So how much gold is sitting in your home right now?
+
+LENGTH: 46.5 s audio, 46.7 s file
+MAIN OBJECT: a 10-gram gold coin in a red velvet box (hangs from the pulley, sits under the jeweller's chalkboard, in the steel home almirah, sends notes walking to the FD, back on the pulley at the end)
+LEAD VISUAL: wooden rope pulley: a basket of groceries with a "+₹" tag rises while the velvet gold box drops; green arrow up, red arrow down; "PRICES UP." then "GOLD DOWN?"
+MOTIONS (all new): pulley_rope_counterweight, notes_fly_from_box_counter (-₹55,700), chalkboard_duster_wipe_rewrite, note_stack_shrink_counter (₹1,83,000 -> ₹1,27,300), magnifier_sweep_rupee_coin, coins_slide_down_ramp_two_tags (INDIA -30% / DOLLARS -36%), coin_spin_on_table, rubber_stamp_slam_percent, dial_needle_push (5.5% -> 6%), arrows_rise_over_building, fd_certificate_coin_pop, almirah_doors_open, notes_walk_arc_box_to_fd, coin_roll_shutter_lane (subscribe), gold_bars_stack_counter (675 TONNES), price_tag_slides_down_rope; camera push in every picture
+LOOK: fullframe|forest|velvet gold box
+PALETTE: forest (2F8F6B/176049/0B3329) grounds + CREAM for number screens; amber numbers, dark green on cream, red only for losses (-₹55,700, ₹1,27,300 landing, STILL FELL)
+ORIGINAL INSIGHT: own calculation: a 6.5% FD (SBI 1-2 yr, from 15 Dec 2026) against 6.17% CPI is a real return of about +0.31%; on ₹1,27,300 that is about ₹8,274 a year, while gold pays ₹0. Gold needs a 43.8% rise to get back to ₹1,83,000. India fell 30.4%, dollars 35.6%.
+KEY FINDING: High inflation pushed central banks to raise rates (RBI 5.5% -> 6% on 4 Dec 2026; US Fed twice in 2026); deposits and bonds now pay more than gold's zero, and money moved out of gold even as central banks kept buying.
+
+SELF-REVIEW (script and finished video): 1 NO (gold price, CPI, RBI/FD rates and 675 tonnes only fit this title) | 2 YES (forest pulley/velvet box vs teal passbook, plum/navy silver, clay/sky flat; no approved-sample scenes) | 3 A 6.5% FD now beats 6.17% inflation by a hair (+0.31% real) while gold pays zero; that is the pull | 4 YES ("PRICES UP." over a moving pulley on frame 1) | 5 NO (facts only, no verdict) | 6 YES (18 full-screen pictures in 46.5 s, cuts every 1.5-3.5 s, 16 animations, one palette, calm lettering, no presenter; one jeweller in two scenes) | 7 YES (true question, no background run before the answer, question repeated 36%, answered 42%, subscribe once at 73% with a small bell, late 675-tonne surprise, closing question back to the hook object, 46.5 s) | 8 YES | 9 YES (RBI spoken as one word, checked by transcript slice, no gap > 0.06 s inside; pauses 0.26-0.50 s) | 10 YES
+
+SHORT FORMS: RBI as plain "RBI" (take 0 of round 2). FD spoken as "fixed deposit".
+SCENES WITH A PERSON: pictures 3-4 only - a jeweller beside the chalkboard (example), never speaking to camera
+
+PLAYLIST: Personal finance (PLc0EICOjlQNE) - added via Zapier (UExjMEVJQ09qbFFORS45RTgxNDRBMzUwRjQ0MDhC)
+youtube_video_id: 3gIqQDeOrFM
+youtube_video_url: https://www.youtube.com/shorts/3gIqQDeOrFM
+AUDIO LANGUAGE: en (set at upload through Zapier; read back after processing: defaultLanguage en, defaultAudioLanguage en, title/tags/category intact; no PUT needed)
+SOURCES COMMENT: posted (UgwY_fUUM6MXrOQ9Xv54AaABAg); pin link https://www.youtube.com/watch?v=3gIqQDeOrFM&lc=UgwY_fUUM6MXrOQ9Xv54AaABAg
+instagram_media_id: 18158801362532149
+facebook_post_id: SKIPPED - Windsor refused 3x: "No facebook_organic accounts are configured for sharathbhat04gmailcom. Select your accounts at https://onboard.windsor.ai?datasource=facebook_organic"
+HOSTING: GitHub (push to main OK)
+VIDEO URL: https://raw.githubusercontent.com/SharathKumar18/beyond-the-stack-videos/main/videos/2026-12-31-short-gold-falling-inflation.mp4
+UPLOAD QUALITY: 1080x1920, 30 fps, 46.7 s, 6.7 MB, libx264 slow / tune animation / CRF 18 / high / yuv420p, AAC-LC 256k 48 kHz stereo, faststart; -13.0 LUFS
+YOUTUBE UPLOAD: Windsor refused: "No youtube accounts are configured for sharathbhat04gmailcom. Select your accounts at https://onboard.windsor.ai?datasource=youtube"; Zapier youtube_upload_video succeeded (after double-post guard)
+VISUALS: 18 pictures, engine/fullframe.py v6.0 (pycairo) + looks.py character; 0 tables, 1 comparison scene (ramp, India vs dollars); QA: 4 contact-sheet rounds (fixed: velvet lid covering the coin, caption over the dial, small chalkboard/objects, counter landing on a wrong figure, ramp tags clipped) + start/middle/end frames of the final file
+VOICE: clone - full ZipVoice (sherpa-onnx 1.12.30, int8 text_encoder/fm_decoder of the full model), 16 steps, guidance 1.0, speed 1.07, 2 threads, lexicon from distill folder, vocos 24 kHz, prompt_lively_C.wav as-is (290684 bytes, sha256 checked); 3 takes per line (6 for lines 3 and 6), whisper base.en word check; rejected takes: "Pricing prices", "push", "good in your locker", missing "a"/"the"; line 3 takes sit at 160 Hz (others 133-147 Hz), the correct takes kept; trim 0.02/0.05 s, fades 0.01/0.04 s, RMS 0.13, gaps 0.26-0.50 s with -60 dB pink room tone; mastering chain as specified; narration -13.0 LUFS, final -13.0 LUFS
+VOICE SOURCE: private Drive, LIVELY C
+SFX: 5 synthetic at 0.12 (whoosh as notes fly, chime as the coin spins, snap on the stamp, thud as bars stack, whoosh as the price tag slides), then final level again
+THUMBNAIL: uploaded (Zapier youtube_update_video_thumbnail); https://raw.githubusercontent.com/SharathKumar18/beyond-the-stack-videos/main/videos/2026-12-31-short-gold-falling-inflation-thumb.png
+THUMBNAIL LAYOUT: dark forest band near the top with white "PRICES UP" over amber "GOLD DOWN?", big open velvet box with glinting coin centred on a wooden table, green arrow up left, red arrow down right, red "-₹55,700" at the bottom
+THUMBNAIL_TEXT: PRICES UP / GOLD DOWN? / -₹55,700
+
+PERFORMANCE SNAPSHOT (31 Dec): last 5 uploads (live counts) - Stocks/Gold/Bitcoin long (30 Dec) 9 | Everything Feels Expensive long (29 Dec) 152 | Savings vs Inflation Short (28 Dec) 63 | Gold Fell Sharply long (28 Dec) 92 | Silver 65% Short (27 Dec) 677. Analytics 1 Nov-31 Dec (lags ~2 days): Iron Pillar b4_qg5UhHBc 1,270 views, 788 engaged, 56.9% watched; Uxw2MEVu1Uo 310, 39.1%, +1 sub; Silver ai6GDIxtz8U 167 (analytics) / 677 (live), 39.9%; JYSRjE6vdVA 139, 45.7%; lx5ReaAcSJo 117, 21.9%, +4 subs.
+
+steps_completed: topic file read, recent ledgers read, MY NOTE/MY VOICE check (none), research, recalculation in code, 5 hooks, script, advice check, voice (clone LIVELY C) + word check + RBI gap check, SFX, visuals, QA x4, self-review x2, GitHub hosting, double-post guard (before and after), YouTube (Zapier), thumbnail, Instagram, playlist, sources comment, audio language check, analytics, GitHub commit of script/working/scenes, Drive ledger, email
+steps_skipped: Facebook (Windsor account not configured, 3 tries); Windsor YouTube upload (account not configured; Zapier used); pinning the comment (API limitation)
+
+WORKING: anim/videos/2026-12-31-short-gold-falling-inflation/calc.py + calc_output.txt in the repo
+
+Sources:
+https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf
+https://theprint.in/economy/silver-crosses-rs-4-lakh-kg-mark-in-delhi-gold-hits-new-record-of-rs-1-83-lakh-10g-2/2840333
+https://easternherald.com/market/gold-rate-today-december-29-2026/
+https://discoveryalert.com/analysis/gold-price-fed-rate-pressure-december-2026/
+https://abcnews.com/Business/gold-prices-plunged-17-year/story?id=139232405
+https://www.nationpress.com/business/gold-set-for-worst-year-since-2013-on-fed-hikes
+https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html
+https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026
+https://www.businessworld.in/article/sbi-raises-fd-rates-by-up-to-30-bps-from-december-15-638317
+
+NEXT: SF24 - How to Find Forgotten Bank Deposits in India (2 Jan 2027)
