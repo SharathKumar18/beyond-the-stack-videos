@@ -1,0 +1,134 @@
+0 0 True [] True 0.000 0.02 130 | One lakh rupees of silver bought last December.
+0 1 True [] True 0.000 0.09 137 | One lakh rupees of silver bought last December.
+0 2 True [] True 0.000 0.03 137 | One lakh rupees of silver bought last December.
+1 0 True [] True 0.000 0.38 145 | A month later it was worth about 1.8 lakh rupees. Today about 60-2600
+1 1 True [] True 0.000 0.26 144 | A month later it was worth about 1.8 lakh rupees. Today about 60-2600
+1 2 True [] True 0.000 0.08 139 | A month later it was worth about 1.8 lakh rupees. Today about 60-2600
+2 0 False ['coins'] True 0.000 0.10 124 | same coin, same jar, nobody touched them.
+2 1 True [] True 0.000 0.10 133 | same coins, same jar, nobody touched them.
+3 0 True [] True 0.000 0.20 157 | So what moves a metal this much this fast
+4 0 True [] True 0.000 0.09 136 | I build software for a living and I explain money the way I'm learning it with plain numbers.
+5 0 True [] True 0.000 0.21 134 | Today we start with one number, one lakh rupees and test what changes it.
+6 0 True [] True 0.000 0.14 126 | By the end, you'll see the one thing that makes silver swing far harder than gold.
+7 0 True [] True 0.000 0.15 140 | On 30 December 2025, India's commodity exchange priced a kilo of silver at about 2.3 to lakh rupees.
+8 0 True [] True 0.000 0.15 148 | An exchange is our market where traders buy and sell contracts for metals like this.
+9 0 True [] True 0.000 0.17 138 | So, one lakh rupees bought about 430 grams, that's our jar.
+10 0 False ['metal'] True 0.000 0.14 168 | These are price only sums, no making charges, no tax, no fees, just a matter.
+10 1 False ['metal'] True 0.000 0.15 130 | These are price only sums, no making charges, no tax, no fees, just the matter.
+10 2 True [] True 0.000 0.16 150 | These are price only sums, no making charges, no tax, no fees, just a metal.
+11 0 True [] True 0.000 0.10 157 | First test, who actually uses silver?
+12 0 True [] True 0.000 0.13 133 | In 2025, the world used about 1.13 billion ounces of it.
+13 0 True [] True 0.000 0.08 144 | 58% went into factories, electronics cars solar panels.
+13 1 True [] True 0.000 0.20 141 | 58% went into factories, electronics, cars, solar panels.
+13 2 False ['cars'] True 0.000 0.08 147 | 58% went into factories, electronics costs solar panels.
+13 3 True [] True 0.000 0.09 143 | 58% went into factories, electronics cars, solar panels,
+14 0 False ['jewellery'] True 0.000 0.13 140 | For gold, the same share is under 7%. Most gold goes into jewelry, coins and vaults.
+14 1 False ['jewellery'] True 0.000 0.41 138 | For gold, the same share is under 7%. Most gold goes into jewelry, coins and vaults.
+14 2 False ['jewellery', 'vaults'] True 0.000 0.09 161 | For gold, the same share is under 7%. Most gold goes into jewelry, coins and walls.
+14 3 False ['for'] True 0.000 0.14 150 | per gold, the same share is under 7%. Most gold goes into jewellery, coins and vaults.
+15 0 True [] True 0.000 0.13 140 | So silver has two jobs, it's a factory metal and it's a savings metal.
+16 0 False ['rope'] True 0.000 0.14 133 | Picture are roped, factories pull at one end, savers and traders at the other.
+16 1 False ['factories', 'pull'] True 0.000 0.26 134 | Picture our rope, factory spool at one end, savers and traders at the other.
+16 2 False ['factories', 'pull'] True 0.000 0.12 144 | Picture a rope, factory spool at one end, savers and traders at the other.
+16 3 True [] True 0.000 0.13 142 | Picture a rope, factories pull at one end, savers and traders at the other.
+17 0 True [] True 0.000 0.15 133 | The price is wherever the rope ends up.
+18 0 False ['thin'] True 0.000 0.26 144 | Solar panels are the famous part. Since silver lines on each cell carry the electricity.
+18 1 True [] True 0.000 0.45 148 | Solar panels are the famous part. Thin silver lines on each cell carry the electricity.
+19 0 True [] True 0.000 0.31 140 | In 2025, solar panels used about 186 million ounces. That's one ounce in every six.
+20 0 True [] True 0.000 0.16 152 | So, when silver got expensive, the factories pulled harder, right?
+21 0 True [] True 0.000 0.40 151 | not quite panel makers started using less silver per cell and some switched part of it to copper
+22 0 True [] True 0.000 0.14 124 | The World Silver Survey expects solar demand to drop about 19% in 2026.
+22 1 True [] True 0.000 0.29 137 | The World Silver Survey expects solar demand to drop about 19% in 2026.
+22 2 True [] True 0.000 0.18 139 | The World Silver Survey expects solar demand to drop about 19% in 2026.
+23 0 True [] True 0.000 0.14 134 | A high price can shrink the very demand that's supposed to hold it up.
+24 0 True [] True 0.000 0.03 135 | Second test the calendar.
+25 0 False ['kilo'] True 0.000 0.20 136 | In January 2026, the exchange price hit a record of about 4.2 lakh rupees iKilo.
+25 1 True [] True 0.000 0.32 147 | In January 2026, exchange price hit our record of about 4.2 lakh rupees a kilo.
+26 0 False ['our'] True 0.000 0.16 142 | Ajar would have been worth about 1 lakh 80,700 up 81% in about a month.
+26 1 False ['our'] True 0.000 0.13 128 | Ajah would have been worth about 1 lakh 18 700 up 81% in about a month
+26 2 True [] True 0.000 0.19 133 | Our jar would have been worth about 1 lakh, 80,700 up 81% in about a month.
+26 3 True [] True 0.000 0.18 128 | Our jar would have been worth about 1 lakh 80,700, up 81% in about a month.
+27 0 False ['rope'] True 0.000 0.02 142 | Then the ropes swung the other way.
+27 1 False ['rope'] True 0.000 0.02 142 | Then the ropes swung the other way.
+27 2 True [] True 0.000 0.03 149 | Then the rope swung the other way.
+28 0 True [] True 0.000 0.30 135 | By the 23rd of December, the kilo price was about $1.40 if $5,600.
+29 0 True [] True 0.000 0.26 145 | Our jar bought last December and never touched is now about 60, 2600.
+30 0 False ['januarys', 'top'] True 0.000 0.15 134 | and the same coins bought at January stop about 34,700.
+30 1 False ['januarys', 'top'] True 0.000 0.29 141 | and the same coins bought at January stock about $34,700.
+30 2 False ['januarys', 'top'] True 0.000 0.37 138 | And the same coins bought at January stopped about $34,700.
+30 3 False ['januarys', 'top'] True 0.000 0.18 141 | and the same coins bought at January stopped about 34,700.
+31 0 True [] True 0.000 0.01 144 | That's our fall of 65% from the record.
+32 0 False ['too'] True 0.000 0.16 132 | Gold fell from its January peak 2 but by about 29% not 65%
+32 1 True [] True 0.000 0.13 140 | Gold fell from its January peak too, but by about 29% not 65%.
+33 0 False ['year'] True 0.000 0.02 149 | Same here, same news, a very different ride.
+33 1 True [] True 0.000 0.15 158 | Same year, same news, a very different ride.
+34 0 True [] True 0.000 0.14 122 | That's what volatility means, how far and how fast a price swings.
+34 1 True [] True 0.000 0.14 132 | That's what volatility means, how far and how fast a price swings.
+34 2 True [] True 0.000 0.08 131 | That's what volatility means, how far and how fast a price swings.
+35 0 True [] True 0.000 0.06 141 | So, who pulled the rope that hard?
+36 0 True [] True 0.000 0.04 137 | Mostly the savers and traders, not the factories.
+37 0 True [] True 0.000 0.20 139 | Reports point to higher American interest rates as stronger dollar and money leaving silver funds.
+38 0 True [] True 0.000 0.43 147 | Silver pays no interest. When safe bonds pay more, holding silver means giving that interest up.
+39 0 False ['twelfth'] True 0.000 0.24 137 | and Silver's market is small. A year of Silver demand is worth about our 12th of a year of Gold demand.
+39 1 False ['twelfth'] True 0.000 0.14 145 | and silver's market is small. A year of silver demand is worth about a 12th of a year of gold demand.
+39 2 False ['twelfth'] True 0.000 0.26 139 | and Silver's Market is small. A year of Silver demand is worth about a 12th of a year of Gold demand.
+39 3 False ['twelfth'] True 0.000 0.32 137 | and silver's market is small. A year of silver demand is worth about a 12th of a year of gold demand.
+40 0 True [] True 0.000 0.40 141 | A small pool splashes more when the same rush of money jumps in.
+41 0 True [] True 0.000 0.20 146 | In dollars, silver went from about $122 an ounce in January to $38 in November.
+42 0 True [] True 0.000 0.15 131 | In India it fell a little less because the rupee weakened and import duty rose to 15% in May.
+43 0 False ['around'] True 0.000 0.21 136 | Third test, the wrapper on the silver.
+43 1 False ['test', 'third'] True 0.000 0.03 131 | 30s the wrapper around the silver.
+43 2 True [] True 0.000 0.07 132 | Third test, the wrapper around the silver.
+44 0 True [] True 0.000 0.27 138 | Coins and bars sit at home. A silver exchange traded fund holds the metal for you.
+45 0 True [] True 0.000 0.09 133 | Its units are bought and sold on the stock exchange like shares.
+46 0 True [] True 0.000 0.10 142 | The market regulators' rules say at least 95% goes into silver and silver linked assets.
+47 0 True [] True 0.000 0.13 145 | But in October 2025, these funds ran short of real silver to back new units.
+48 0 False ['traded'] True 0.000 0.05 140 | Some trade at 10% or more above the value of the silver inside.
+48 1 False ['traded'] True 0.000 0.16 140 | Some 3-10% or more above the value of the silver inside.
+48 2 False ['traded'] True 0.000 0.20 132 | Some 3-10% or more above the value of the silver inside.
+48 3 False ['traded'] True 0.000 0.15 136 | Some trade it 10% or more above the value of the silver inside.
+49 0 True [] True 0.000 0.14 140 | Pay 10% extra effort that gap closes one lakh becomes about 90,000,000 even if silver doesn't move.
+49 1 False ['gap', 'pay'] True 0.000 0.29 134 | We 10% extra and if that cap closes, one lakh becomes about 90,900 even if silver doesn't move.
+49 2 False ['gap'] True 0.000 0.39 141 | Pay 10% extra and if that cap closes one lakh becomes about 90-900 even if silver doesn't move.
+49 3 True [] True 0.000 0.34 138 | Pay 10% extra and if that gap closes, one lack becomes about 90-900 even if silver doesn't move.
+50 0 True [] True 0.000 0.15 130 | The price paid can drift away from the metal itself.
+51 0 True [] True 0.000 0.17 151 | So, what does the calculation show?
+52 0 True [] True 0.000 0.25 140 | The same 430 grams were worth anything from about 1 lakh 80,000 to 62,000 in one year.
+53 0 True [] True 0.000 0.11 135 | The silver didn't change, the rope did.
+53 1 True [] True 0.000 0.05 133 | The silver didn't change, the rope did.
+53 2 True [] True 0.000 0.16 142 | The silver didn't change, the rope did...
+54 0 True [] True 0.000 0.27 154 | Silver is used mostly by factories, yet in 2026 its price moved mostly with investors' money.
+55 0 True [] True 0.000 0.12 137 | That surprises people because useful metal sounds like a steady one.
+56 0 False ['for', 'or'] True 0.000 0.19 141 | The picture looks different over longer stretches of someone who bought before 2025's big rise.
+56 1 False ['for', 'or'] True 0.000 0.27 141 | The picture looks different over longer stretches of a someone who bought before 2025's big rise.
+56 2 False ['big', 'for', 'or'] True 0.000 0.27 156 | The picture looks different over longer stretches of someone who bought before 2025's pig rise.
+56 3 False ['for', 'or'] True 0.000 0.32 143 | The picture looks different over longer stretches of someone who bought before 2025's big rise.
+57 0 True [] True 0.000 0.04 147 | And none of these numbers says where the price goes next.
+58 0 True [] True 0.000 0.30 138 | two jobs, one rope, and a small market that money can swing hard.
+59 0 False ['coins', 'jewellery'] True 0.000 0.13 126 | When your family last bought silver, was it coin, jewelry or a fund? And do you remember the price?
+59 1 False ['jewellery'] True 0.000 0.20 137 | When your family last bought silver, was it coins, jewelry or a fund and do you remember the price?
+59 2 False ['jewellery'] True 0.000 0.43 140 | When your family last bought silver, was it coins, jewelry or a fund? And do you remember the price?
+59 3 False ['jewellery'] True 0.000 0.21 142 | When your family last bought silver, was it coins, jewelry or a fund and do you remember the price?
+60 0 True [] True 0.000 0.14 135 | If you'd like more calculations like this one, subscribing helps.
+16 0 False ['factories', 'traders', 'tug'] True 0.000 0.12 134 | picture a rope factory stuck at one end, savers and trays at the other.
+16 1 True [] True 0.000 0.36 140 | Picture our rope, factories tug at one end, savers and traders at the other.
+28 0 True [] True 0.000 0.16 136 | By the 23rd of December, the kilo price was about 1.46 lakh rupees.
+30 0 True [] True 0.000 0.16 134 | And the same coins bought at the January peak, about 34,700
+30 1 False ['at', 'bought', 'coins'] True 0.000 0.36 145 | and the same coin spotted the January peak about 34,700.
+30 2 True [] True 0.000 0.09 137 | and the same coins bought at the January peak about 30-4700.
+30 3 True [] True 0.000 0.15 138 | And the same coins bought at the January peak about 34,700
+39 0 False ['twelfth'] True 0.000 0.32 134 | and Silver's market is small. A year of silver demand is worth only about 1/12th of a year of gold demand.
+39 1 False ['twelfth'] True 0.000 0.07 138 | And Silver's market is small. A year of Silver demand is worth only about 1/12th of the year of Gold demand.
+39 2 False ['twelfth'] True 0.000 0.48 133 | and Silver's Market is small. A year of Silver demand is worth only about 1/12th of a year of Gold demand.
+39 3 False ['twelfth'] True 0.000 0.15 135 | And silver's market is small. A year of silver demand is worth only about 1/12th of a year of gold demand.
+48 0 False ['traded'] True 0.000 0.05 145 | Some trade it 10% or more above the value of the silver inside.
+48 1 False ['traded'] True 0.000 0.16 135 | Some trade at 10% or more above the value of the silver inside.
+48 2 False ['traded'] True 0.000 0.17 138 | Some trade at 10% or more above the value of the silver inside.
+48 3 False ['traded'] True 0.000 0.14 141 | Some trade at 10% or more above the value of the silver inside.
+56 0 False ['big'] True 0.000 0.27 140 | The picture looks different over longer stretches. It's also different for anyone who bought before 2025's pig rise.
+56 1 True [] True 0.000 0.48 141 | The picture looks different over longer stretches. It's also different for anyone who bought before 2025's Big Rise.
+49 0 True [] True 0.000 0.23 134 | Pay 10% extra and if that gap closes, one lakh becomes about 90,900 even if silver doesn't move.
+49 1 True [] True 0.000 0.21 136 | Pay 10% extra and if that gap closes, one lakh becomes about 90,900 even if silver doesn't move.
+49 2 True [] True 0.000 0.27 140 | Pay 10% extra and if that gap closes, one lakh becomes about 90,900 even if silver doesn't move.
+48 0 False ['priced'] True 0.000 0.06 130 | Some were price 10% or more above the value of the silver inside.
+48 1 True [] True 0.000 0.15 132 | Some were priced 10% or more above the value of the silver inside.

@@ -1,0 +1,44 @@
+{
+ "prices": {
+  "mcx_30dec2025": 232486,
+  "mcx_peak_jan2026": 420048,
+  "mcx_23dec2026": 145590,
+  "usd_29dec2025": 82.67,
+  "usd_29jan2026": 121.785,
+  "usd_low_25nov2026": 38.2,
+  "usd_23dec2026": 41.29,
+  "gold_peak_jan2026": 180686,
+  "gold_24dec2026": 129022,
+  "gold_spot_usd_24dec2026": 3642.95
+ },
+ "demand": {
+  "ag_total_2025_moz": 1130,
+  "ag_ind_2025_moz": 657.4,
+  "ag_pv_2025_moz": 186.6,
+  "ag_pv_2026f_moz": 151,
+  "au_total_2025_t": 5002,
+  "au_tech_2025_t": 322.8
+ },
+ "results": {
+  "grams_for_1lakh": 430.1,
+  "held_full_year": 62623,
+  "sold_at_peak": 180677,
+  "bought_at_peak_held": 34660,
+  "gold_bought_at_peak_held": 71407,
+  "range_same_coins": 118054,
+  "rise_to_peak_pct": 80.7,
+  "fall_from_peak_pct": 65.3,
+  "gold_fall_pct": 28.6,
+  "usd_fall_peak_to_low_pct": 68.6,
+  "etf_premium_10pct_vanishes": 90909,
+  "etf_premium_5_5pct_vanishes": 94787,
+  "ag_industrial_share_pct": 58.2,
+  "ag_pv_share_of_total_pct": 16.5,
+  "ag_pv_drop_2026_pct": 19.1,
+  "au_tech_share_pct": 6.5,
+  "needed_rise_to_peak_pct": 188.5,
+  "silver_year_usd_bn": 46.7,
+  "gold_year_usd_bn": 585.9,
+  "gold_to_silver_value_ratio": 12.6
+ }
+}

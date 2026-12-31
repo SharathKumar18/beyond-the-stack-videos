@@ -1,0 +1,12 @@
+import os,sys; os.environ['FULLFRAME_WIDE']='1'; sys.argv=['film.py','none']; os.environ['TIMING']='est_lines.json'
+exec(open('film.py').read().split("if __name__=='__main__':")[0])
+s=cairo.ImageSurface(cairo.FORMAT_RGB24,W,H); c=cairo.Context(s)
+grad(c,PL); glow(c,CX,560,700,(0.75,0.95,0.95),.35)
+big(c,'SILVER',CX,165,210,STEEL,SILD,depth=12)
+rope(c,120,1800,700,.5,0,teams=False,sag=30)
+silverjar(c,CX,1050,.9,1,0)
+c.save(); c.translate(330,560); c.rotate(-.08); box(c,-230,-110,460,220,hexc('2E7D4F'),26); txt(c,'+81%',0,52,150,(1,1,1),'Anton',False); c.restore()
+c.save(); c.translate(1590,560); c.rotate(.08); box(c,-230,-110,460,220,hexc('C0392B'),26); txt(c,'−65%',0,52,150,(1,1,1),'Anton',False); c.restore()
+txt(c,'in one month',330,740,50,(1,1,1),'Inter Display',True,sh=4); txt(c,'from the top',1590,740,50,(1,1,1),'Inter Display',True,sh=4)
+s.write_to_png('thumb_full.png')
+import cv2; im=cv2.imread('thumb_full.png'); cv2.imwrite('thumb.png',cv2.resize(im,(1280,720),interpolation=cv2.INTER_AREA))
