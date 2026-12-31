@@ -1,0 +1,56 @@
+STATUS: DONE. Uploaded and public on YouTube.
+
+TOPIC CODE: LF20
+SKILL VERSION: 6.0
+FORMAT: 7. Live calculation: start with one number (₹1,00,000 of silver bought on 30 Dec 2025, about 430 g) and run three tests on it: who uses silver, the calendar, the wrapper (coins vs silver fund).
+OPENING LINE: One lakh rupees of silver, bought last December.
+CLOSING LINE: When your family last bought silver, was it coins, jewellery or a fund, and do you remember the price?
+MAIN OBJECT: a glass jar of silver coins (430 g, what ₹1 lakh bought), followed through the film (growing, shrinking, on a pendulum, on the price line, on the range bar)
+LEAD METAPHOR: one rope, two teams: factories tug one end, savers and traders the other; the price is the knot
+MOTIONS: jar filling with coins next to a December calendar; jar swelling then shrinking with ₹1,80,000 / ₹62,600; "untouched" stamp; swinging jar pendulum (this much / this fast); laptop typing the jar sum; test cards popping; silver vs gold pendulums with different swings; 1 kg bar dropping onto ₹2,32,486; five trading screens with contracts flying; ₹500 notes flying into the jar; making charges / tax / fees struck through; coin ringed by question marks; 1.13 billion coins piling up; 58% pie with phone, car and solar panel rising; 6.5% gold pie with ring box, coins and vault; one coin splitting into factory metal and savings metal; rope stretching out with factory and vault teams; knot wandering as "price"; solar panel zoom with silver lines drawing on and current flowing; 186 million + six coins with one ringed (1 in 6); rope tugged toward factories; silver lines thinning and copper replacing them; 2025 vs 2026 bars with −19%; price tag rising while the panel shrinks; twelve month calendars popping; price line drawing up to ₹4.2 lakh; jar growing to ₹1,80,677 / +81%; rope swinging the other way; line falling to ₹1.46 lakh with 23 Dec calendar; jar shrinking to ₹62,623; peak ringed with tiny jar and ₹34,660; −65% bar filling red; silver vs gold fall bars; silver and gold bars riding big and small waves; VOLATILITY with speeding pendulum and how far / how fast arrows; rope jerking under WHO?; savers' team growing and winning; rates card, $ coin pulsing, bars leaving an open vault; jar with interest ₹0 vs bond filling with coins; gold $586 bn block vs silver $47 bn sliver (≈1/12); block dropping into small and big pools (big splash vs small); $122 counter falling to $38 with shrinking bar; $1 = ₹92.7 card and 15% duty gate lifting as a bar passes; bar being gift-wrapped (the wrapper); coins stacking in a house vs fund vault opening; units moving under a trading screen; 95% pie with 99.9% bars; vault emptying in October 2025; unit-price bar growing +10% over silver-inside bar; premium slice vanishing → ₹90,909; price tag drifting away from the bar on a dashed string; notebook typing the five results; jar sliding along the ₹62,623–₹1,80,677 range bar; still jar vs jerking rope; factories 58% bar vs investors' money bar; bar shaking under "useful / steady?"; long timeline with a small jar; price line ending in three dashed paths and "?"; three recap icons (two jobs, one rope, small pool splashing); coins / jewellery / fund for the question; closing jar.
+LOOK: fullframe-wide|teal|glass jar of silver coins on a tug-of-war rope
+ORIGINAL WORK: own live calculation and best/worst-case test (working.py, working.json): MCX silver ₹2,32,486/kg (30 Dec 2025) → ₹1,00,000 = 430.1 g; at the Jan 2026 record ₹4,20,048 = ₹1,80,677 (+80.7%); at ₹1,45,590 (23 Dec 2026) = ₹62,623 (−37.4%); bought at the record = ₹34,660 (−65.3%); gold over the same stretch −28.6% (₹1,80,686 → ₹1,29,022 rebuild, reported Delhi −29.6%); a 10% fund premium that closes = ₹90,909 (5.5% premium = ₹94,787); demand mix: silver industrial 657.4 of 1,130 Moz = 58.2%, solar 16.5% (1 in 6), solar −19.1% expected in 2026; gold technology 322.8 of 5,002 t = 6.5%; one year of demand at late-Dec 2026 prices: silver $46.7 bn vs gold $585.9 bn (ratio 12.6); dollar fall $121.785 → $38.20 = −68.6%.
+KEY FINDING: Silver is mostly a factory metal (58% of 2025 demand, against 6.5% for gold), yet in 2026 its price moved mostly with investors' money: the same 430 g were worth anything from about ₹1,80,700 to ₹62,600 within a year, while solar demand was actually shrinking because panel makers use less silver when it gets expensive. A smaller market (about a twelfth of gold's by value) swings further for the same rush of money. It looks different over longer periods or for anyone who bought before 2025's rise, and no figure here is a forecast.
+SELF-REVIEW: 1 NO (built on this jar, 2026's silver path, the 58%/6.5% split and the October 2025 fund premium) | 2 YES (live-calculation format vs story, myth on trial, investigation, race; teal palette vs clay/plum/navy/beige; coin jar + rope vs shopping bag, gold bar, loan road, ₹500 bundle) | 3 A metal used mostly by factories swung 81% up and 65% down in one year because investors, not factories, moved the price, and solar demand fell as the price rose | 4 YES | 5 NO (script read once for advice; title kept; comparisons stop at the numbers; the subscribe line is the only call to act) | 6 YES (61 full-frame pictures, about 55 different animations, teal + cream only, no presenter, no people; a few scenes hold 3-4 s between changes) | 7 YES (no short form spoken: "exchange traded fund", "the market regulator", "India's commodity exchange", "American interest rates"; pauses 0.26-0.70 s by meaning with room tone) | 8 YES (no name in narration, captions, on-screen text, thumbnail or description)
+SHORT FORMS: none spoken (ETF only as on-screen "SILVER ETF"; MCX, SEBI, US, RBI, EMI not voiced)
+SCENES WITH A PERSON: none
+PLAYLIST: Personal finance (PLc0EICOjlQNE), added
+youtube_video_id: eZrV1BH6yaE | https://www.youtube.com/watch?v=eZrV1BH6yaE
+AUDIO LANGUAGE: en (defaultLanguage en, defaultAudioLanguage en; checked after the snippet update: title and 12 tags unchanged)
+SOURCES COMMENT: posted, thread UgxYPyFbMDTKNIaE-yx4AaABAg, pin link https://www.youtube.com/watch?v=eZrV1BH6yaE&lc=UgxYPyFbMDTKNIaE-yx4AaABAg
+HOSTING: GitHub (HTTP 200, 21,096,611 bytes)
+video URL: https://raw.githubusercontent.com/SharathKumar18/beyond-the-stack-videos/main/videos/2026-12-31-long-silver-investment-explained.mp4
+UPLOAD: Zapier youtube_upload_video with the GitHub URL, first attempt (no error). Description re-saved once through videos.update to tidy the source labels.
+UPLOAD QUALITY: 1920x1080, 30 fps, H.264 High CRF 18 preset slow tune animation, AAC-LC 256k 48 kHz stereo, 4:47, 21.1 MB, -13.0 LUFS
+VISUALS: 61 full-frame pictures in Python/pycairo (engine/fullframe.py v6.0), all drawn new for this video; contact-sheet QA x3 + finished-video frame sheet
+PALETTE: teal ground only (2A7F78/134A4B/0A2A30) + cream for number screens; amber lead, silver greys, gold only for gold, green for gains, red only for losses
+THUMBNAIL: videos/2026-12-31-long-silver-investment-explained-thumb.png (1280x720), uploaded
+THUMBNAIL LAYOUT: centred symmetric: big silver "SILVER" across the top, coin jar in the middle on a rope that spans the frame, green "+81%" tag tilted left and red "−65%" tag tilted right
+THUMBNAIL_TEXT: SILVER / +81% / −65%
+VOICE: clone (ZipVoice full model, sherpa-onnx 1.12.30, 16 steps, guidance 1.0, speed 1.07, LIVELY C prompt unprocessed, checksum matched); about 110 takes, whisper base.en word check; lines 16, 28, 30, 39, 48, 49, 56 re-voiced or re-worded. Whisper wrote "jewellery" as "jewelry" (lines 14, 59) and "one twelfth" as "1/12th" (line 39): same words, kept. VOICE SOURCE: private Drive, LIVELY C
+SFX: 12 (coin x3, thud x2, click x2, whoosh x2, paper x2, clack) at 0.12; finished mix -13.0 LUFS
+PERFORMANCE SNAPSHOT (last 5 uploads before this one): best 648 (Silver Crashed 65% Short), worst 9 (Why Stocks, Gold and Bitcoin Fell Together, 1 day old), average 188; Why Everything Feels Expensive (long) 130; Gold Prices Fell Sharply (long) 92
+steps_completed: topic, research, original calculation, script, advice check, voice + word check, join + master, SFX, 61 scenes + QA, encode, thumbnail, GitHub hosting, double-post guard, YouTube upload, thumbnail upload, playlist, sources comment, audio language, repo commit, self-review
+steps_skipped: none
+DURATION NOTE: 4:47 (773 words); the topic was finished there, nothing padded.
+TIME NOTE: about 2 h 20 min in total; voicing on 2 CPU cores took about 75 minutes.
+
+TITLE: Silver Investment Explained: Industrial Demand, Price Volatility and Key Risks
+TAGS: personal finance, money, india, did you know, silver, silver price india, silver investment, silver etf, industrial demand, silver volatility, solar silver demand, gold vs silver
+CATEGORY: 27 (Education) | made for kids: no | public | audio language: English
+Sources:
+- Silver Institute, World Silver Survey 2026 (15 Apr 2026): https://silverinstitute.org/?p=20226
+- Solar silver demand 2025 and 2026 (pv magazine via IPMI): https://www.ipmi.org/news/silver-demand-pv-industry-expected-drop-19-year
+- World Gold Council, technology demand 2025: https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2025/technology
+- World Gold Council, total gold demand 2025: https://www.gold.org/news-and-events/press-releases/gold-investment-rockets-2025-setting-new-high-uncertainty-bites
+- MCX silver ₹2,32,486/kg on 30 Dec 2025 (Angel One): https://www.angelone.in/news/commodities/silver-rate-today-delhi-hyderabad-major-cities-see-sharp-rise-on-dec-30
+- MCX silver record ₹4,20,048/kg; Fed hike (Free Press Journal): https://freepressjournal.in/business/silver-crashes-64-from-record-high-is-it-headed-for-its-worst-year-since-1981
+- MCX silver ₹1,45,590/kg on 23 Dec 2026 (DSIJ): https://insights.dsij.in/dsijarticledetail/silver-price-today-why-is-it-falling-61151
+- Fed hike, dollar index, silver fund flows (DSIJ): https://insights.dsij.in/dsijarticledetail/silver-price-today-silver-trades-below-rs-15-lakh-per-kg-60988
+- Silver $121.785 on 29 Jan 2026; volatility (Business Today): https://www.businesstoday.in/personal-finance/investment/story/silver-crashes-from-121-to-44-how-much-would-a-10000-investment-have-lost-568879-2026-11-21
+- Silver low $38.20 on 25 Nov 2026 (Kotak Neo): https://www.kotakneo.com/news/commodities/silver-price-mcx-today-jumps-over-2-percent-to-162-lakh-per-kg-as-silver-leads-bullion-recovery/
+- Import duty 15% from 13 May 2026 (Kitco): https://www.kitco.com/news/article/2026-05-13/indias-15-import-tariffs-gold-and-silver-will-impact-precious-metals-demand
+- SEBI norms for silver ETFs (Deccan Herald): https://www.deccanherald.com/business/sebi-lays-down-operating-norms-for-silver-etfs-1054159.html
+- Silver ETF premiums, Oct 2025 (Business Standard): https://www.business-standard.com/amp/markets/news/silver-etfs-trade-at-steep-premiums-amid-global-supply-squeeze-125100901276_1.html
+- Gold record ₹1,83,000/10 g, 29 Jan 2026 (ThePrint): https://theprint.in/economy/silver-crosses-rs-4-lakh-kg-mark-in-delhi-gold-hits-new-record-of-rs-1-83-lakh-10g-2/2840333
+- Gold ₹1,28,800/10 g, 24 Dec 2026 (Deccan Herald): https://deccanherald.com/business/markets/gold-extends-gains-on-firm-global-cues-to-rs-128-lakh-per-10-gm-silver-climbs-rs-2000-4266559
