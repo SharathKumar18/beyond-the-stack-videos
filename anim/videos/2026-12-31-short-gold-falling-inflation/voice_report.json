@@ -1,0 +1,232 @@
+{
+ "0": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l00_t0.wav",
+    "text": " Prices in India are up over 6% So why did 10 grams of gold get 55,000 rupees cheaper?",
+    "ratio": 0.976,
+    "pitch": 146.3
+   },
+   {
+    "file": "/root/work/short/voice/l00_t1.wav",
+    "text": " Prices in India are up over 6%. So why did 10 grams of gold get 50, 5,000 rupees cheaper?",
+    "ratio": 0.895,
+    "pitch": 145.5
+   },
+   {
+    "file": "/root/work/short/voice/l00_t2.wav",
+    "text": " Prices in India are up over 6% So why did 10 grams of gold get 50-5,000 rupees cheaper?",
+    "ratio": 0.895,
+    "pitch": 144.6
+   }
+  ],
+  "chosen": "/root/work/short/voice/l00_t0.wav"
+ },
+ "1": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l01_t0.wav",
+    "text": " In January those 10 grams cost about 1 lakh 80 3000 now about 1 lakh 27000",
+    "ratio": 0.774,
+    "pitch": 134.8
+   },
+   {
+    "file": "/root/work/short/voice/l01_t1.wav",
+    "text": " In January, those 10 grams cost about 1 lakh 80-3000. Now about 1 lakh 27,000.",
+    "ratio": 0.774,
+    "pitch": 139.5
+   },
+   {
+    "file": "/root/work/short/voice/l01_t2.wav",
+    "text": " In January those 10 grams cost about 1 lakh 80 3000 now about 1 lakh 27000",
+    "ratio": 0.774,
+    "pitch": 141.6
+   }
+  ],
+  "chosen": null
+ },
+ "2": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l02_t0.wav",
+    "text": " And it's not the rupee in dollars cold fail even more.",
+    "ratio": 0.833,
+    "pitch": 135.6
+   },
+   {
+    "file": "/root/work/short/voice/l02_t1.wav",
+    "text": " And it's not the rupee in dollars gold fail even more",
+    "ratio": 0.917,
+    "pitch": 184.6
+   },
+   {
+    "file": "/root/work/short/voice/l02_t2.wav",
+    "text": " And it's not the rupee in dollars gold fell even more",
+    "ratio": 1.0,
+    "pitch": 176.5
+   }
+  ],
+  "chosen": "/root/work/short/voice/l02_t2.wav"
+ },
+ "3": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l03_t0.wav",
+    "text": " So why is gold falling while price climb?",
+    "ratio": 0.875,
+    "pitch": 152.9
+   },
+   {
+    "file": "/root/work/short/voice/l03_t1.wav",
+    "text": " So why is gold falling while prices climb?",
+    "ratio": 1.0,
+    "pitch": 143.3
+   },
+   {
+    "file": "/root/work/short/voice/l03_t2.wav",
+    "text": " So why is gold falling while prices climb?",
+    "ratio": 1.0,
+    "pitch": 150.0
+   }
+  ],
+  "chosen": "/root/work/short/voice/l03_t2.wav"
+ },
+ "4": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l04_t0.wav",
+    "text": " One word",
+    "ratio": 0.8,
+    "pitch": 117.6
+   },
+   {
+    "file": "/root/work/short/voice/l04_t1.wav",
+    "text": " One word.",
+    "ratio": 0.8,
+    "pitch": 110.6
+   },
+   {
+    "file": "/root/work/short/voice/l04_t2.wav",
+    "text": " One word interest",
+    "ratio": 1.0,
+    "pitch": 147.2
+   }
+  ],
+  "chosen": "/root/work/short/voice/l04_t2.wav"
+ },
+ "5": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l05_t0.wav",
+    "text": " Rising prices pushed the RBI to raise its rate to 6% and America raised rates too.",
+    "ratio": 1.0,
+    "pitch": 133.3
+   },
+   {
+    "file": "/root/work/short/voice/l05_t1.wav",
+    "text": " Pricing prices pushed the RBI to raise its rate to 6% and America raised rates too.",
+    "ratio": 0.941,
+    "pitch": 138.7
+   },
+   {
+    "file": "/root/work/short/voice/l05_t2.wav",
+    "text": " Rising prices pushed the RBI to raise its rate to 6% and America raised rates too.",
+    "ratio": 1.0,
+    "pitch": 131.9
+   }
+  ],
+  "chosen": "/root/work/short/voice/l05_t1.wav"
+ },
+ "6": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l06_t0.wav",
+    "text": " Now a big banks 1 year fixed deposit pays 6.5% good in your locker pays nothing so money moves out of gold.",
+    "ratio": 0.84,
+    "pitch": 144.6
+   },
+   {
+    "file": "/root/work/short/voice/l06_t1.wav",
+    "text": " Now big banks one year fixed deposit pays 6.5% Gold in your locker pays nothing so money moves out of gold",
+    "ratio": 0.857,
+    "pitch": 135.6
+   },
+   {
+    "file": "/root/work/short/voice/l06_t2.wav",
+    "text": " Now a big banks one year fixed deposit pays 6.5% gold in your locker pays nothing so money moves out of gold.",
+    "ratio": 0.88,
+    "pitch": 138.7
+   }
+  ],
+  "chosen": null
+ },
+ "7": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l07_t0.wav",
+    "text": " Follow this money series because the next fact sounds impossible.",
+    "ratio": 1.0,
+    "pitch": 141.2
+   },
+   {
+    "file": "/root/work/short/voice/l07_t1.wav",
+    "text": " Follow this money series because the next fact sounds impossible.",
+    "ratio": 1.0,
+    "pitch": 144.6
+   },
+   {
+    "file": "/root/work/short/voice/l07_t2.wav",
+    "text": " Follow this money series, cause the next fact sounds impossible.",
+    "ratio": 0.9,
+    "pitch": 136.4
+   }
+  ],
+  "chosen": "/root/work/short/voice/l07_t1.wav"
+ },
+ "8": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l08_t0.wav",
+    "text": " Central banks bought 675 tons of gold in 9 months and the price still fell.",
+    "ratio": 0.944,
+    "pitch": 145.5
+   },
+   {
+    "file": "/root/work/short/voice/l08_t1.wav",
+    "text": " Central banks bought 675 tons of gold in 9 months and the price still fell.",
+    "ratio": 0.944,
+    "pitch": 140.4
+   },
+   {
+    "file": "/root/work/short/voice/l08_t2.wav",
+    "text": " Central Banks bought 6 or 75 tons of gold in 9 months and the price still fell.",
+    "ratio": 0.824,
+    "pitch": 153.8
+   }
+  ],
+  "chosen": "/root/work/short/voice/l08_t0.wav"
+ },
+ "9": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l09_t0.wav",
+    "text": " So how much gold is sitting in your home right now?",
+    "ratio": 1.0,
+    "pitch": 141.6
+   },
+   {
+    "file": "/root/work/short/voice/l09_t1.wav",
+    "text": " So how much gold is sitting in your home right now?",
+    "ratio": 1.0,
+    "pitch": 143.3
+   },
+   {
+    "file": "/root/work/short/voice/l09_t2.wav",
+    "text": " So, how much gold is sitting in your home right now?",
+    "ratio": 1.0,
+    "pitch": 141.2
+   }
+  ],
+  "chosen": "/root/work/short/voice/l09_t1.wav"
+ }
+}

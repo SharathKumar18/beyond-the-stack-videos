@@ -1,0 +1,27 @@
+If prices keep rising, why did ten grams of gold get ₹55,700 cheaper?
+
+Gold is often called a shield against rising prices. In November 2026, prices in India were 6.17% higher than a year earlier (MoSPI). Yet 24K gold in Delhi went from a record ₹1,83,000 per 10 g on 29 January 2026 to about ₹1,27,300 on 29 December 2026, about 30% lower. In dollars, the world price fell even more: about $5,595 an ounce to about $3,602, roughly 36%.
+
+What the reports say happened: rising prices pushed central banks to raise interest rates. The RBI raised its repo rate from 5.5% to 6% on 4 December 2026, and the US Federal Reserve raised its rate twice in 2026. Banks followed: SBI's 1-to-2-year FD rate went to 6.5% from 15 December 2026. Gold pays no interest, so when deposits and bonds pay more, holding gold costs more in interest given up, and money moves away from it. A stronger dollar and selling after a very fast rise were also reported.
+
+Our own small calculation (illustration only):
+• A 6.5% FD on ₹1,27,300 for one year pays about ₹8,274. The same money in gold pays ₹0 while it sits.
+• 6.5% interest against 6.17% inflation is a real return of about +0.31%. Deposits paying a little more than prices rise is exactly what makes a metal that pays nothing look less attractive.
+• From ₹1,27,300, gold has to rise about 44% to get back to ₹1,83,000.
+
+And the twist: central banks bought about 675 tonnes of gold in the first nine months of 2026, and the price still fell.
+
+Explained by a software engineer learning money in simple words. General education only, not financial advice. Prices and rates change; dates are given.
+
+Sources:
+https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf
+https://theprint.in/economy/silver-crosses-rs-4-lakh-kg-mark-in-delhi-gold-hits-new-record-of-rs-1-83-lakh-10g-2/2840333
+https://easternherald.com/market/gold-rate-today-december-29-2026/
+https://discoveryalert.com/analysis/gold-price-fed-rate-pressure-december-2026/
+https://abcnews.com/Business/gold-prices-plunged-17-year/story?id=139232405
+https://www.nationpress.com/business/gold-set-for-worst-year-since-2013-on-fed-hikes
+https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html
+https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026
+https://www.businessworld.in/article/sbi-raises-fd-rates-by-up-to-30-bps-from-december-15-638317
+
+#didyouknow #personalfinance #money #india #gold #goldprice #inflation #interestrates #Shorts
