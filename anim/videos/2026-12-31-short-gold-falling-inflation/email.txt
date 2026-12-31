@@ -1,0 +1,36 @@
+Pin the sources comment: https://www.youtube.com/watch?v=3gIqQDeOrFM&lc=UgwY_fUUM6MXrOQ9Xv54AaABAg (⋮ → Pin)
+
+Facebook was NOT posted: Windsor says "No facebook_organic accounts are configured for sharathbhat04gmailcom" (3 tries). Windsor also has no YouTube account selected, so YouTube went up through Zapier instead. To fix both, select the accounts at https://onboard.windsor.ai?datasource=facebook_organic and https://onboard.windsor.ai?datasource=youtube
+
+Topic code: SF35 (SHORT-014)
+Original title: Why Is Gold Falling Even When Inflation Is High? (unchanged, still true)
+Style: iron pillar pattern, Full Frame look (forest palette, velvet gold box)
+Length: 46.7 s
+
+Full script:
+1. Prices in India are up over 6%. So why did ten grams of gold get ₹55,000 cheaper?
+2. In January, those ten grams cost about ₹1.83 lakh. Now, about ₹1.27 lakh.
+3. And it's not the rupee. In dollars, gold fell even more.
+4. So why is gold falling while prices climb?
+5. One word. Interest.
+6. Rising prices pushed the RBI to raise its rate to 6%, and America raised rates too.
+7. Now a big bank's one-year fixed deposit pays 6.5%. Gold in your locker pays nothing, so money moves out of gold.
+8. Follow this money series, because the next fact sounds impossible.
+9. Central banks bought 675 tonnes of gold in nine months, and the price still fell.
+10. So how much gold is sitting in your home right now?
+
+Lines or figures changed and why: the topic note's lead said gold was "about 29%" below its January peak. Today's check gives 30.4% (Delhi ₹1,83,000 on 29 Jan to ₹1,27,300 on 29 Dec), so the video says "about 30%". The exact fall is ₹55,700; the spoken hook rounds down to "fifty-five thousand" and the on-screen figures show ₹55,700.
+
+YouTube: https://www.youtube.com/shorts/3gIqQDeOrFM (public, Personal finance playlist, thumbnail set, audio language English)
+Instagram: posted as a Reel (media id 18158801362532149)
+Facebook: skipped, see above
+Upload quality + hosting: 1080x1920, 30 fps, CRF 18, AAC 256k, -13.0 LUFS; hosted on GitHub (push to main OK)
+Voice: your clone, LIVELY C reference
+
+Performance snapshot (31 Dec):
+Last 5 uploads, live views: Stocks/Gold/Bitcoin long (30 Dec) 9 | Everything Feels Expensive long (29 Dec) 152 | Savings vs Inflation Short (28 Dec) 63 | Gold Fell Sharply long (28 Dec) 92 | Silver 65% Short (27 Dec) 677
+Analytics 1 Nov to 31 Dec (about 2 days behind): Iron Pillar 1,270 views, 788 engaged, 56.9% watched. Silver 65% Short is now at 677 live views (39.9% watched in analytics), the best Short since Iron Pillar. lx5ReaAcSJo brought +4 subscribers.
+
+Next row: SF24 - How to Find Forgotten Bank Deposits in India - Saturday 2 Jan 2027
+
+Want your own words in it? Save a Drive note called MY NOTE - SF24, or a recording called MY VOICE - SF24, in the 01 Topics folder.
