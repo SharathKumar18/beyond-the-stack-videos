@@ -1,0 +1,316 @@
+{
+ "0": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l00_t0.wav",
+    "text": " How can a chatbot find a third of a monthly budget without seeing one bill?",
+    "ratio": 1.0,
+    "pitch": 143.7,
+    "range": 5.22
+   },
+   {
+    "file": "/root/work/short/voice/l00_t1.wav",
+    "text": " How can a chatbot find a third of a monthly budget without seeing one bill?",
+    "ratio": 1.0,
+    "pitch": 143.7,
+    "range": 9.68
+   },
+   {
+    "file": "/root/work/short/voice/l00_t2.wav",
+    "text": " How can I chatbot find a third of a monthly budget without seeing one bill?",
+    "ratio": 0.933,
+    "pitch": 146.3,
+    "range": 7.61
+   }
+  ],
+  "chosen": "/root/work/short/voice/l00_t1.wav"
+ },
+ "1": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l01_t0.wav",
+    "text": " Picture your month after rent 10,000 rupees and all of it already spent.",
+    "ratio": 1.0,
+    "pitch": 131.1,
+    "range": 5.89
+   },
+   {
+    "file": "/root/work/short/voice/l01_t1.wav",
+    "text": " Picture your month after rent, 10,000 rupees and all of it already spent",
+    "ratio": 1.0,
+    "pitch": 132.6,
+    "range": 6.23
+   },
+   {
+    "file": "/root/work/short/voice/l01_t2.wav",
+    "text": " Picture your month after rent, 10,000 rupees and all of it already spent.",
+    "ratio": 1.0,
+    "pitch": 136.0,
+    "range": 4.13
+   }
+  ],
+  "chosen": "/root/work/short/voice/l01_t1.wav"
+ },
+ "2": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l02_t0.wav",
+    "text": " This example went to Claude as just 7 lines of text, no statement, no bills.",
+    "ratio": 1.0,
+    "pitch": 151.9,
+    "range": 6.79
+   },
+   {
+    "file": "/root/work/short/voice/l02_t1.wav",
+    "text": " This example went to Claude as just 7 lines of text, no statement, no bills,",
+    "ratio": 1.0,
+    "pitch": 145.5,
+    "range": 6.61
+   },
+   {
+    "file": "/root/work/short/voice/l02_t2.wav",
+    "text": " This example went to Claude as just 7 lines of text, no statement, no billies.",
+    "ratio": 0.933,
+    "pitch": 141.6,
+    "range": 6.71
+   }
+  ],
+  "chosen": "/root/work/short/voice/l02_t0.wav"
+ },
+ "3": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l03_t0.wav",
+    "text": " Food delivery 3,200 cab rides 1600 total exactly 10,000",
+    "ratio": 1.0,
+    "pitch": 153.4,
+    "range": 4.89
+   },
+   {
+    "file": "/root/work/short/voice/l03_t1.wav",
+    "text": " Food delivery 3200. Cab rides 1600. Total exactly 10,000.",
+    "ratio": 1.0,
+    "pitch": 140.4,
+    "range": 5.53
+   },
+   {
+    "file": "/root/work/short/voice/l03_t2.wav",
+    "text": " Food delivery 3,200 cab rides 1600 total exactly 10,000",
+    "ratio": 1.0,
+    "pitch": 139.9,
+    "range": 5.18
+   },
+   {
+    "file": "/root/work/short/voice/l03_t3.wav",
+    "text": " Food delivery 3200 cap ride 1600 total exactly 10,000",
+    "ratio": 0.875,
+    "pitch": 157.9,
+    "range": 6.62
+   },
+   {
+    "file": "/root/work/short/voice/l03_t4.wav",
+    "text": " Food delivery 3,200 cab ride 1600 total exactly 10,000",
+    "ratio": 0.938,
+    "pitch": 145.5,
+    "range": 5.31
+   }
+  ],
+  "chosen": "/root/work/short/voice/l03_t1.wav"
+ },
+ "4": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l04_t0.wav",
+    "text": " So, how did it find 3, 3 and 50 rupees?",
+    "ratio": 0.9,
+    "pitch": 150.0,
+    "range": 7.18
+   },
+   {
+    "file": "/root/work/short/voice/l04_t1.wav",
+    "text": " So, how did it find 3,350 rupees?",
+    "ratio": 1.0,
+    "pitch": 157.9,
+    "range": 5.73
+   },
+   {
+    "file": "/root/work/short/voice/l04_t2.wav",
+    "text": " So, how did it find 3,350 rupees?",
+    "ratio": 1.0,
+    "pitch": 150.9,
+    "range": 6.28
+   }
+  ],
+  "chosen": "/root/work/short/voice/l04_t2.wav"
+ },
+ "5": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l05_t0.wav",
+    "text": " The biggest piece came from online food delivery.",
+    "ratio": 0.824,
+    "pitch": 125.0,
+    "range": 7.28
+   },
+   {
+    "file": "/root/work/short/voice/l05_t1.wav",
+    "text": " The biggest piece came from one line for delivery.",
+    "ratio": 0.889,
+    "pitch": 139.5,
+    "range": 6.73
+   },
+   {
+    "file": "/root/work/short/voice/l05_t2.wav",
+    "text": " The biggest piece came from one line food delivery.",
+    "ratio": 1.0,
+    "pitch": 130.4,
+    "range": 8.04
+   }
+  ],
+  "chosen": "/root/work/short/voice/l05_t2.wav"
+ },
+ "6": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l06_t0.wav",
+    "text": " That one line is I third of the budget and Claude cut it to 1200.",
+    "ratio": 0.941,
+    "pitch": 138.3,
+    "range": 5.97
+   },
+   {
+    "file": "/root/work/short/voice/l06_t1.wav",
+    "text": " That one line is a third of the budget and Claude cut it to 1200.",
+    "ratio": 1.0,
+    "pitch": 139.9,
+    "range": 7.66
+   },
+   {
+    "file": "/root/work/short/voice/l06_t2.wav",
+    "text": " That one line is a third of the budget and Claude cut it to 1200.",
+    "ratio": 1.0,
+    "pitch": 145.5,
+    "range": 6.92
+   }
+  ],
+  "chosen": "/root/work/short/voice/l06_t1.wav"
+ },
+ "7": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l07_t0.wav",
+    "text": " Each order also carried a platform fee of about 18 rupees.",
+    "ratio": 1.0,
+    "pitch": 137.9,
+    "range": 6.78
+   },
+   {
+    "file": "/root/work/short/voice/l07_t1.wav",
+    "text": " Each order also carried a platform fee of about 18 rupees.",
+    "ratio": 1.0,
+    "pitch": 143.7,
+    "range": 8.81
+   },
+   {
+    "file": "/root/work/short/voice/l07_t2.wav",
+    "text": " Each order also carried a platform free of about 18 rupees.",
+    "ratio": 0.909,
+    "pitch": 131.1,
+    "range": 7.32
+   }
+  ],
+  "chosen": "/root/work/short/voice/l07_t1.wav"
+ },
+ "8": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l08_t0.wav",
+    "text": " Follow this money series because the chatbot slipped up.",
+    "ratio": 1.0,
+    "pitch": 150.0,
+    "range": 8.39
+   },
+   {
+    "file": "/root/work/short/voice/l08_t1.wav",
+    "text": " Follow this money series because the chatbot slipped up.",
+    "ratio": 1.0,
+    "pitch": 138.7,
+    "range": 5.89
+   },
+   {
+    "file": "/root/work/short/voice/l08_t2.wav",
+    "text": " Follow this money series because the chatbot slipped up.",
+    "ratio": 1.0,
+    "pitch": 140.4,
+    "range": 8.17
+   }
+  ],
+  "chosen": "/root/work/short/voice/l08_t0.wav"
+ },
+ "9": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l09_t0.wav",
+    "text": " It said delivery gets you two thirds of the way, add back its extra groceries and it's just over half.",
+    "ratio": 1.0,
+    "pitch": 132.6,
+    "range": 6.7
+   },
+   {
+    "file": "/root/work/short/voice/l09_t1.wav",
+    "text": " It said delivery gets you two thirds of the way, add back its extra groceries and it's just over half.",
+    "ratio": 1.0,
+    "pitch": 137.9,
+    "range": 5.48
+   },
+   {
+    "file": "/root/work/short/voice/l09_t2.wav",
+    "text": " It said delivery gets you two thirds of the way, add back its extra groceries and it's just over half",
+    "ratio": 1.0,
+    "pitch": 142.0,
+    "range": 7.39
+   }
+  ],
+  "chosen": "/root/work/short/voice/l09_t2.wav"
+ },
+ "10": {
+  "takes": [
+   {
+    "file": "/root/work/short/voice/l10_t0.wav",
+    "text": " So which line in your budget would a chatbot find first?",
+    "ratio": 1.0,
+    "pitch": 141.2,
+    "range": 5.78
+   },
+   {
+    "file": "/root/work/short/voice/l10_t1.wav",
+    "text": " So which line in your budget would actually find first.",
+    "ratio": 0.857,
+    "pitch": 166.7,
+    "range": 5.45
+   },
+   {
+    "file": "/root/work/short/voice/l10_t2.wav",
+    "text": " So which line in your budget would a chatbot find first?",
+    "ratio": 1.0,
+    "pitch": 152.4,
+    "range": 4.84
+   },
+   {
+    "file": "/root/work/short/voice/l10_t3.wav",
+    "text": " So, which line in your budget would a chat pot find first?",
+    "ratio": 0.87,
+    "pitch": 137.1,
+    "range": 7.53
+   },
+   {
+    "file": "/root/work/short/voice/l10_t4.wav",
+    "text": " So which line in your budget would a chatbot find first?",
+    "ratio": 1.0,
+    "pitch": 150.0,
+    "range": 4.98
+   }
+  ],
+  "chosen": "/root/work/short/voice/l10_t0.wav"
+ }
+}

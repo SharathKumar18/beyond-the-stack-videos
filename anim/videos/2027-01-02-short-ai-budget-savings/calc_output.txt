@@ -1,0 +1,5 @@
+budget total 10000 revised 6650 freed 3350 33.5% of budget
+delivery cut 2000 grocery rise 200 net food 1800
+delivery share of freed (gross) 59.7% (net of grocery rise) 53.7% claimed: about two-thirds = 66.7%
+delivery share of budget 32%
+yearly freed 40200
