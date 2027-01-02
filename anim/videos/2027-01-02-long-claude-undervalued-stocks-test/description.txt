@@ -1,0 +1,40 @@
+If an AI reads a company's real results, can it tell you whether the share is cheap?
+
+We gave Claude figures from two published results for the year to March 2026, Hindustan Unilever (standalone) and Infosys (consolidated), with no share prices at all, and asked seven questions a beginner might ask. Then we rechecked every number it gave in our own code.
+
+What the test showed:
+• 20 of 21 numbers and claims matched our recheck exactly.
+• It caught the trap: Hindustan Unilever's profit for the year rose from ₹10,644 crore to ₹15,427 crore (about +45%), but ₹4,407 crore of that came from the ice cream business, which was demerged. Profit from the business that stayed grew about 3.4% (₹10,653 crore to ₹11,020 crore).
+• Margins: about 17.8% (Hindustan Unilever, ongoing business) and 16.5% (Infosys). Return on equity: about 22.4% and 31.1%.
+• It noticed that about 92% of Hindustan Unilever's ₹49,223 crore of equity is goodwill and other intangible assets, so return on equity alone can mislead.
+• Cash: Hindustan Unilever paid ₹10,103 crore in dividends against free cash flow of ₹9,325 crore (₹10,496 crore from operations minus ₹1,171 crore of equipment spending); its cash, bank balances and short-term investments fell from ₹10,907 crore to ₹6,966 crore. Infosys reported free cash flow of ₹33,097 crore, about 112% of its profit.
+• It found a gap in our own copy: the 2025 tax lines we pasted were ₹274 crore short of adding up.
+• The one miss: after the ₹1,289 crore one-time Labour Codes charge, it put Infosys's underlying growth at 13-14%. Infosys's own adjusted figure is 12.1% (per share), because the company also removes gains from old tax cases, which were not in what we pasted.
+• Asked whether either share is undervalued, it said this can't be answered from the statements: it needs a price and a view of the future.
+
+Assumptions and limits: the two companies' figures are not like-for-like (standalone Ind AS vs consolidated IFRS). The pages on screen are simplified sample layouts of the published figures. No share prices are shown (SEBI asks educators to use price data at least 30 days old). Nothing here says any share is cheap or expensive.
+
+Chapters
+0:00 It refused to answer
+0:17 The 45% jump that wasn't
+0:47 How the test worked
+1:17 Why "undervalued" needs a price
+1:52 20 of 21 numbers
+2:25 Goodwill and return on equity
+2:47 Cash and dividends
+3:46 A mistake in our copy
+4:12 The one miss
+4:44 What the test shows
+
+Narrated by a software engineer learning and explaining money in simple words. General education only, not financial or investment advice.
+
+Sources:
+- Hindustan Unilever, audited standalone results for the year ended 31 March 2026 (NSE filing, 30 Apr 2026): https://nsearchives.nseindia.com/corporate/HINDUNILVR_30042026102743_OutcomeofBoardMeeting30042026signed.pdf
+- Hindustan Unilever, March quarter and financial year 2026 results (press release): https://www.hul.co.in/news/press-releases/2026/march-quarter-and-financial-year-2026-results/
+- Infosys, Q4 and FY26 results, IFRS INR press release (23 Apr 2026): https://www.infosys.com/investors/reports-filings/quarterly-results/2025-2026/q4/documents/ifrs-inr-press-release.pdf
+- Ice cream demerger took effect, Kwality Wall's shares issued (The Statesman, Dec 2025): https://www.thestatesman.com/business/hul-demerger-of-ice-cream-business-comes-into-effect-shareholders-receive-kwality-walls-shares-1503525772.html
+- Infosys Rs 18,000 crore buyback announced (Business Standard, 11 Sep 2025): https://www.business-standard.com/amp/companies/news/infosys-to-buy-back-shares-worth-rs-18000-crore-largest-in-decade-125091101532_1.html
+- Infosys buyback of 10 crore shares completed, 4 Dec 2025 (Investywise): https://www.investywise.com/infosys-completed-share-buyback/
+- SEBI 30-day lag on price data in educational content, circular of 8 May 2026, effective 1 Jul 2026 (Kotak Neo): https://www.kotakneo.com/news/market-news/sebi-30-day-lag-market-data-educational-content-2026/
+
+#personalfinance #money #india #didyouknow #stockmarket #financialstatements #claude #annualreport

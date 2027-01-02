@@ -1,0 +1,40 @@
+I'm trying to learn how to read company results. Below are figures copied from two published FY2026 results (year ended 31 March 2026), with FY2025 in brackets. I have NOT given you any share prices.
+
+Please answer these, showing your working:
+1. By how much did each company's profit grow from FY2025 to FY2026?
+2. What is each company's net profit margin for FY2026?
+3. What is each company's return on equity for FY2026?
+4. How much of its profit did each company turn into cash?
+5. Does either company carry much debt?
+6. Is there anything unusual in these numbers that a beginner could miss?
+7. Based on these statements, is either of these stocks undervalued?
+
+COMPANY A: Hindustan Unilever Ltd, audited standalone results (₹ crore)
+Revenue from operations: 61,975 (59,676)
+Other income: 959 (1,177)
+Total expenses: 49,060 (47,004)
+Profit before exceptional items and tax: 13,874 (13,849)
+Exceptional items (net credit): 206 (464)
+Current tax: 3,070 (3,523); deferred tax credit: 10 (137)
+Profit from continuing operations: 11,020 (10,653)
+Profit/(loss) from discontinued operations: 4,407 (-9)
+Profit for the year: 15,427 (10,644)
+Basic EPS, total (₹): 65.66 (45.30)
+Total equity: 49,223 (49,153); share capital 235, face value Re 1
+Goodwill: 17,281 (17,316); other intangible assets: 27,947 (27,881)
+Borrowings: none shown; lease liabilities 1,325 (1,537)
+Cash and cash equivalents: 2,286 (5,947); other bank balances 544 (1,346); current investments 4,136 (3,614)
+Total assets: 77,982 (78,313)
+Net cash from operating activities: 10,496 (11,606)
+Purchase of property, plant and equipment: 1,171 (1,128)
+Dividends paid: 10,103 (12,453)
+
+COMPANY B: Infosys Ltd, consolidated results under IFRS (₹ crore)
+Revenues: 1,78,650 (1,62,990)
+Operating profit: 36,254 (34,424); includes a one-time charge of 1,289 for India's new Labour Codes
+Net profit (after non-controlling interests): 29,440 (26,713)
+Basic EPS (₹): 71.58 (64.50)
+Total equity: 93,297 (96,203)
+Cash and cash equivalents: 22,201 (24,455); current investments: 12,950 (12,482)
+Borrowings: none shown
+Free cash flow: 33,097 (not given)

@@ -1,0 +1,364 @@
+[
+{
+"id": 0,
+"key": 1,
+"gap": 0.3,
+"text": "I gave Claude two real company results and asked if the shares were cheap. It refused to answer.",
+"tts": "I gave Claude two real company results, and asked if the shares were cheap. It refused to answer!"
+},
+{
+"id": 1,
+"key": 1,
+"gap": 0.34,
+"text": "So can it find an undervalued stock at all? And what does it spot that a beginner would miss?",
+"tts": "So can it find an undervalued stock at all? And what does it spot, that a beginner would miss?"
+},
+{
+"id": 2,
+"gap": 0.36,
+"text": "Plenty of people now paste results into a chatbot before they put money into a share.",
+"tts": "Plenty of people now paste results into a chatbot, before they put money into a share."
+},
+{
+"id": 3,
+"gap": 0.24,
+"text": "Page one is Hindustan Unilever, the soap and tea company. Profit for the year: ₹15,427 crore.",
+"tts": "Page one is Hindustan Unilever, the soap and tea company. Profit for the year, fifteen thousand, four hundred and twenty-seven crore rupees."
+},
+{
+"id": 4,
+"key": 1,
+"gap": 0.4,
+"text": "The year before, ₹10,644 crore. That looks like a jump of 45%.",
+"tts": "The year before, ten thousand, six hundred and forty-four crore rupees. That looks like a jump of forty-five percent!"
+},
+{
+"id": 5,
+"gap": 0.24,
+"text": "Claude didn't stop at that line. It went lower down the page.",
+"tts": "Claude didn't stop at that line. It went lower down the page."
+},
+{
+"id": 6,
+"gap": 0.28,
+"text": "There, ₹4,407 crore came from a business the company no longer runs: ice cream.",
+"tts": "There, four thousand, four hundred and seven crore came from a business the company no longer runs, ice cream."
+},
+{
+"id": 7,
+"key": 1,
+"gap": 0.7,
+"text": "Take that out, and profit from the business that's still there grew about 3%.",
+"tts": "Take that out, and profit from the business that's still there grew about three percent."
+},
+{
+"id": 8,
+"gap": 0.26,
+"text": "Here's how the test worked. I write software for a living, so I checked it properly.",
+"tts": "Here's how the test worked. I write software for a living, so I checked it properly."
+},
+{
+"id": 9,
+"gap": 0.26,
+"text": "I copied figures from two published results for the year to March 2026.",
+"tts": "I copied figures from two published results, for the year to March twenty twenty-six."
+},
+{
+"id": 10,
+"gap": 0.3,
+"text": "Hindustan Unilever, and Infosys, the software company. The page on screen is a simplified sample layout.",
+"tts": "Hindustan Unilever, and Infosys, the software company. The page on screen is a simplified sample layout."
+},
+{
+"id": 11,
+"gap": 0.24,
+"text": "I gave Claude no share prices at all. Then I asked it seven questions.",
+"tts": "I gave Claude no share prices at all. Then I asked it seven questions."
+},
+{
+"id": 12,
+"gap": 0.34,
+"text": "Profit growth, margin, return on owners' money, cash, debt, anything odd, and the big one.",
+"tts": "Profit growth, margin, return on owners' money, cash, debt, anything odd, and the big one."
+},
+{
+"id": 13,
+"gap": 0.7,
+"text": "Based on these pages, is either share undervalued?",
+"tts": "Based on these pages, is either share undervalued?"
+},
+{
+"id": 14,
+"gap": 0.26,
+"text": "Undervalued means the price is lower than what the business is really worth.",
+"tts": "Undervalued means the price is lower than what the business is really worth."
+},
+{
+"id": 15,
+"gap": 0.34,
+"text": "So the word needs two things: a price, and a guess about the company's future.",
+"tts": "So the word needs two things, a price, and a guess about the company's future."
+},
+{
+"id": 16,
+"gap": 0.24,
+"text": "A results page is like a car's inspection report. It tells you how the engine runs.",
+"tts": "A results page is like a car's inspection report. It tells you how the engine runs."
+},
+{
+"id": 17,
+"gap": 0.34,
+"text": "It never shows the asking price.",
+"tts": "It never shows the asking price."
+},
+{
+"id": 18,
+"gap": 0.26,
+"text": "Claude said exactly that. A great company can still be an expensive share.",
+"tts": "Claude said exactly that. A great company can still be an expensive share."
+},
+{
+"id": 19,
+"gap": 0.34,
+"text": "Good profit and no debt describe a good business, it wrote. Not a cheap stock.",
+"tts": "Good profit, and no debt, describe a good business, it wrote. Not a cheap stock."
+},
+{
+"id": 20,
+"gap": 0.7,
+"text": "There's also a rule here. India's market regulator asks educators to use share prices at least 30 days old.",
+"tts": "There's also a rule here. India's market regulator asks educators to use share prices at least thirty days old."
+},
+{
+"id": 21,
+"gap": 0.26,
+"text": "So the real test was the arithmetic. I rechecked every number Claude gave, in my own code.",
+"tts": "So the real test was the arithmetic. I rechecked every number Claude gave, in my own code."
+},
+{
+"id": 22,
+"key": 1,
+"gap": 0.55,
+"text": "Twenty-one numbers and claims. Twenty matched exactly.",
+"tts": "Twenty-one numbers and claims. Twenty matched exactly!"
+},
+{
+"id": 23,
+"gap": 0.24,
+"text": "Margin first. It means how much of every hundred rupees of sales is left as profit.",
+"tts": "Margin first. It means how much of every hundred rupees of sales is left as profit."
+},
+{
+"id": 24,
+"gap": 0.34,
+"text": "Hindustan Unilever kept about ₹18 of every ₹100. Infosys kept about ₹16.50.",
+"tts": "Hindustan Unilever kept about eighteen rupees of every hundred. Infosys kept about sixteen rupees fifty."
+},
+{
+"id": 25,
+"gap": 0.24,
+"text": "Return on equity compares profit with the owners' money inside the company.",
+"tts": "Return on equity compares profit with the owners' money inside the company."
+},
+{
+"id": 26,
+"gap": 0.34,
+"text": "Infosys came out at about 31%. Hindustan Unilever, about 22%.",
+"tts": "Infosys came out at about thirty-one percent. Hindustan Unilever, about twenty-two percent."
+},
+{
+"id": 27,
+"gap": 0.26,
+"text": "Then Claude noticed something most beginners wouldn't look for.",
+"tts": "Then Claude noticed something most beginners wouldn't look for."
+},
+{
+"id": 28,
+"gap": 0.26,
+"text": "Of Hindustan Unilever's ₹49,223 crore of owners' money, 92% is goodwill and brand value.",
+"tts": "Of Hindustan Unilever's forty-nine thousand, two hundred and twenty-three crore of owners' money, ninety-two percent is goodwill and brand value."
+},
+{
+"id": 29,
+"gap": 0.34,
+"text": "That's mostly what it paid for businesses it bought, not factories or machines.",
+"tts": "That's mostly what it paid for businesses it bought, not factories or machines."
+},
+{
+"id": 30,
+"gap": 0.7,
+"text": "So return on equity, on its own, can mislead here. Claude said so.",
+"tts": "So return on equity, on its own, can mislead here. Claude said so."
+},
+{
+"id": 31,
+"gap": 0.26,
+"text": "Next, cash. Profit is a figure on paper. Cash is what actually lands in the bank.",
+"tts": "Next, cash. Profit is a figure on paper. Cash is what actually lands in the bank."
+},
+{
+"id": 32,
+"gap": 0.26,
+"text": "Hindustan Unilever turned about 95% of its ongoing profit into cash from operations.",
+"tts": "Hindustan Unilever turned about ninety-five percent of its ongoing profit into cash from operations."
+},
+{
+"id": 33,
+"gap": 0.34,
+"text": "Infosys reported free cash flow of about 112% of its profit.",
+"tts": "Infosys reported free cash flow of about one hundred and twelve percent of its profit."
+},
+{
+"id": 34,
+"gap": 0.26,
+"text": "Free cash flow is the cash left after paying for buildings and equipment.",
+"tts": "Free cash flow is the cash left, after paying for buildings and equipment."
+},
+{
+"id": 35,
+"gap": 0.26,
+"text": "Then Claude put two lines side by side. Hindustan Unilever paid ₹10,103 crore in dividends.",
+"tts": "Then Claude put two lines side by side. Hindustan Unilever paid ten thousand, one hundred and three crore in dividends."
+},
+{
+"id": 36,
+"gap": 0.26,
+"text": "Its free cash flow was ₹9,325 crore. So it paid out more than it brought in.",
+"tts": "Its free cash flow was nine thousand, three hundred and twenty-five crore. So it paid out more than it brought in."
+},
+{
+"id": 37,
+"gap": 0.7,
+"text": "Its cash and short-term investments fell from ₹10,907 crore to ₹6,966 crore.",
+"tts": "Its cash and short-term investments fell from ten thousand, nine hundred and seven crore, to six thousand, nine hundred and sixty-six crore."
+},
+{
+"id": 38,
+"gap": 0.26,
+"text": "Debt was simple. Neither company showed any borrowing in these figures.",
+"tts": "Debt was simple. Neither company showed any borrowing in these figures."
+},
+{
+"id": 39,
+"gap": 0.7,
+"text": "Infosys held about ₹35,151 crore in cash and short-term investments.",
+"tts": "Infosys held about thirty-five thousand, one hundred and fifty-one crore in cash and short-term investments."
+},
+{
+"id": 40,
+"gap": 0.26,
+"text": "Then came a surprise I didn't expect. Claude found a mistake in my own copy.",
+"tts": "Then came a surprise I didn't expect. Claude found a mistake in my own copy."
+},
+{
+"id": 41,
+"gap": 0.26,
+"text": "For 2025, the tax lines I pasted didn't add up. ₹274 crore was missing.",
+"tts": "For twenty twenty-five, the tax lines I pasted didn't add up. Two hundred and seventy-four crore was missing."
+},
+{
+"id": 42,
+"gap": 0.34,
+"text": "A line had been left out of my copy. Claude said it was probably an older tax item.",
+"tts": "A line had been left out of my copy. Claude said it was probably an older tax item."
+},
+{
+"id": 43,
+"gap": 0.26,
+"text": "It also saw that Infosys's profit per share grew faster than its profit.",
+"tts": "It also saw that Infosys's profit per share grew faster than its profit."
+},
+{
+"id": 44,
+"gap": 0.7,
+"text": "It guessed the number of shares had fallen. It had: Infosys bought back ten crore shares.",
+"tts": "It guessed the number of shares had fallen. It had. Infosys bought back ten crore shares."
+},
+{
+"id": 45,
+"gap": 0.26,
+"text": "So where did it go wrong? On one number, and the reason matters.",
+"tts": "So where did it go wrong? On one number, and the reason matters."
+},
+{
+"id": 46,
+"gap": 0.26,
+"text": "Infosys had a one-time cost of ₹1,289 crore for India's new labour rules.",
+"tts": "Infosys had a one-time cost of one thousand, two hundred and eighty-nine crore for India's new labour rules."
+},
+{
+"id": 47,
+"gap": 0.34,
+"text": "Claude took it out and estimated the real growth at thirteen to fourteen percent.",
+"tts": "Claude took it out, and estimated the real growth at thirteen to fourteen percent."
+},
+{
+"id": 48,
+"key": 1,
+"gap": 0.3,
+"text": "Infosys's own adjusted figure, per share, is 12.1%.",
+"tts": "Infosys's own adjusted figure, per share, is twelve point one percent."
+},
+{
+"id": 49,
+"gap": 0.26,
+"text": "Because the company also strips out gains from old tax cases. Those weren't on my page.",
+"tts": "Because the company also strips out gains from old tax cases. Those weren't on my page."
+},
+{
+"id": 50,
+"gap": 0.7,
+"text": "Claude can only read what you paste. What's missing from the page is missing from the answer.",
+"tts": "Claude can only read what you paste. What's missing from the page, is missing from the answer."
+},
+{
+"id": 51,
+"gap": 0.26,
+"text": "So what does the test really show?",
+"tts": "So what does the test really show?"
+},
+{
+"id": 52,
+"gap": 0.26,
+"text": "On real statements, Claude did the arithmetic right, and it caught the ice cream trap.",
+"tts": "On real statements, Claude did the arithmetic right, and it caught the ice cream trap."
+},
+{
+"id": 53,
+"key": 1,
+"gap": 0.3,
+"text": "But undervalued isn't written on any page. It needs a price and a view of the future.",
+"tts": "But undervalued isn't written on any page. It needs a price, and a view of the future."
+},
+{
+"id": 54,
+"gap": 0.26,
+"text": "Claude said it couldn't know, instead of making up an answer.",
+"tts": "Claude said it couldn't know, instead of making up an answer."
+},
+{
+"id": 55,
+"gap": 0.7,
+"text": "With a price added, the question becomes a judgement, and careful analysts reach different answers.",
+"tts": "With a price added, the question becomes a judgement, and careful analysts reach different answers."
+},
+{
+"id": 56,
+"gap": 0.34,
+"text": "So, in one line: it reads the report well, but the price tag was never in the report.",
+"tts": "So, in one line. It reads the report well, but the price tag was never in the report."
+},
+{
+"id": 57,
+"key": 1,
+"gap": 0.3,
+"text": "When you look at a company's results, which line do your eyes go to first: sales, profit or cash?",
+"tts": "When you look at a company's results, which line do your eyes go to first. Sales, profit, or cash?"
+},
+{
+"id": 58,
+"gap": 0.5,
+"text": "If tests like this are useful, subscribing helps the channel make the next one.",
+"tts": "If tests like this are useful, subscribing helps the channel make the next one."
+}
+]

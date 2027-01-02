@@ -1,0 +1,176 @@
+{
+ "calc": {
+  "HUL headline profit growth %": 44.9,
+  "HUL continuing profit growth %": 3.4,
+  "HUL pre-exceptional profit growth %": 0.2,
+  "Infosys profit growth %": 10.2,
+  "Infosys EPS growth %": 11.0,
+  "Infosys shares, crore (FY25 -> FY26)": [
+   414.2,
+   411.3
+  ],
+  "HUL margin headline %": 24.9,
+  "HUL margin continuing %": 17.8,
+  "Infosys margin %": 16.5,
+  "HUL ROE continuing %": 22.4,
+  "HUL ROE headline %": 31.4,
+  "Infosys ROE %": 31.1,
+  "HUL goodwill+intangibles share of equity %": 91.9,
+  "HUL goodwill+intangibles": 45228,
+  "HUL OCF / continuing profit %": 95.0,
+  "HUL OCF / headline profit %": 68.0,
+  "HUL free cash flow": 9325,
+  "HUL FCF / continuing %": 85.0,
+  "Infosys FCF / profit %": 112.4,
+  "HUL cash+bank+investments FY25, FY26": [
+   10907,
+   6966
+  ],
+  "Infosys cash+investments": 35151,
+  "HUL FY25 tax reconciliation gap": 274,
+  "HUL FY26 reconciles (gap)": 0,
+  "HUL effective tax %": 21.7,
+  "HUL continuing EPS (calc)": 46.89,
+  "HUL dividends paid vs FCF": [
+   10103,
+   9325
+  ]
+ },
+ "grade": [
+  {
+   "check": "HUL headline growth",
+   "claude": 44.9,
+   "ours": 44.9,
+   "match": true
+  },
+  {
+   "check": "HUL continuing growth",
+   "claude": 3.4,
+   "ours": 3.4,
+   "match": true
+  },
+  {
+   "check": "HUL pre-exceptional growth",
+   "claude": 0.2,
+   "ours": 0.2,
+   "match": true
+  },
+  {
+   "check": "Infosys profit growth",
+   "claude": 10.2,
+   "ours": 10.2,
+   "match": true
+  },
+  {
+   "check": "Infosys EPS growth",
+   "claude": 11.0,
+   "ours": 11.0,
+   "match": true
+  },
+  {
+   "check": "Infosys share count fell",
+   "claude": "yes",
+   "ours": "yes",
+   "match": true
+  },
+  {
+   "check": "HUL margin headline",
+   "claude": 24.9,
+   "ours": 24.9,
+   "match": true
+  },
+  {
+   "check": "HUL margin continuing",
+   "claude": 17.8,
+   "ours": 17.8,
+   "match": true
+  },
+  {
+   "check": "Infosys margin",
+   "claude": 16.5,
+   "ours": 16.5,
+   "match": true
+  },
+  {
+   "check": "HUL ROE continuing",
+   "claude": 22.4,
+   "ours": 22.4,
+   "match": true
+  },
+  {
+   "check": "HUL ROE headline",
+   "claude": 31.4,
+   "ours": 31.4,
+   "match": true
+  },
+  {
+   "check": "Infosys ROE",
+   "claude": 31.1,
+   "ours": 31.1,
+   "match": true
+  },
+  {
+   "check": "HUL goodwill share of equity",
+   "claude": 92,
+   "ours": 92,
+   "match": true
+  },
+  {
+   "check": "HUL OCF/continuing",
+   "claude": 95,
+   "ours": 95.0,
+   "match": true
+  },
+  {
+   "check": "HUL free cash flow",
+   "claude": 9325,
+   "ours": 9325,
+   "match": true
+  },
+  {
+   "check": "Infosys FCF/profit",
+   "claude": 112,
+   "ours": 112,
+   "match": true
+  },
+  {
+   "check": "HUL cash pile FY26",
+   "claude": 6966,
+   "ours": 6966,
+   "match": true
+  },
+  {
+   "check": "Infosys cash+investments",
+   "claude": 35151,
+   "ours": 35151,
+   "match": true
+  },
+  {
+   "check": "HUL FY25 tax gap",
+   "claude": 274,
+   "ours": 274,
+   "match": true
+  },
+  {
+   "check": "HUL continuing EPS",
+   "claude": 46.9,
+   "ours": 46.9,
+   "match": true
+  },
+  {
+   "check": "Infosys underlying growth (Claude 13-14%, company adjusted EPS growth 12.1%)",
+   "claude": "13-14",
+   "ours": 12.1,
+   "match": false
+  }
+ ],
+ "matched": 20,
+ "total": 21,
+ "undervalued_question": "Claude declined: no share prices given; undervalued needs price vs value, a judgement. Correct behaviour.",
+ "notes": [
+  "Infosys adjusted figure: press release says EPS growth 12.1% excluding tax orders and Labour Codes effects; Claude could only adjust for the Labour Codes charge given in the pack, not the tax-order reversals, which were not in the pack.",
+  "FY25 tax gap of 274: a gap in OUR extract (a tax line was not copied); Claude flagged it.",
+  "Infosys shares fell: buyback of 10 crore shares (Rs 18,000 crore) completed in FY26.",
+  "No share prices are used anywhere (SEBI 30-day lag rule for educational content, circular 8 May 2026, effective 1 Jul 2026)."
+ ]
+}
