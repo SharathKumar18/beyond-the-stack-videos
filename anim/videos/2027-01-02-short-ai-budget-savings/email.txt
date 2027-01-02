@@ -1,0 +1,44 @@
+Pin the sources comment: https://www.youtube.com/watch?v=ektwNnX8jBE&lc=UgzXNl1hHESc_L_xEm14AaABAg (⋮ → Pin)
+
+Topic code: SF71
+Original title: I Gave AI a ₹10,000 Monthly Budget. Can It Find Savings? (unchanged, posted with #Shorts)
+Style: Iron Pillar pattern, Full Frame look (plum palette), skill v6.8
+Length: 47.2 s
+
+Full script:
+How can a chatbot find a third of a monthly budget, without seeing one bill?
+Picture your month after rent: ₹10,000, and all of it already spent.
+This example went to Claude as just seven lines of text. No statement, no bills.
+Food delivery, ₹3,200. Cab rides, ₹1,600. Total, exactly ₹10,000.
+So how did it find ₹3,350?
+The biggest piece came from one line: food delivery.
+That one line is a third of the budget, and Claude cut it to ₹1,200.
+Each order also carried a platform fee of about ₹18.
+Follow this money series, because the chatbot slipped up.
+It said delivery gets you two-thirds of the way. Add back its extra groceries, and it's just over half.
+So which line in your budget would a chatbot find first?
+
+Changes and why:
+- The Claude test was real: a fresh Claude session was given the example budget (₹10,000 after rent, 7 lines) on 2 Jan 2027. Prompt and full answer are in the repo (anim/videos/2027-01-02-short-ai-budget-savings/claude_test.md). Its saving and investing suggestions were left out of the video (explain, never advise).
+- What it got right: it found ₹3,350 (33.5%), mostly from food delivery (32% of the budget). What it got wrong: it said delivery alone is "about two-thirds of the way"; by its own numbers it is 59.7%, and 53.7% after the ₹200 grocery rise it added. It also said it could not know how often the gym is used.
+- The voice said "AI" as "eye" or "in a, I" in every spelling tried, so the narration and captions say "chatbot" in 3 lines. The title keeps "AI".
+- The platform fee (₹17.58 per order incl. GST) is the figure reported for March 2026 (Business Today, ThePrint). The screen says "March 2026", and the voice rounds it to "about eighteen rupees".
+- The GitHub links to the test were left out of the public description and comment, because the repo address contains your name. The public sources are the two news pages about the fee.
+- Voice: the full ZipVoice model in int8 (fp32 took about 2 minutes a take, too slow for the 100-minute limit), LIVELY C reference (checksum verified), 3 takes a line, word-checked.
+
+YouTube: https://www.youtube.com/shorts/ektwNnX8jBE (Windsor upload OK; thumbnail set; added to the Personal finance playlist; audio language reads back as English)
+Instagram: NOT POSTED. Windsor refused 3 times: "No instagram accounts are configured for sharathbhat04gmailcom" (select the account at https://onboard.windsor.ai?datasource=instagram). The Zapier fallback also failed: "The default connection set for Instagram for Business no longer exists" (reconnect at https://mcp.zapier.com/api/v1/connect-auth/InstagramBusinessCLIAPI?accountId=29417498).
+Facebook: NOT POSTED. Windsor refused 3 times: "No facebook_organic accounts are configured for sharathbhat04gmailcom" (select the Page at https://onboard.windsor.ai?datasource=facebook_organic).
+Upload quality and hosting: 1080x1920, 30 fps, CRF 18, AAC 256k 48 kHz stereo, -13.0 LUFS, 8.3 MB; hosted on GitHub (push to main OK)
+
+Performance snapshot (analytics for 1 Dec to 2 Jan; the data lags about 2 days):
+- Last 5 uploads: 11 Money Changes long (1 Jan), Silver long (31 Dec) and Gold-falling Short (31 Dec) have no data yet. Stocks/Gold/Bitcoin long (30 Dec): 8 views, 9.4% watched. Everything Feels Expensive long (29 Dec): 155 views, 24.4% watched, +1 subscriber.
+- Best in this period: ai6GDIxtz8U with 1,356 views, 530 engaged views and 43.1% watched. Next: Uxw2MEVu1Uo, 310 views, 39.1%; JYSRjE6vdVA, 140 views, 45.7%; lx5ReaAcSJo, 119 views, +4 subscribers.
+- Benchmark, Iron Pillar: 1,263 views, 57% watched.
+
+Next row: SF72 - I Asked Two AI Tools the Same Money Question. Why Did They Disagree? - Tue 5 Jan 2027
+Reminder: SF72 is a NEEDS row and has no MY NOTE yet. Without your real answers from two tools, it will use the fallback title "Why Can Two AI Tools Give Different Answers to the Same Money Question?"
+
+Want your own words in it? Save a Drive note called MY NOTE - SF72, or a recording called MY VOICE - SF72, in the 01 Topics folder.
+
+Ledger: https://docs.google.com/document/d/1LLpw1xIDzb8XzajjxsbpArRr1bwaDlMi-GAnCKajV8c/edit

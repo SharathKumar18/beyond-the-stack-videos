@@ -1,0 +1,59 @@
+SHORT-015 - DONE - I Gave AI a ₹10,000 Monthly Budget. Can It Find Savings? - 2027-01-02
+TOPIC CODE: SF71
+ORIGINAL TITLE: I Gave AI a ₹10,000 Monthly Budget. Can It Find Savings? (unchanged; posted with " #Shorts")
+SKILL VERSION: 6.8 (kit premium-explainer-video-v6.8.zip from Drive CODE)
+STYLE: iron pillar pattern
+FORMAT: Phone replay (the seven-line example budget typed into Claude) with an object story (the paper budget slip and the scissors)
+OPENING LINE: How can a chatbot find a third of a monthly budget, without seeing one bill?
+HOOKS CONSIDERED: 1) How can a chatbot find a third of a monthly budget, without seeing one bill? (CHOSEN) 2) Why did a chatbot cut ₹2,000 from one line of a ₹10,000 budget? 3) Where can ₹3,350 hide in a budget that adds up to exactly ₹10,000? 4) What did a chatbot see in seven lines that took a third off the month? 5) Why can a chatbot find savings and still get its own maths wrong?
+REPEATED QUESTION: So how did it find ₹3,350? (19.6 s)
+ANSWER LINE: The biggest piece came from one line: food delivery. (23.5 s = 50% of the video)
+SUBSCRIBE LINE: Follow this money series, because the chatbot slipped up. (34.4 s; small white bell + small "subscribe" caption while a delivery scooter rides through a lane of shops)
+LATE SURPRISE: It said delivery gets you two-thirds of the way. Add back its extra groceries, and it's just over half. (37.6 s)
+CLOSING LINE: So which line in your budget would a chatbot find first? (43.5 s; ends on the slip and scissors of the first frame)
+FULL SCRIPT:
+[0.1s] How can a chatbot find a third of a monthly budget, without seeing one bill?
+[4.9s] Picture your month after rent: ₹10,000, and all of it already spent.
+[9.6s] This example went to Claude as just seven lines of text. No statement, no bills.
+[14.6s] Food delivery, ₹3,200. Cab rides, ₹1,600. Total, exactly ₹10,000.
+[19.6s] So how did it find ₹3,350?
+[23.5s] The biggest piece came from one line: food delivery.
+[26.3s] That one line is a third of the budget, and Claude cut it to ₹1,200.
+[30.4s] Each order also carried a platform fee of about ₹18.
+[34.4s] Follow this money series, because the chatbot slipped up.
+[37.6s] It said delivery gets you two-thirds of the way. Add back its extra groceries, and it's just over half.
+[43.5s] So which line in your budget would a chatbot find first?
+LENGTH: 47.2 s (narration 46.9 s)
+LINE CHANGES: "AI" in the narration came out as "eye"/"in a, I" in 2 takes (spelled "ay-eye" and "A-I"), so it was reworded to "chatbot" in the three lines that had it, captions changed to match. The title keeps "AI".
+MAIN OBJECT: paper budget slip "MY MONTH" (7 lines, total ₹10,000) and a pair of mustard-handled scissors; also a mustard food-delivery bag
+LEAD VISUAL: the slip on a plum table with scissors snipping at the highlighted "Food delivery" row; "A THIRD." / "NO BILLS?"
+MOTIONS (all new): scissors_snip_slip_row, empty_bill_spike_clip_swing, door_rent_tag_swing, bundle_drop_counter (₹10,000), notes_fly_to_seven_tags_counter_to_zero, phone_chat_lines_type_in, statement_stamp_NOT_SENT_slide_out, delivery_bag_drop_bounce, auto_rickshaw_drive_across, slip_total_counter, magnifier_sweep_slip, row_pull_out_of_slip, paper_bar_fill_32pct, scissors_trim_strip_counter (₹3,200 -> ₹1,200), bag_lid_open_fee_tag_swing (₹17.58), scooter_lane_scroll (subscribe), phone_bubble_bar_fill_two_thirds, grocery_bag_slide_bar_back_54pct, slip_rows_highlight_cycle (close); camera push in every picture
+LOOK: fullframe|plum|paper budget slip
+PALETTE: plum (6A4C86/463266/2B1F45) grounds + CREAM for number screens; amber numbers, dark plum on cream, red only for ₹0 LEFT and the final 54%
+ORIGINAL INSIGHT: A real Claude test on an example budget: its own revised budget frees ₹3,350 (33.5%), but its claim that food delivery alone is "about two-thirds of the way" is wrong by its own numbers: ₹2,000 of ₹3,350 is 59.7%, and after the ₹200 grocery rise it built in, 53.7%. It also said it could not know how often the gym is used.
+KEY FINDING: One line (food delivery, 32% of the budget) gave most of the savings; the AI found it without any bill, but overstated its share.
+CLAUDE TEST: prompt and full verbatim answer in claude_test.md (fresh Claude subagent, no tools, run 2 Jan 2027); its saving/investing suggestions were not used (explain, never advise)
+SELF-REVIEW (script and finished video): 1 NO (the script only works for this test) 2 YES (slip+scissors on plum; last 4 opened on pulley, passbook, silver, flat) 3 A real chatbot test that found ₹3,350 and then overstated its own biggest saving (two-thirds vs 54%) 4 YES ("A THIRD. NO BILLS?" over a slip being snipped) 5 NO 6 YES (19 full-screen pictures, cuts every 1.5-3 s, 19 animations, one palette, no presenter) 7 YES (question at 19.6 s = 42%, answer 23.5 s = 50%, subscribe 34.4 s, late surprise 37.6 s, closing question loops to the hook, 47.2 s) 8 YES 9 YES (no short forms voiced; "AI" reworded to "chatbot"; natural pauses 0.24-0.50 s) 10 YES 11 YES (first frame: one slip + scissors, 4 words; thumbnail: one cut-paper slip with its food line lifted off, 1 word "₹3,350", 3 colours + plum)
+SHORT FORMS: AI -> failed as "ay-eye" (heard "eye") and "A-I" (heard "in a, I"); reworded to "chatbot"
+SCENES WITH A PERSON: none
+PLAYLIST: Personal finance (PLc0EICOjlQNE) - added via Windsor (UExjMEVJQ09qbFFORS5GM0Q3M0MzMzY5NTJFNTdE)
+youtube_video_id: ektwNnX8jBE
+youtube_video_url: https://www.youtube.com/shorts/ektwNnX8jBE
+AUDIO LANGUAGE: en (read back after processing: defaultLanguage en, defaultAudioLanguage en, title/description/tags/category intact; no PUT needed)
+SOURCES COMMENT: https://www.youtube.com/watch?v=ektwNnX8jBE&lc=UgzXNl1hHESc_L_xEm14AaABAg
+instagram_media_id: SKIPPED - Windsor refused 3x: "No instagram accounts are configured for sharathbhat04gmailcom. Select your accounts at https://onboard.windsor.ai?datasource=instagram"; Zapier fallback: "The default connection set for Instagram for Business no longer exists" (reconnect: https://mcp.zapier.com/api/v1/connect-auth/InstagramBusinessCLIAPI?accountId=29417498)
+facebook_post_id: SKIPPED - Windsor refused 3x: "No facebook_organic accounts are configured for sharathbhat04gmailcom. Select your accounts at https://onboard.windsor.ai?datasource=facebook_organic"
+HOSTING: GitHub (push to main OK)
+video URL: https://raw.githubusercontent.com/SharathKumar18/beyond-the-stack-videos/main/videos/2027-01-02-short-ai-budget-savings.mp4
+UPLOAD QUALITY: 1080x1920, 30 fps, 47.2 s, 8.3 MB, libx264 slow / tune animation / CRF 18 / high / yuv420p, AAC-LC 256k 48 kHz stereo, faststart; -13.0 LUFS
+YOUTUBE UPLOAD: Windsor upload_video OK (first try)
+VISUALS: Full Frame look, pycairo + ffmpeg, 19 pictures, contact sheets checked 3 times (fixed hook text overlap, fee tag over the lid, grocery bag over the bar, note sizes)
+VOICE: clone (ZipVoice full model int8 via sherpa-onnx 1.12.30, 16 steps, guidance 1.0, speed 1.07; 3 takes per line, +2 extra for lines 3 and 10 under 6 semitones; whisper base.en word check; widest accurate pitch range chosen). The fp32 full model took ~2 min a take, too slow for the 100-minute limit, so int8 of the full model was used, as in earlier approved runs.
+VOICE SOURCE: private Drive, LIVELY C (sha256 verified)
+SFX: 5 synthetic (snip on hook, whoosh as the statement slides away, thud as the delivery bag lands, chime on the answer, snip on the cut), 0.12, no music
+THUMBNAIL: uploaded (Windsor update_video_thumbnail, JPG; the PNG was over YouTube's 2 MB limit); videos/2027-01-02-short-ai-budget-savings-thumb.jpg
+THUMBNAIL LAYOUT: flat plum paper; a cream cut-paper budget slip running off the bottom; its mustard top line (with a bowl icon) lifted off and tilted above it; cream "₹3,350" at the top
+THUMBNAIL_TEXT: ₹3,350
+PERFORMANCE SNAPSHOT (2 Jan; analytics 1 Dec-2 Jan, lags ~2 days): last 5 uploads - 11 Money Changes long (1 Jan) no data yet | Silver long (31 Dec) no data yet | Gold falling Short (31 Dec) no data yet | Stocks/Gold/Bitcoin long (30 Dec) 8 views, 9.4% | Everything Feels Expensive long (29 Dec) 155 views, 24.4%, +1 sub. Top in period: ai6GDIxtz8U 1,356 views, 530 engaged, 43.1%; Uxw2MEVu1Uo 310, 39.1%, +1 sub; JYSRjE6vdVA 140, 45.7%; lx5ReaAcSJo 119, 21.4%, +4 subs. Iron Pillar b4_qg5UhHBc this period 20 views, 49.5% (all-time benchmark 1,263 views, 57%).
+steps_completed: topic file read, recent ledgers read, MY NOTE/MY VOICE check (none), real Claude test, research, recalculation in code, 5 hooks, script, advice check, voice (clone LIVELY C) + word check, SFX, visuals, QA x3, self-review x2, double-post guard, GitHub hosting, YouTube (Windsor), thumbnail, playlist, sources comment, audio language check, analytics, GitHub commit, Drive ledger, email
+steps_skipped: Instagram (Windsor account not configured 3x; Zapier connection gone), Facebook (Windsor account not configured 3x), pinning the comment (API limitation)
